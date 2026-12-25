@@ -171,7 +171,7 @@ namespace grzyClothTool.Views
             if (string.IsNullOrEmpty(BuildPath))
             {
                 IsWarningVisible = true;
-                WarningMessage = "Build path could not be determined. Please check your project settings.";
+                WarningMessage = Lang.T("Build_PathError");
                 CanBuild = false;
                 return;
             }
@@ -180,7 +180,7 @@ namespace grzyClothTool.Views
             if (allDrawablesCount == 0)
             {
                 IsWarningVisible = true;
-                WarningMessage = "No drawables found. Add drawables to be able to build resource.";
+                WarningMessage = Lang.T("Build_NoDrawables");
                 CanBuild = false;
                 return;
             }
@@ -228,7 +228,7 @@ namespace grzyClothTool.Views
 
             if (string.IsNullOrEmpty(ProjectName) || string.IsNullOrEmpty(BuildPath))
             {
-                CustomMessageBox.Show("Please fill in all fields. Make sure a project is loaded.", "Error", CustomMessageBoxButtons.OKOnly);
+                CustomMessageBox.Show(Lang.T("Build_FillFields"), Lang.T("Title_Error"), CustomMessageBoxButtons.OKOnly);
                 return;
             }
 
@@ -258,13 +258,13 @@ namespace grzyClothTool.Views
                 await Task.Run(() => BuildResource(buildHelper)); // moved out of ui thread, so users don't think tool stopped responding
 
                 timer.Stop();
-                CustomMessageBox.Show($"Build done, elapsed time: {timer.Elapsed}", "Build done", CustomMessageBoxButtons.OpenFolder, BuildPath);
+                CustomMessageBox.Show(string.Format(Lang.T("Build_Done"), timer.Elapsed), Lang.T("Build_DoneTitle"), CustomMessageBoxButtons.OpenFolder, BuildPath);
                 LogHelper.Log($"Build done, elapsed time: {timer.Elapsed}");
             }
             catch (Exception ex)
             {
                 LogHelper.Log($"Build failed: {ex}", LogType.Error);
-                CustomMessageBox.Show($"Build failed:\n\n{ex}", "Error", CustomMessageBoxButtons.OKOnly, CustomMessageBoxIcon.Error);
+                CustomMessageBox.Show(string.Format(Lang.T("Build_Failed"), ex), Lang.T("Title_Error"), CustomMessageBoxButtons.OKOnly, CustomMessageBoxIcon.Error);
             }
             finally
             {
@@ -288,7 +288,7 @@ namespace grzyClothTool.Views
                 {
                     "FiveM" => BuildResourceType.FiveM,
                     "AltV" => BuildResourceType.AltV,
-                    "Singleplayer" => BuildResourceType.Singleplayer,
+                    var label when label == "Singleplayer" || label == Lang.T("Build_Singleplayer") => BuildResourceType.Singleplayer,
                     _ => throw new NotImplementedException()
                 };
 
@@ -312,19 +312,19 @@ namespace grzyClothTool.Views
 
             if (string.IsNullOrEmpty(ProjectName))
             {
-                result = "Project name cannot be empty";
+                result = Lang.T("Build_NameEmpty");
             }
             else if (ProjectName.Length < 3)
             {
-                result = "Project name must be at least 3 characters long";
+                result = Lang.T("Build_NameMinLen");
             }
             else if (ProjectName.Length > 50)
             {
-                result = "Project name cannot be longer than 50 characters";
+                result = Lang.T("Build_NameMaxLen");
             }
             else if (!Regex.IsMatch(ProjectName, @"^[a-z0-9_]+$"))
             {
-                result = "Project name can only contain lowercase letters, numbers, and underscores";
+                result = Lang.T("Build_NameChars");
             }
 
             return result;

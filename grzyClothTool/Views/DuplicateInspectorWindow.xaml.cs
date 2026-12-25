@@ -68,9 +68,9 @@ namespace grzyClothTool.Views
 
             DuplicateGroupsControl.ItemsSource = null;
             DuplicateGroupsControl.ItemsSource = _groups;
-            SubtitleText.Text = _groups.Count == 0 
-                ? "No duplicates found" 
-                : $"Found {_groups.Count} duplicate group{(_groups.Count > 1 ? "s" : "")}";
+            SubtitleText.Text = _groups.Count == 0
+                ? Lang.T("DI_NoDuplicates")
+                : string.Format(Lang.T("DI_FoundGroups"), _groups.Count);
             DeleteAllDuplicatesButton.IsEnabled = _groups.Any(g => g.Items.Count > 1);
         }
 
@@ -216,8 +216,8 @@ namespace grzyClothTool.Views
             if (sender is System.Windows.Controls.Button button && button.Tag is DuplicateItemViewModel vm)
             {
                 var result = Controls.CustomMessageBox.Show(
-                    $"Are you sure you want to delete '{vm.Name}'?",
-                    "Confirm Delete",
+                    string.Format(Lang.T("DI_ConfirmDelete"), vm.Name),
+                    Lang.T("Title_ConfirmDelete"),
                     Controls.CustomMessageBox.CustomMessageBoxButtons.OKCancel,
                     Controls.CustomMessageBox.CustomMessageBoxIcon.Warning);
 
@@ -229,8 +229,8 @@ namespace grzyClothTool.Views
                     if (_groups.Count == 0)
                     {
                         Controls.CustomMessageBox.Show(
-                            "All duplicates have been resolved!",
-                            "Success",
+                            Lang.T("DI_AllResolved"),
+                            Lang.T("Title_Success"),
                             Controls.CustomMessageBox.CustomMessageBoxButtons.OKOnly,
                             Controls.CustomMessageBox.CustomMessageBoxIcon.Information);
                         Close();
@@ -247,8 +247,8 @@ namespace grzyClothTool.Views
                     return;
 
                 var result = Controls.CustomMessageBox.Show(
-                    $"This will delete {group.Items.Count - 1} duplicate items from this group, keeping only the first one.\n\nAre you sure?",
-                    "Confirm Bulk Delete",
+                    string.Format(Lang.T("DI_ConfirmBulk"), group.Items.Count - 1),
+                    Lang.T("Title_ConfirmBulkDelete"),
                     Controls.CustomMessageBox.CustomMessageBoxButtons.OKCancel,
                     Controls.CustomMessageBox.CustomMessageBoxIcon.Warning);
 
@@ -267,8 +267,10 @@ namespace grzyClothTool.Views
                     if (_groups.Count == 0)
                     {
                         Controls.CustomMessageBox.Show(
-                            $"Deleted {itemsToDelete.Count} duplicate items!\n\nAll duplicates have been resolved!",
-                            "Success",
+                            itemsToDelete.Count == 1
+                                ? Lang.T("DI_DeletedOneResolved")
+                                : string.Format(Lang.T("DI_DeletedResolved"), itemsToDelete.Count),
+                            Lang.T("Title_Success"),
                             Controls.CustomMessageBox.CustomMessageBoxButtons.OKOnly,
                             Controls.CustomMessageBox.CustomMessageBoxIcon.Information);
                         Close();
@@ -276,8 +278,10 @@ namespace grzyClothTool.Views
                     else
                     {
                         Controls.CustomMessageBox.Show(
-                            $"Deleted {itemsToDelete.Count} duplicate items!",
-                            "Success",
+                            itemsToDelete.Count == 1
+                                ? Lang.T("DI_DeletedOne")
+                                : string.Format(Lang.T("DI_Deleted"), itemsToDelete.Count),
+                            Lang.T("Title_Success"),
                             Controls.CustomMessageBox.CustomMessageBoxButtons.OKOnly,
                             Controls.CustomMessageBox.CustomMessageBoxIcon.Information);
                     }
@@ -298,8 +302,8 @@ namespace grzyClothTool.Views
             }
 
             var result = Controls.CustomMessageBox.Show(
-                $"This will delete {itemsToDelete.Count} duplicate item{(itemsToDelete.Count == 1 ? "" : "s")} across {_groups.Count} duplicate group{(_groups.Count == 1 ? "" : "s")}, keeping the first item in each group.\n\nAre you sure?",
-                "Confirm Delete All Duplicates",
+                string.Format(Lang.T("DI_ConfirmDeleteAll"), itemsToDelete.Count, _groups.Count),
+                Lang.T("Title_ConfirmDeleteAll"),
                 Controls.CustomMessageBox.CustomMessageBoxButtons.OKCancel,
                 Controls.CustomMessageBox.CustomMessageBoxIcon.Warning);
 
@@ -315,8 +319,10 @@ namespace grzyClothTool.Views
             if (_groups.Count == 0)
             {
                 Controls.CustomMessageBox.Show(
-                    $"Deleted {itemsToDelete.Count} duplicate item{(itemsToDelete.Count == 1 ? "" : "s")}!\n\nAll duplicates have been resolved!",
-                    "Success",
+                    itemsToDelete.Count == 1
+                        ? Lang.T("DI_DeletedOneResolved")
+                        : string.Format(Lang.T("DI_DeletedResolved"), itemsToDelete.Count),
+                    Lang.T("Title_Success"),
                     Controls.CustomMessageBox.CustomMessageBoxButtons.OKOnly,
                     Controls.CustomMessageBox.CustomMessageBoxIcon.Information);
                 Close();
@@ -324,8 +330,10 @@ namespace grzyClothTool.Views
             else
             {
                 Controls.CustomMessageBox.Show(
-                    $"Deleted {itemsToDelete.Count} duplicate item{(itemsToDelete.Count == 1 ? "" : "s")}!",
-                    "Success",
+                    itemsToDelete.Count == 1
+                        ? Lang.T("DI_DeletedOne")
+                        : string.Format(Lang.T("DI_Deleted"), itemsToDelete.Count),
+                    Lang.T("Title_Success"),
                     Controls.CustomMessageBox.CustomMessageBoxButtons.OKOnly,
                     Controls.CustomMessageBox.CustomMessageBoxIcon.Information);
             }

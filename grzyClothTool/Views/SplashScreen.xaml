@@ -4,6 +4,7 @@
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:grzyClothTool.Views"
+        xmlns:lex="clr-namespace:grzyClothTool.Helpers"
         mc:Ignorable="d"
         Title="SplashScreen"
         WindowStartupLocation="CenterScreen"
@@ -26,7 +27,7 @@
                 <Image Width="350" Source="pack://application:,,,/grzyClothTool;component/Resources/grzyClothTool.png" />
             </StackPanel>
             <StackPanel Grid.Row="1" >
-                <TextBlock x:Name="updateTextBox" Padding="5" HorizontalAlignment="Center" FontSize="18" FontWeight="SemiBold" VerticalAlignment="Bottom" Foreground="{DynamicResource Brush100}" Text="Loading..." />
+                <TextBlock x:Name="updateTextBox" Padding="5" HorizontalAlignment="Center" FontSize="18" FontWeight="SemiBold" VerticalAlignment="Bottom" Foreground="{DynamicResource Brush100}" Text="{lex:Loc Splash_Loading}" />
                 <ProgressBar Background="{DynamicResource Brush900}" Foreground="{DynamicResource Brush100}" BorderThickness="0" x:Name="progressBar" HorizontalAlignment="Center" VerticalAlignment="Center" Width="300" Height="15" IsIndeterminate="True">
                     <ProgressBar.Clip>
                         <RectangleGeometry RadiusX="5" RadiusY="5" Rect="0,0,300,10"/>

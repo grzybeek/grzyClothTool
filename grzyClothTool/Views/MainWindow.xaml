@@ -4,6 +4,7 @@
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:helpers="clr-namespace:grzyClothTool.Helpers"
+        xmlns:lex="clr-namespace:grzyClothTool.Helpers"
         xmlns:icons="clr-namespace:Material.Icons.WPF;assembly=Material.Icons.WPF"
         xmlns:scm="clr-namespace:System.ComponentModel;assembly=WindowsBase"
         xmlns:constants="clr-namespace:grzyClothTool.Constants"
@@ -28,23 +29,23 @@
             </Menu.ItemsPanel>
 
 
-            <MenuItem Header="_Project">
-                <MenuItem Header="_Back to home screen" Click="HomeScreen_Click" />
+            <MenuItem Header="{lex:Loc Menu_Project}">
+                <MenuItem Header="{lex:Loc Menu_BackToHome}" Click="HomeScreen_Click" />
                 <Separator />
-                <MenuItem Header="_Save" Click="Save_Click" InputGestureText="Ctrl+S" />
+                <MenuItem Header="{lex:Loc Menu_Save}" Click="Save_Click" InputGestureText="Ctrl+S" />
                 <Separator />
-                <MenuItem Header="_Open Addon" Click="OpenAddon_Click" 
-                          ToolTip="Open addon files (replaces current project)" />
-                <MenuItem Header="_Add Addon" Click="AddAddon_Click" 
-                          ToolTip="Add addon files to current project" />
+                <MenuItem Header="{lex:Loc Menu_OpenAddon}" Click="OpenAddon_Click"
+                          ToolTip="{lex:Loc Menu_OpenAddonTip}" />
+                <MenuItem Header="{lex:Loc Menu_AddAddon}" Click="AddAddon_Click"
+                          ToolTip="{lex:Loc Menu_AddAddonTip}" />
                 <Separator />
-                <MenuItem Header="_Import Project" Click="ImportProject_Click" />
-                <MenuItem Header="_Export Project" Click="ExportProject_Click" />
+                <MenuItem Header="{lex:Loc Menu_ImportProject}" Click="ImportProject_Click" />
+                <MenuItem Header="{lex:Loc Menu_ExportProject}" Click="ExportProject_Click" />
             </MenuItem>
-            <MenuItem Header="_Settings" Tag="Settings" Click="Navigation_Click" />
-            <MenuItem Header="_View" Tag="View">
-                <MenuItem Header="_Logs" Tag="Logs" Click="LogsOpen_Click" />
-                <MenuItem Header="_Duplicate Inspector" Tag="DuplicateInspector" Click="DuplicateInspector_Click" />
+            <MenuItem Header="{lex:Loc Menu_Settings}" Tag="Settings" Click="Navigation_Click" />
+            <MenuItem Header="{lex:Loc Menu_View}" Tag="View">
+                <MenuItem Header="{lex:Loc Menu_Logs}" Tag="Logs" Click="LogsOpen_Click" />
+                <MenuItem Header="{lex:Loc Menu_DuplicateInspector}" Tag="DuplicateInspector" Click="DuplicateInspector_Click" />
             </MenuItem>
 
             <MenuItem Header="" IsEnabled="False">
@@ -79,13 +80,13 @@
                 </StackPanel>
             </StatusBarItem>
             <StatusBarItem Grid.Column="1" HorizontalAlignment="Right" Padding="5,0,10,2">
-                <Hyperlink NavigateUri="{x:Static constants:GlobalConstants.DISCORD_INVITE_URL}" RequestNavigate="Hyperlink_RequestNavigate">Discord</Hyperlink>
+                <Hyperlink NavigateUri="{x:Static constants:GlobalConstants.DISCORD_INVITE_URL}" RequestNavigate="Hyperlink_RequestNavigate"><Run Text="{lex:Loc Link_Discord}" /></Hyperlink>
             </StatusBarItem>
             <StatusBarItem Grid.Column="2" HorizontalAlignment="Right" Padding="5,0,10,2">
-                <Hyperlink NavigateUri="https://github.com/grzybeek/grzyClothTool" RequestNavigate="Hyperlink_RequestNavigate">Source code</Hyperlink>
+                <Hyperlink NavigateUri="https://github.com/grzybeek/grzyClothTool" RequestNavigate="Hyperlink_RequestNavigate"><Run Text="{lex:Loc Link_SourceCode}" /></Hyperlink>
             </StatusBarItem>
             <StatusBarItem Grid.Column="3" HorizontalAlignment="Right" Padding="5,0,10,2">
-                <Hyperlink NavigateUri="https://patreon.com/grzybeek" RequestNavigate="Hyperlink_RequestNavigate">Support me!</Hyperlink>
+                <Hyperlink NavigateUri="https://patreon.com/grzybeek" RequestNavigate="Hyperlink_RequestNavigate"><Run Text="{lex:Loc Link_Support}" /></Hyperlink>
             </StatusBarItem>
 
             <StatusBarItem Grid.ColumnSpan="4" Padding="0" VerticalAlignment="Bottom">
@@ -110,7 +111,7 @@
                         <ad:LayoutAnchorable
                             x:Name="PreviewAnchorable"
                             ContentId="PreviewAnchorable"
-                            Title="3D Preview"
+                            Title="{lex:Loc Dock_3DPreview}"
                             CanClose="True"
                             CanHide="True"
                             CanFloat="True"

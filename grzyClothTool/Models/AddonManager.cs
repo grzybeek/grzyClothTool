@@ -126,7 +126,7 @@ namespace grzyClothTool.Models
 
         public void CreateAddon()
         {
-            var name = "Addon " + (Addons.Count + 1);
+            var name = string.Format(Lang.T("AddonTab_Name"), Addons.Count + 1);
 
             Addons.Add(new Addon(name));
             OnPropertyChanged("Addons");
@@ -247,13 +247,13 @@ namespace grzyClothTool.Models
 
             if (yddFiles.Length == 0)
             {
-                CustomMessageBox.Show($"No .ydd files found for selected .meta file ({Path.GetFileName(path)})", "Error");
+                CustomMessageBox.Show(string.Format(Lang.T("AM_NoYddMeta"), Path.GetFileName(path)), Lang.T("Title_Error"));
                 return;
             }
 
             if (ymtFile == null)
             {
-                CustomMessageBox.Show($"No .ymt file found for selected .meta file ({Path.GetFileName(path)})", "Error");
+                CustomMessageBox.Show(string.Format(Lang.T("AM_NoYmtMeta"), Path.GetFileName(path)), Lang.T("Title_Error"));
                 return;
             }
 
@@ -806,10 +806,10 @@ namespace grzyClothTool.Models
                 if (existingDuplicates != null && existingDuplicates.Count > 0)
                 {
                     var duplicateNames = string.Join("\n", existingDuplicates.Select(d => $"  • {d.Name} (Addon: {Addons.FirstOrDefault(a => a.Drawables.Contains(d))?.Name ?? "Unknown"})"));
-                    var message = $"A duplicate drawable has been detected!\n\nThe drawable you're trying to add appears to be identical to:\n{duplicateNames}\n\nThis new drawable will be added but marked as a duplicate.\n\nDo you want to continue?";
+                    var message = string.Format(Lang.T("AM_DuplicatePopup"), duplicateNames);
                     
                     var result = System.Windows.Application.Current.Dispatcher.Invoke(() =>
-                        Controls.CustomMessageBox.Show(message, "Duplicate Drawable Detected", 
+                        Controls.CustomMessageBox.Show(message, Lang.T("Title_DuplicateDetected"), 
                             Controls.CustomMessageBox.CustomMessageBoxButtons.OKCancel, 
                             Controls.CustomMessageBox.CustomMessageBoxIcon.Warning));
                     
@@ -862,7 +862,7 @@ namespace grzyClothTool.Models
                 else
                 {
                     // Create a new Addon
-                    currentAddon = new Addon("Addon " + (currentAddonIndex + 1));
+                    currentAddon = new Addon(string.Format(Lang.T("AddonTab_Name"), currentAddonIndex + 1));
                     Addons.Add(currentAddon);
                 }
 
@@ -1004,7 +1004,7 @@ namespace grzyClothTool.Models
                 // Nothing to reflow when everything already fits in the addons we have and no merge is possible.
                 while (Addons.Count < neededAddons)
                 {
-                    Addons.Add(new Addon($"Addon {Addons.Count + 1}"));
+                    Addons.Add(new Addon(string.Format(Lang.T("AddonTab_Name"), Addons.Count + 1)));
                 }
 
                 foreach (var addon in Addons)
@@ -1046,7 +1046,7 @@ namespace grzyClothTool.Models
         {
             for (int i = 0; i < Addons.Count; i++)
             {
-                Addons[i].Name = $"Addon {i + 1}";
+                Addons[i].Name = string.Format(Lang.T("AddonTab_Name"), i + 1);
             }
 
             OnPropertyChanged("Addons");

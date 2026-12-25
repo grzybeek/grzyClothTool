@@ -22,19 +22,19 @@ namespace CodeWalker
 
             if(string.IsNullOrWhiteSpace(folder))
             {
-                failReason = "No folder specified";
+                failReason = PvLang.T("Pv_NoFolderSpecified");
                 return false;
             }
 
             if(!Directory.Exists(folder))
             {
-                failReason = $"Folder \"{folder}\" does not exist";
+                failReason = PvLang.T("Pv_FolderDoesNotExist", folder);
                 return false;
             }
 
             if(!File.Exists(folder + @"\gta5.exe"))
             {
-                failReason = $"GTA5.exe not found in folder \"{folder}\"";
+                failReason = PvLang.T("Pv_ExeNotFound", folder);
                 return false;
             }
 

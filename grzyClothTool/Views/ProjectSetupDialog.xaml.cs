@@ -10,7 +10,7 @@ namespace grzyClothTool.Views
     {
         public event PropertyChangedEventHandler PropertyChanged;
 
-        private string _dialogTitle = "Create New Project";
+        private string _dialogTitle = Lang.T("PSD_CreateNewTitle");
         public string DialogTitle
         {
             get => _dialogTitle;
@@ -32,7 +32,7 @@ namespace grzyClothTool.Views
             }
         }
         public string ProjectExistsWarning =>
-            $"A project named \"{ProjectName}\" already exists. Continuing will overwrite it.";
+            string.Format(Lang.T("PSD_ExistsInline"), ProjectName);
 
         private bool _isSelfContained = true;
         public bool IsSelfContained
@@ -71,7 +71,7 @@ namespace grzyClothTool.Views
             set { _drawableCountMessage = value; OnPropertyChanged(); }
         }
 
-        private string _confirmButtonText = "Create";
+        private string _confirmButtonText = Lang.T("Btn_Create");
         public string ConfirmButtonText
         {
             get => _confirmButtonText;
@@ -109,8 +109,8 @@ namespace grzyClothTool.Views
             var dialog = new ProjectSetupDialog
             {
                 Owner = owner,
-                DialogTitle = "Create New Project",
-                ConfirmButtonText = "Create",
+                DialogTitle = Lang.T("PSD_CreateNewTitle"),
+                ConfirmButtonText = Lang.T("Btn_Create"),
                 IsSelfContained = true,
                 ShowDrawableCount = false
             };
@@ -125,14 +125,14 @@ namespace grzyClothTool.Views
             var dialog = new ProjectSetupDialog
             {
                 Owner = owner,
-                DialogTitle = "Open Existing Addon",
-                ConfirmButtonText = "Open",
+                DialogTitle = Lang.T("PSD_OpenAddonTitle"),
+                ConfirmButtonText = Lang.T("PSD_Open"),
                 ProjectName = suggestedName,
                 IsSelfContained = false,
                 ShowDrawableCount = true,
-                DrawableCountMessage = metaFileCount > 1 
-                    ? $"Found {drawableCount} drawable(s) in {metaFileCount} .meta files"
-                    : $"Found {drawableCount} drawable(s)"
+                DrawableCountMessage = metaFileCount > 1
+                    ? string.Format(Lang.T("PSD_FoundDrawablesIn"), drawableCount, metaFileCount)
+                    : string.Format(Lang.T("PSD_FoundDrawables"), drawableCount)
             };
             
             dialog.ProjectNameTextBox.SelectAll();
@@ -151,8 +151,8 @@ namespace grzyClothTool.Views
             if (ShowProjectExistsWarning)
             {
                 var result = Controls.CustomMessageBox.Show(
-                    $"A project named \"{ProjectName}\" already exists.\n\nDo you want to overwrite it? This cannot be undone.",
-                    "Project Already Exists",
+                    string.Format(Lang.T("PSD_ExistsOverwrite"), ProjectName),
+                    Lang.T("PSD_ExistsTitle"),
                     Controls.CustomMessageBox.CustomMessageBoxButtons.YesNo,
                     Controls.CustomMessageBox.CustomMessageBoxIcon.Warning);
 

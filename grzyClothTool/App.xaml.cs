@@ -1,4 +1,5 @@
 ﻿using grzyClothTool.Extensions;
+using grzyClothTool.Helpers;
 using grzyClothTool.Views;
 using Material.Icons;
 using System;
@@ -48,6 +49,10 @@ namespace grzyClothTool
             SplashThread.Start();
 
             ResetSplashCreated.WaitOne();
+
+            //load UI language from the Languages folder before any window is created
+            Lang.Load();
+
             base.OnStartup(e);
 
             //CheckPluginsVersion().Wait();

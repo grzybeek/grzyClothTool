@@ -6,9 +6,10 @@
         xmlns:icons="clr-namespace:Material.Icons.WPF;assembly=Material.Icons.WPF"
         xmlns:local="clr-namespace:grzyClothTool.Views"
         xmlns:c="clr-namespace:grzyClothTool.Controls"
+        xmlns:lex="clr-namespace:grzyClothTool.Helpers"
         Background="{DynamicResource Brush50}"
         mc:Ignorable="d"
-        Title="Optimize textures" MinHeight="420" MaxHeight="420" MinWidth="690" MaxWidth="690">
+        Title="{lex:Loc Opt_Title}" MinHeight="420" MaxHeight="420" MinWidth="690" MaxWidth="690">
     <Grid>
         <Grid.ColumnDefinitions>
             <ColumnDefinition Width="330" />
@@ -21,10 +22,10 @@
                 <RowDefinition Height="*" />
                 <RowDefinition Height="70" />
             </Grid.RowDefinitions>
-            <GroupBox Header="Current texture" Margin="5" Grid.Row="0" Style="{DynamicResource FixedGroupBox}">
+            <GroupBox Header="{lex:Loc Opt_CurrentTexture}" Margin="5" Grid.Row="0" Style="{DynamicResource FixedGroupBox}">
                 <StackPanel Orientation="Vertical">
                     <StackPanel Orientation="Horizontal">
-                        <TextBlock Text="Name: " />
+                        <TextBlock Text="{lex:Loc Opt_Name}" />
                         <TextBlock>
                             <TextBlock.Style>
                                 <Style TargetType="TextBlock">
@@ -39,19 +40,19 @@
                         </TextBlock>
                     </StackPanel>
                     <StackPanel Orientation="Horizontal">
-                        <TextBlock Text="Compression: " />
+                        <TextBlock Text="{lex:Loc Opt_Compression}" />
                         <TextBlock Text="{Binding TextureDetails.Compression}" />
                     </StackPanel>
                     <StackPanel Orientation="Horizontal">
-                        <TextBlock Text="Width: " />
+                        <TextBlock Text="{lex:Loc Opt_Width}" />
                         <TextBlock Text="{Binding TextureDetails.Width}" />
                     </StackPanel>
                     <StackPanel Orientation="Horizontal">
-                        <TextBlock Text="Height: " />
+                        <TextBlock Text="{lex:Loc Opt_Height}" />
                         <TextBlock Text="{Binding TextureDetails.Height}" />
                     </StackPanel>
                     <StackPanel Orientation="Horizontal">
-                        <TextBlock Text="Mipmap amount: " />
+                        <TextBlock Text="{lex:Loc Opt_Mipmaps}" />
                         <TextBlock Text="{Binding TextureDetails.MipMapCount}" />
                     </StackPanel>
                 </StackPanel>
@@ -59,14 +60,14 @@
             <StackPanel Grid.Row="1" Margin="0,15,0,0" >
 
                 <c:ModernLabelCheckBox
-                    Label="Downscale texture size"
+                    Label="{lex:Loc Opt_DownscaleSize}"
                     IsChecked="{Binding IsTextureDownsizeEnabled}"
                     
     
                     />
                 <c:ModernLabelComboBox
                     IsEnabled="{Binding IsTextureDownsizeEnabled}"
-                    Label="Select texture size"
+                    Label="{lex:Loc Opt_SelectSize}"
                     SelectedItem="{Binding SelectedTextureSize}"
                     ItemsSource="{Binding AvailableTextureSizes}"
                     />
@@ -84,7 +85,7 @@
                     </Style>
                 </StackPanel.Style>
                 <icons:MaterialIcon Kind="WarningBoxOutline" Width="40" Height="40" Foreground="{DynamicResource Brush950}" />
-                <TextBlock Width="280" FontWeight="Medium" Foreground="{DynamicResource Brush950}" Text="Changing texture size here will make quality worse. To preserve texture quality this should be done with 3d programs and texture baking." TextWrapping="WrapWithOverflow" FontSize="12"/>
+                <TextBlock Width="280" FontWeight="Medium" Foreground="{DynamicResource Brush950}" Text="{lex:Loc Opt_QualityNote}" TextWrapping="WrapWithOverflow" FontSize="12"/>
             </StackPanel>
         </Grid>
 
@@ -94,10 +95,10 @@
                 <RowDefinition Height="*" />
                 <RowDefinition Height="70" />
             </Grid.RowDefinitions>
-            <GroupBox Header="Output texture" Margin="5" Grid.Row="0" Style="{DynamicResource FixedGroupBox}">
+            <GroupBox Header="{lex:Loc Opt_OutputTexture}" Margin="5" Grid.Row="0" Style="{DynamicResource FixedGroupBox}">
                 <StackPanel Orientation="Vertical">
                     <StackPanel Orientation="Horizontal">
-                        <TextBlock Text="Name: " />
+                        <TextBlock Text="{lex:Loc Opt_Name}" />
                         <TextBlock>
                             <TextBlock.Style>
                                 <Style TargetType="TextBlock">
@@ -112,19 +113,19 @@
                         </TextBlock>
                     </StackPanel>
                     <StackPanel Orientation="Horizontal">
-                        <TextBlock Text="Compression: " />
+                        <TextBlock Text="{lex:Loc Opt_Compression}" />
                         <TextBlock Text="{Binding OutputTextureDetails.Compression}" />
                     </StackPanel>
                     <StackPanel Orientation="Horizontal">
-                        <TextBlock Text="Width: " />
+                        <TextBlock Text="{lex:Loc Opt_Width}" />
                         <TextBlock Text="{Binding OutputTextureDetails.Width}" />
                     </StackPanel>
                     <StackPanel Orientation="Horizontal">
-                        <TextBlock Text="Height: " />
+                        <TextBlock Text="{lex:Loc Opt_Height}" />
                         <TextBlock Text="{Binding OutputTextureDetails.Height}" />
                     </StackPanel>
                     <StackPanel Orientation="Horizontal">
-                        <TextBlock Text="Mipmap amount: " />
+                        <TextBlock Text="{lex:Loc Opt_Mipmaps}" />
                         <TextBlock Text="{Binding OutputTextureDetails.MipMapCount}" />
                     </StackPanel>
                 </StackPanel>
@@ -132,12 +133,12 @@
             <StackPanel Grid.Row="1" Margin="0,15,0,0">
                 <c:ModernLabelCheckBox
                     IsChecked="{Binding IsTextureCompressionEnabled}"
-                    Label="Change texture compression"
+                    Label="{lex:Loc Opt_ChangeCompression}"
     
                     />
                 <c:ModernLabelComboBox
                     IsEnabled="{Binding IsTextureCompressionEnabled}"
-                    Label="Select compression"
+                    Label="{lex:Loc Opt_SelectCompression}"
                     ItemsSource="{Binding AvailableCompression}"
                     SelectedItem="{Binding SelectedCompression}"
                     />
@@ -150,7 +151,7 @@
                     CornerRadius="5"
                     Height="40"
                     Width="100"
-                    Label="Cancel"
+                    Label="{lex:Loc Btn_Cancel}"
                     MyBtnClickEvent="CancelBtn_Click"
                 />
                 <c:CustomButton 
@@ -159,7 +160,7 @@
                     CornerRadius="5"
                     Height="40"
                     Width="180"
-                    Label="Optimize"
+                    Label="{lex:Loc Btn_Optimize}"
                     MyBtnClickEvent="OptimizeTexture_Click"
                 />
             </StackPanel>

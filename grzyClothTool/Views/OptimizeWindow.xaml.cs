@@ -224,7 +224,7 @@ namespace grzyClothTool.Views
             if (!IsTextureDownsizeEnabled && !IsTextureCompressionEnabled)
             {
                 Close();
-                CustomMessageBox.Show("No optimization options selected");
+                CustomMessageBox.Show(Lang.T("Opt_NoOptions"), Lang.T("Title_Warning"));
                 return;
             }
 

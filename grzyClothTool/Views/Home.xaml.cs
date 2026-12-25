@@ -81,43 +81,80 @@ namespace grzyClothTool.Views
 
         public bool ShowNoRecentProjects => RecentlyOpened == null || RecentlyOpened.Count == 0;
 
-        private readonly List<string> didYouKnowStrings = [
-            "You can open any existing addon and it will load all properties such as heels or hats.",
-            "You can export an existing project when you are not finished and later import it to continue working on it.",
-            "There is switch to enable dark theme in the settings.",
-            "There is 'live texture' feature in 3d preview? It allows you to see how your texture looks on the model in real time, even after changes.",
-            "You can click SHIFT + DEL to instantly delete a selected drawable, without popup.",
-            "You can click CTRL + DEL to instantly replace a selected drawable with reserved drawable.",
-            "You can reserve your drawables and later change it to real model.",
-            "Supporting me with monthly patreon will speed up the development of the tool!",
-            "You can hover over warning icon to see what is wrong with your drawable or texture.",
+        private static List<string> GetDidYouKnowStrings() => [
+            Lang.T("DYK_1"),
+            Lang.T("DYK_2"),
+            Lang.T("DYK_3"),
+            Lang.T("DYK_4"),
+            Lang.T("DYK_5"),
+            Lang.T("DYK_6"),
+            Lang.T("DYK_7"),
+            Lang.T("DYK_8"),
+            Lang.T("DYK_9"),
         ];
 
-        public string RandomDidYouKnow => didYouKnowStrings[new Random().Next(0, didYouKnowStrings.Count)];
+        public string RandomDidYouKnow
+        {
+            get
+            {
+                var strings = GetDidYouKnowStrings();
+                return strings[new Random().Next(0, strings.Count)];
+            }
+        }
 
         public Home()
         {
             InitializeComponent();
             DataContext = this;
 
-            OtherTools = [
-                new ToolInfo
-                {
-                    Name = "grzyOptimizer",
-                    Description = "Optimize YDD models, reduce polygon and vertex count while maintaining visual quality.",
-                    Url = GlobalConstants.GRZY_TOOLS_URL
-                },
-                new ToolInfo
-                {
-                    Name = "grzyTattooTool",
-                    Description = "Create and edit tattoos with preview and quick addon resource generation for FiveM.",
-                    Url = GlobalConstants.GRZY_TOOLS_URL
-                }
-            ];
+            OtherTools = BuildOtherTools();
 
+            //refresh code-driven strings when the user switches language
             LoadRecentProjects();
 
+            //pair the subscription with Loaded/Unloaded: navigating away unloads the page
+            //(NavigationHelper caches instances), so re-subscribe on every load and
+            //refresh strings immediately to catch language switches made while unloaded
+            Loaded += (_, _) => { Lang.LanguageChanged -= OnLanguageChanged; Lang.LanguageChanged += OnLanguageChanged; };
+            Unloaded += (_, _) => Lang.LanguageChanged -= OnLanguageChanged;
+            Loaded += (_, _) => OnLanguageChanged();
+
             Loaded += Home_Loaded;
+        }
+
+        private static List<ToolInfo> BuildOtherTools() => [
+            new ToolInfo
+            {
+                Name = "grzyOptimizer",
+                Description = Lang.T("Home_ToolOptimizeDesc"),
+                Url = GlobalConstants.GRZY_TOOLS_URL
+            },
+            new ToolInfo
+            {
+                Name = "grzyTattooTool",
+                Description = Lang.T("Home_ToolTattooDesc"),
+                Url = GlobalConstants.GRZY_TOOLS_URL
+            }
+        ];
+
+        private bool _patreonFailed;
+        private bool _releaseFailed;
+
+        private void OnLanguageChanged()
+        {
+            OnPropertyChanged(nameof(RandomDidYouKnow));
+            OtherTools = BuildOtherTools();
+
+            if (_patreonFailed)
+            {
+                PatreonList = [Lang.T("Home_FetchPatreonsFailed")];
+            }
+
+            if (_releaseFailed)
+            {
+                LatestVersion = Lang.T("Home_FetchVersionFailed");
+                ChangelogHighlights = [Lang.T("Home_ChangelogFailed")];
+            }
         }
 
         private void LoadRecentProjects()
@@ -141,7 +178,8 @@ namespace grzyClothTool.Views
             } 
             catch
             {
-                PatreonList = ["Failed to fetch patreons"];
+                _patreonFailed = true;
+                PatreonList = [Lang.T("Home_FetchPatreonsFailed")];
             }
 
             try
@@ -150,8 +188,9 @@ namespace grzyClothTool.Views
             }
             catch
             {
-                LatestVersion = "Unable to fetch version";
-                ChangelogHighlights = ["Failed to load changelog highlights"];
+                _releaseFailed = true;
+                LatestVersion = Lang.T("Home_FetchVersionFailed");
+                ChangelogHighlights = [Lang.T("Home_ChangelogFailed")];
             }
         }
 
@@ -299,8 +338,8 @@ namespace grzyClothTool.Views
                 var mainProjectsFolder = PersistentSettingsHelper.Instance.MainProjectsFolder;
                 if (string.IsNullOrEmpty(mainProjectsFolder))
                 {
-                    Show("Please configure the main projects folder in settings first.", 
-                         "Configuration Required", 
+                    Show(Lang.T("Home_ConfigureFolder"),
+                         Lang.T("Title_ConfigRequired"), 
                          CustomMessageBoxButtons.OKOnly, 
                          CustomMessageBoxIcon.Warning);
                     return;
@@ -308,8 +347,8 @@ namespace grzyClothTool.Views
 
                 if (!Directory.Exists(mainProjectsFolder))
                 {
-                    Show($"Main projects folder does not exist: {mainProjectsFolder}\n\nPlease update it in settings.", 
-                         "Folder Not Found", 
+                    Show(string.Format(Lang.T("Home_FolderMissing"), mainProjectsFolder),
+                         Lang.T("Title_FolderNotFound"), 
                          CustomMessageBoxButtons.OKOnly, 
                          CustomMessageBoxIcon.Warning);
                     return;
@@ -326,8 +365,8 @@ namespace grzyClothTool.Views
 
                 if (projectName.IndexOfAny(Path.GetInvalidFileNameChars()) >= 0)
                 {
-                    Show("Project name contains invalid characters. Please choose a different name.", 
-                         "Invalid Name", 
+                    Show(Lang.T("Home_InvalidName"),
+                         Lang.T("Title_InvalidName"), 
                          CustomMessageBoxButtons.OKOnly, 
                          CustomMessageBoxIcon.Warning);
                     return;
@@ -408,7 +447,7 @@ namespace grzyClothTool.Views
             {
                 OpenFileDialog openFileDialog = new()
                 {
-                    Title = "Open Save File",
+                    Title = Lang.T("Title_OpenSave"),
                     Filter = "Save files (*.json)|*.json|All files (*.*)|*.*",
                     Multiselect = false
                 };
@@ -442,8 +481,8 @@ namespace grzyClothTool.Views
                 {
                     if (!File.Exists(filePath))
                     {
-                        Show("This save file no longer exists.", 
-                             "File Not Found", 
+                        Show(Lang.T("Home_SaveGone"),
+                             Lang.T("Title_SaveNotFound"), 
                              CustomMessageBoxButtons.OKOnly, 
                              CustomMessageBoxIcon.Warning);
                         

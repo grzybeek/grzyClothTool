@@ -1,0 +1,469 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Language Name="日本語" Culture="ja-JP">
+  <!-- Navigation / common -->
+  <String Key="Back" Value="戻る" />
+  <String Key="Settings" Value="設定" />
+
+  <!-- Settings page: polygon limits -->
+  <String Key="Settings_PolygonLimit" Value="Drawable ポリゴン数の上限" />
+  <String Key="Settings_PolygonLimit_Hint" Value="Drawable のポリゴン数の上限を設定します。この数を超えると警告が表示されます" />
+  <String Key="Settings_LodHigh" Value="高 LOD" />
+  <String Key="Settings_LodMedium" Value="中 LOD" />
+  <String Key="Settings_LodLow" Value="低 LOD" />
+
+  <!-- Settings page: texture resolution limits -->
+  <String Key="Settings_TextureLimits" Value="テクスチャ解像度の上限" />
+  <String Key="Settings_TextureLimits_Hint" Value="テクスチャの種類ごとに最大解像度を設定します。幅または高さが上限を超えると警告が表示されます" />
+  <String Key="Settings_TextureDiffuse" Value="ディフューズ" />
+  <String Key="Settings_TextureNormal" Value="ノーマル" />
+  <String Key="Settings_TextureSpecular" Value="スペキュラー" />
+
+  <!-- Settings page: drawable list grouping -->
+  <String Key="Settings_Grouping" Value="Drawable リストのグループ化" />
+  <String Key="Settings_Grouping_Hint" Value="Drawable リストに表示されるセクション見出しを制御します。" />
+  <String Key="Settings_Grouping_None" Value="なし - 分類なしのフラットなリスト" />
+  <String Key="Settings_Grouping_ByType" Value="タイプ別 - 服やプロップの種類ごとに分類" />
+  <String Key="Settings_Grouping_ByGroup" Value="グループ別 - カスタムグループごとに分類" />
+  <String Key="Settings_Grouping_Both" Value="両方 - カスタムグループが先、中にタイプ" />
+
+  <!-- Settings page: drawables per addon -->
+  <String Key="Settings_PerAddon" Value="アドオンあたりの Drawable 数" />
+  <String Key="Settings_PerAddon_Hint" Value="新しいアドオンが作成されるまでに、1 つのアドオンへ格納される各タイプの Drawable の最大数です。変更すると既存のアドオンが再編成されます。" />
+  <String Key="Settings_PerAddon_MaxNumber" Value="アドオンあたりの最大 Drawable 数 (0-255)" />
+
+  <!-- Settings page: general -->
+  <String Key="Settings_General" Value="一般設定" />
+  <String Key="Settings_MainProjectsFolder" Value="メインプロジェクトフォルダー" />
+  <String Key="Settings_MainProjectsFolder_Desc" Value="すべての衣装プロジェクトを保存するメインフォルダー" />
+  <String Key="Settings_MainProjectsFolder_Title" Value="メインプロジェクトフォルダーを選択" />
+  <String Key="Settings_GTAVPath" Value="現在の GTA5 パス" />
+  <String Key="Settings_GTAVPath_Desc" Value="3D プレビューには GTA5 のパスが必要です" />
+  <String Key="Settings_GTAVPath_Title" Value="GTA V のパスを選択" />
+  <String Key="Settings_DisplayDrawablePath" Value="Drawable パスを表示" />
+  <String Key="Settings_DisplayDrawablePath_Desc" Value="有効にすると、選択した Drawable のパスが表示されます" />
+  <String Key="Settings_AutoDeleteFiles" Value="Drawable ファイルを自動削除" />
+  <String Key="Settings_AutoDeleteFiles_Desc" Value="有効にすると、アドオンから Drawable を削除した際に関連ファイルが自動的に削除されます" />
+  <String Key="Settings_AutoDeleteFiles_Warning" Value="警告：この機能は PC 上のファイルを変更・削除します。削除されたファイルは元に戻せません。&#x0a;&#x0a;本当に有効にしますか？" />
+  <String Key="Settings_MarkNewDrawables" Value="新しい Drawable をマーク" />
+  <String Key="Settings_MarkNewDrawables_Desc" Value="有効にすると、新しい Drawable に黄色の点が付きます" />
+
+  <!-- Settings page: language -->
+  <String Key="Settings_Language" Value="言語" />
+  <String Key="Settings_Language_Desc" Value="インターフェースの言語を選択します。言語は Languages フォルダーから読み込まれます - 新しい XML ファイルを追加すると言語を追加できます。" />
+
+  <!-- ===== MainWindow ===== -->
+  <String Key="Menu_Project" Value="プロジェクト(_P)" />
+  <String Key="Menu_BackToHome" Value="ホーム画面に戻る(_B)" />
+  <String Key="Menu_Save" Value="保存(_S)" />
+  <String Key="Menu_OpenAddon" Value="アドオンを開く(_O)" />
+  <String Key="Menu_OpenAddonTip" Value="アドオンファイルを開きます（現在のプロジェクトを置き換えます）" />
+  <String Key="Menu_AddAddon" Value="アドオンを追加(_A)" />
+  <String Key="Menu_AddAddonTip" Value="アドオンファイルを現在のプロジェクトに追加します" />
+  <String Key="Menu_ImportProject" Value="プロジェクトをインポート(_I)" />
+  <String Key="Menu_ExportProject" Value="プロジェクトをエクスポート(_E)" />
+  <String Key="Menu_Settings" Value="設定(_S)" />
+  <String Key="Menu_View" Value="表示(_V)" />
+  <String Key="Menu_Logs" Value="ログ(_L)" />
+  <String Key="Menu_DuplicateInspector" Value="重複インスペクター(_D)" />
+  <String Key="Link_Discord" Value="Discord" />
+  <String Key="Link_SourceCode" Value="ソースコード" />
+  <String Key="Link_Support" Value="開発を支援する！" />
+  <String Key="Dock_3DPreview" Value="3D プレビュー" />
+
+  <!-- ===== Common buttons / titles ===== -->
+  <String Key="Btn_Close" Value="閉じる" />
+  <String Key="Btn_Cancel" Value="キャンセル" />
+  <String Key="Btn_Open" Value="開く" />
+  <String Key="Btn_Refresh" Value="更新" />
+  <String Key="Btn_SelectAll" Value="すべて選択" />
+  <String Key="Btn_SelectNone" Value="選択解除" />
+  <String Key="Btn_Confirm" Value="確定" />
+  <String Key="Btn_Create" Value="作成" />
+  <String Key="Btn_Continue" Value="続行" />
+  <String Key="Btn_Preview" Value="プレビュー" />
+  <String Key="Btn_Browse" Value="参照..." />
+  <String Key="Title_Error" Value="エラー" />
+  <String Key="Title_Info" Value="情報" />
+  <String Key="Title_Warning" Value="警告" />
+  <String Key="Title_Success" Value="成功" />
+  <String Key="Title_ConfirmDelete" Value="削除の確認" />
+  <String Key="Title_ConfirmBulkDelete" Value="一括削除の確認" />
+  <String Key="Title_ConfirmDeleteAll" Value="すべての重複を削除する確認" />
+  <String Key="Title_SetupRequired" Value="セットアップが必要です" />
+  <String Key="Title_ConfigRequired" Value="設定が必要です" />
+  <String Key="Title_FolderNotFound" Value="フォルダーが見つかりません" />
+  <String Key="Title_InvalidName" Value="無効な名前" />
+  <String Key="Title_OpenSave" Value="セーブファイルを開く" />
+  <String Key="Title_SaveNotFound" Value="ファイルが見つかりません" />
+  <String Key="Title_NoDrawables" Value="Drawable が見つかりません" />
+  <String Key="Title_DeleteDrawable" Value="Drawable を削除" />
+  <String Key="Title_NoProject" Value="プロジェクトなし" />
+  <String Key="Title_FilesNotAccessible" Value="ファイルにアクセスできません" />
+  <String Key="Title_DragDropError" Value="ドラッグ＆ドロップエラー" />
+  <String Key="Title_DuplicateDetected" Value="重複する Drawable を検出" />
+  <String Key="Title_AddonFull" Value="アドオンが一杯です" />
+  <String Key="Title_BrokenSave" Value="壊れたセーブファイル" />
+  <String Key="Title_BackupLoaded" Value="バックアップを読み込みました" />
+  <String Key="Title_UnsavedChanges" Value="未保存の変更" />
+  <String Key="Title_NothingToExport" Value="エクスポートする項目がありません" />
+
+  <!-- ===== CustomMessageBox buttons ===== -->
+  <String Key="MsgBox_OK" Value="OK" />
+  <String Key="MsgBox_Cancel" Value="キャンセル" />
+  <String Key="MsgBox_Yes" Value="はい" />
+  <String Key="MsgBox_No" Value="いいえ" />
+  <String Key="MsgBox_OpenFolder" Value="フォルダーを開く" />
+  <String Key="MsgBox_Delete" Value="削除" />
+  <String Key="MsgBox_Replace" Value="置き換え" />
+  <String Key="MsgBox_Male" Value="男性" />
+  <String Key="MsgBox_Female" Value="女性" />
+
+  <!-- ===== Home ===== -->
+  <String Key="Home_StartJourney" Value="制作をはじめよう" />
+  <String Key="Home_CreateNewProject" Value="新しいプロジェクトを作成" />
+  <String Key="Home_ImportProject" Value="プロジェクトをインポート" />
+  <String Key="Home_OpenAddon" Value="アドオンを開く" />
+  <String Key="Home_OpenSave" Value="セーブを開く" />
+  <String Key="Home_RecentlyOpened" Value="最近開いた項目" />
+  <String Key="Home_SelfContained" Value="自己完結型" />
+  <String Key="Home_External" Value="外部参照型" />
+  <String Key="Home_AddonsSuffix" Value=" 個のアドオン" />
+  <String Key="Home_DrawablesSuffix" Value=" 個の Drawable" />
+  <String Key="Home_LastModified" Value="最終更新： " />
+  <String Key="Home_NoRecentProjects" Value="最近のプロジェクトはありません" />
+  <String Key="Home_ExploreTools" Value="私の他のツールを見る" />
+  <String Key="Home_ClickToLearnMore" Value="クリックして詳細を見る" />
+  <String Key="Home_DidYouKnow" Value="ご存知でしたか？" />
+  <String Key="Home_LatestChanges" Value="最新の更新内容" />
+  <String Key="Home_VersionPrefix" Value="バージョン： " />
+  <String Key="Home_ViewChangelog" Value="GitHub で更新履歴の全文を見る" />
+  <String Key="Home_Supporters" Value="支援者" />
+  <String Key="Home_ToolOptimizeDesc" Value="YDD モデルを最適化し、見た目の品質を保ちながらポリゴン数と頂点数を削減します。" />
+  <String Key="Home_ToolTattooDesc" Value="プレビュー付きでタトゥーを作成・編集し、FiveM 用のアドオンリソースを素早く生成できます。" />
+  <String Key="Home_FetchPatreonsFailed" Value="Patreon 支援者の一覧を取得できませんでした" />
+  <String Key="Home_FetchVersionFailed" Value="バージョン情報を取得できません" />
+  <String Key="Home_ChangelogFailed" Value="更新履歴のハイライトを読み込めませんでした" />
+
+  <!-- ===== Did you know ===== -->
+  <String Key="DYK_1" Value="既存のアドオンを開くと、ヒールや帽子などのすべてのプロパティが読み込まれます。" />
+  <String Key="DYK_2" Value="作業途中のプロジェクトをエクスポートしておけば、後でインポートして続きから作業できます。" />
+  <String Key="DYK_3" Value="設定にはダークテーマを有効にする切り替えがあります。" />
+  <String Key="DYK_4" Value="3D プレビューには「ライブテクスチャ」機能があります。変更後のテクスチャがモデル上にリアルタイムで表示されます。" />
+  <String Key="DYK_5" Value="SHIFT + DEL キーを押すと、ポップアップなしで選択中の Drawable を即座に削除できます。" />
+  <String Key="DYK_6" Value="CTRL + DEL キーを押すと、選択中の Drawable を予約スロットに即座に置き換えられます。" />
+  <String Key="DYK_7" Value="Drawable を予約しておき、後で実際のモデルに差し替えることができます。" />
+  <String Key="DYK_8" Value="Patreon で月額支援していただけると、ツールの開発が加速します！" />
+  <String Key="DYK_9" Value="警告アイコンにマウスを合わせると、Drawable やテクスチャの問題内容を確認できます。" />
+
+  <!-- ===== ProjectWindow ===== -->
+  <String Key="PW_Drawables" Value="Drawable" />
+  <String Key="PW_Search" Value="検索..." />
+  <String Key="PW_AddDrawables" Value="DRAWABLE を追加" />
+  <String Key="PW_SelectFolderAuto" Value="フォルダーを選択（自動）" />
+  <String Key="PW_SelectFilesFemale" Value="ファイルを選択（女性として）" />
+  <String Key="PW_SelectFolderFemale" Value="フォルダーを選択（女性として）" />
+  <String Key="PW_SelectFilesMale" Value="ファイルを選択（男性として）" />
+  <String Key="PW_SelectFolderMale" Value="フォルダーを選択（男性として）" />
+  <String Key="PW_DeleteTip" Value="選択中の Drawable を削除" />
+  <String Key="PW_3DPreview" Value="3D プレビュー" />
+  <String Key="PW_Build" Value="リソースをビルド" />
+
+  <!-- ===== SelectedDrawable ===== -->
+  <String Key="SD_NoDrawableSelected" Value="Drawable が選択されていません" />
+  <String Key="SD_SelectPrompt" Value="リストから Drawable を選択すると、プロパティを表示・編集できます" />
+  <String Key="SD_ReservedTitle" Value="予約 Drawable" />
+  <String Key="SD_ReservedDesc" Value="これは予約スロットの Drawable であるため、編集できません。" />
+  <String Key="SD_ReplaceReserved" Value="予約 DRAWABLE を置き換え" />
+  <String Key="SD_OptionsDisabled" Value="オプションは無効です" />
+  <String Key="SD_Warning" Value="警告" />
+  <String Key="SD_MismatchWarning" Value="選択された Drawable は完全には一致していません。Drawable のオプションを編集するには、同じものを選択するか、下のボタンで強制的に上書きしてください。" />
+  <String Key="SD_OverrideEnabled" Value="上書きは有効" />
+  <String Key="SD_OverrideDisabledDesc" Value="種類の異なる Drawable に対して上書きは有効にできません。同じ種類の Drawable だけを選択してください" />
+  <String Key="SD_DrawableOptions" Value="Drawable オプション" />
+  <String Key="SD_PreviewOptions" Value="プレビューオプション" />
+  <String Key="SD_Organization" Value="整理" />
+  <String Key="SD_Audio" Value="オーディオ" />
+  <String Key="SD_RenderFlag" Value="描画フラグ" />
+  <String Key="SD_HasSkin" Value="スキンあり" />
+  <String Key="SD_Flags" Value="フラグ" />
+  <String Key="SD_HidesHair" Value="髪を隠す" />
+  <String Key="SD_EnableHairScale" Value="髪スケールを有効化" />
+  <String Key="SD_HairScale" Value="髪スケール" />
+  <String Key="SD_EnableHighHeels" Value="ハイヒールを有効化" />
+  <String Key="SD_HighHeelsAmount" Value="ハイヒールの高さ" />
+  <String Key="SD_RunPreviewToEnable" Value="3D プレビューを実行するとオプションが有効になります" />
+  <String Key="SD_KeepPreview" Value="プレビューを保持" />
+  <String Key="SD_Group" Value="グループ" />
+  <String Key="SD_MultipleGroups" Value="（複数のグループ）" />
+  <String Key="SD_Tags" Value="タグ" />
+  <String Key="SD_DisplayName" Value="表示名" />
+  <String Key="SD_DrawableType" Value="Drawable タイプ" />
+  <String Key="SD_Sex" Value="性別" />
+  <String Key="SD_FirstPersonFile" Value="一人称視点ファイル" />
+  <String Key="SD_ClothPhysicsFile" Value="布物理ファイル (.yld)" />
+  <String Key="SD_Textures" Value="テクスチャ" />
+  <String Key="SD_Embedded" Value="埋め込み" />
+  <String Key="SD_TipTexWarning" Value="少なくとも 1 つのテクスチャに警告があります" />
+  <String Key="SD_TipEmbeddedWarning" Value="少なくとも 1 つの埋め込みテクスチャに警告があります" />
+  <String Key="SD_TipOptimized" Value="このテクスチャはリソースビルド時に最適化されます" />
+  <String Key="SD_TipNotFound" Value="テクスチャが見つかりません。この .ytd は空の可能性が高いです" />
+  <String Key="SD_AddTextures" Value="テクスチャを追加" />
+  <String Key="SD_DeleteSelected" Value="選択項目を削除" />
+  <String Key="SD_Menu_Remove" Value="削除" />
+  <String Key="Menu_Replace" Value="置き換え" />
+  <String Key="Menu_OpenFileLocation" Value="ファイルの場所を開く" />
+  <String Key="SD_Menu_ExportYTD" Value="YTD としてエクスポート" />
+  <String Key="SD_Menu_TexDDS" Value="テクスチャを DDS としてエクスポート" />
+  <String Key="SD_Menu_TexPNG" Value="テクスチャを PNG としてエクスポート" />
+  <String Key="SD_TipReplacement" Value="これは置き換え用のテクスチャです" />
+  <String Key="SD_Menu_Rename" Value="名前を変更" />
+  <String Key="SD_Menu_ExportDDS" Value="DDS としてエクスポート" />
+  <String Key="SD_Menu_ExportPNG" Value="PNG としてエクスポート" />
+  <String Key="SD_ForceOverride" Value="強制上書き" />
+  <String Key="SD_OverrideOff" Value="上書きは無効" />
+  <String Key="SD_OptimizeTexture" Value="テクスチャを最適化" />
+  <String Key="SD_UndoOptimize" Value="最適化を元に戻す" />
+  <String Key="SD_NotAvailable" Value="なし" />
+  <String Key="SD_SelectedCount" Value="{0} 個の Drawable を選択中" />
+  <String Key="SD_ExportError" Value="エクスポートエラー" />
+  <String Key="SD_ExportErrorBody" Value="エクスポート中にエラーが発生しました：{0}" />
+  <String Key="Preview_GTAIssue" Value="3D プレビューを利用できません（GTA5 のインストールに問題 - ログを参照）" />
+  <String Key="Preview_GPUIssue" Value="3D プレビューを利用できません（GPU/グラフィックエラー - ログを参照）" />
+  <String Key="DI_NoDuplicates" Value="重複は見つかりませんでした" />
+  <String Key="PSD_Open" Value="開く" />
+  <String Key="PSD_FoundDrawablesIn" Value="{1} 個の .meta ファイルから {0} 個の Drawable を見つけました" />
+  <String Key="PSD_FoundDrawables" Value="{0} 個の Drawable を見つけました" />
+
+  <!-- ===== DrawableList / misc controls ===== -->
+  <String Key="DL_ShowInDupInspector" Value="重複インスペクターで表示" />
+  <String Key="DL_IgnoreWarnings" Value="警告を無視" />
+  <String Key="DL_Delete" Value="削除" />
+  <String Key="DL_DuplicateToOpposite" Value="逆の性別に複製" />
+  <String Key="DL_MoveToAnotherAddon" Value="別のアドオンへ移動" />
+  <String Key="DL_Move" Value="移動" />
+  <String Key="DL_ExportYDD" Value="YDD としてエクスポート" />
+  <String Key="DL_ExportYDDTex" Value="テクスチャ付き YDD としてエクスポート" />
+  <String Key="DL_ExportTexDDS" Value="テクスチャのみ DDS としてエクスポート" />
+  <String Key="DL_ExportTexPNG" Value="テクスチャのみ PNG としてエクスポート" />
+  <String Key="DL_Reserved" Value="予約" />
+  <String Key="DL_New" Value="新規" />
+  <String Key="DL_Selected" Value="選択中" />
+  <String Key="Btn_Add" Value="追加" />
+  <String Key="Tip_ClearGroup" Value="グループを解除" />
+  <String Key="Preview_Unavailable" Value="3D プレビューを利用できません - 設定で有効な GTA5 のパスを指定してください" />
+  <String Key="Preview_DisabledErrors" Value="エラーが発生したため 3D プレビューは無効です（ログを参照）" />
+
+  <!-- ===== DuplicateBatchDialog ===== -->
+  <String Key="Dup_Title" Value="重複する Drawable を検出" />
+  <String Key="Dup_Desc" Value="以下の Drawable は既存の項目と重複している可能性があります。追加する項目を選択してください：" />
+  <String Key="Dup_CancelAll" Value="すべてキャンセル" />
+
+  <!-- ===== ProjectSetupDialog ===== -->
+  <String Key="PSD_Title" Value="プロジェクト設定" />
+  <String Key="PSD_ProjectName" Value="プロジェクト名" />
+  <String Key="PSD_ProjectType" Value="プロジェクトタイプ" />
+  <String Key="PSD_SelfContained" Value="自己完結型" />
+  <String Key="PSD_SelfContainedDesc" Value="ファイルはプロジェクトフォルダーにコピーされます。プロジェクトの移動や共有が簡単になります。" />
+  <String Key="PSD_External" Value="外部参照型" />
+  <String Key="PSD_ExternalDesc" Value="ファイルは元の場所に残ります。ディスク容量は節約できますが、移動には向きません。" />
+  <String Key="PSD_ExternalWarning" Value="元のファイルを移動または削除すると、プロジェクトが壊れます。" />
+  <String Key="PSD_CreateNewTitle" Value="新しいプロジェクトを作成" />
+  <String Key="PSD_OpenAddonTitle" Value="既存のアドオンを開く" />
+  <String Key="PSD_ExistsInline" Value="&quot;{0}&quot; という名前のプロジェクトは既に存在します。続行すると上書きされます。" />
+  <String Key="PSD_ExistsTitle" Value="プロジェクトが既に存在します" />
+  <String Key="PSD_ExistsOverwrite" Value="&quot;{0}&quot; という名前のプロジェクトは既に存在します。&#x0a;&#x0a;上書きしますか？この操作は元に戻せません。" />
+
+  <!-- ===== BuildWindow ===== -->
+  <String Key="Build_Title" Value="grzyClothTool - リソースをビルド" />
+  <String Key="Build_SelectType" Value="リソースタイプを選択" />
+  <String Key="Build_Singleplayer" Value="シングルプレイヤー" />
+  <String Key="Build_ProjectName" Value="プロジェクト名" />
+  <String Key="Build_OutputFolder" Value="出力フォルダー" />
+  <String Key="Build_SeparateAddons" Value="アドオンを個別のリソースとしてビルド" />
+  <String Key="Build_Button" Value="リソースをビルド" />
+  <String Key="Build_PathError" Value="ビルドパスを特定できませんでした。プロジェクト設定を確認してください。" />
+  <String Key="Build_NoDrawables" Value="Drawable が見つかりません。リソースをビルドするには Drawable を追加してください。" />
+  <String Key="Build_FillFields" Value="すべての項目を入力してください。プロジェクトが読み込まれていることを確認してください。" />
+  <String Key="Build_Done" Value="ビルド完了、所要時間：{0}" />
+  <String Key="Build_DoneTitle" Value="ビルド完了" />
+  <String Key="Build_Failed" Value="ビルドに失敗しました：&#x0a;&#x0a;{0}" />
+  <String Key="Build_NameEmpty" Value="プロジェクト名を空にすることはできません" />
+  <String Key="Build_NameMinLen" Value="プロジェクト名は 3 文字以上にする必要があります" />
+  <String Key="Build_NameMaxLen" Value="プロジェクト名は 50 文字を超えることはできません" />
+  <String Key="Build_NameChars" Value="プロジェクト名には小文字、数字、アンダースコアのみを使用できます" />
+
+  <!-- ===== OptimizeWindow ===== -->
+  <String Key="Opt_Title" Value="テクスチャを最適化" />
+  <String Key="Opt_CurrentTexture" Value="現在のテクスチャ" />
+  <String Key="Opt_OutputTexture" Value="出力テクスチャ" />
+  <String Key="Opt_Name" Value="名前： " />
+  <String Key="Opt_Compression" Value="圧縮形式： " />
+  <String Key="Opt_Width" Value="幅： " />
+  <String Key="Opt_Height" Value="高さ： " />
+  <String Key="Opt_Mipmaps" Value="Mipmap 数： " />
+  <String Key="Opt_DownscaleSize" Value="テクスチャサイズを縮小" />
+  <String Key="Opt_SelectSize" Value="テクスチャサイズを選択" />
+  <String Key="Opt_ChangeCompression" Value="テクスチャの圧縮形式を変更" />
+  <String Key="Opt_SelectCompression" Value="圧縮形式を選択" />
+  <String Key="Opt_QualityNote" Value="ここでテクスチャサイズを変更すると品質が低下します。品質を保ちたい場合は、3D ソフトとテクスチャベイクで行う必要があります。" />
+  <String Key="Btn_Optimize" Value="最適化" />
+  <String Key="Opt_NoOptions" Value="最適化オプションが選択されていません" />
+
+  <!-- ===== DrawableImportResolveWindow ===== -->
+  <String Key="DIR_Title" Value="Drawable インポートの解決" />
+  <String Key="DIR_ShowResolved" Value="解決済みを表示" />
+  <String Key="DIR_Gender" Value="性別" />
+  <String Key="DIR_ApplyGender" Value="性別を適用" />
+  <String Key="DIR_AssetType" Value="アセットタイプ" />
+  <String Key="DIR_DrawableType" Value="Drawable タイプ" />
+  <String Key="DIR_ApplyProperties" Value="プロパティを適用" />
+
+  <!-- ===== DuplicateInspectorWindow ===== -->
+  <String Key="DI_Title" Value="重複インスペクター" />
+  <String Key="DI_FoundGroups" Value="{0} グループの重複が見つかりました" />
+  <String Key="DI_DeleteAllExceptFirst" Value="先頭以外をすべて削除" />
+  <String Key="DI_DeleteAllDuplicates" Value="重複をすべて削除" />
+  <String Key="DI_ConfirmDelete" Value="本当に '{0}' を削除しますか？" />
+  <String Key="DI_ConfirmBulk" Value="このグループ内の重複項目 {0} 個を削除し、最初の 1 つだけを残します。&#x0a;&#x0a;よろしいですか？" />
+  <String Key="DI_ConfirmDeleteAll" Value="{1} 個の重複グループにわたって重複項目 {0} 個を削除し、各グループの最初の項目を残します。&#x0a;&#x0a;よろしいですか？" />
+  <String Key="DI_AllResolved" Value="すべての重複が解決されました！" />
+  <String Key="DI_DeletedResolved" Value="重複項目を {0} 個削除しました！&#x0a;&#x0a;すべての重複が解決されました！" />
+  <String Key="DI_DeletedOneResolved" Value="重複項目を 1 個削除しました！&#x0a;&#x0a;すべての重複が解決されました！" />
+  <String Key="DI_Deleted" Value="重複項目を {0} 個削除しました！" />
+  <String Key="DI_DeletedOne" Value="重複項目を 1 個削除しました！" />
+
+  <!-- ===== FirstRunSetupWindow ===== -->
+  <String Key="FR_Title" Value="grzyClothTool へようこそ - 初回セットアップ" />
+  <String Key="FR_Welcome" Value="grzyClothTool へようこそ！" />
+  <String Key="FR_FirstTimeSetup" Value="初回セットアップ" />
+  <String Key="FR_SelectMainFolder" Value="メインプロジェクトフォルダーを選択" />
+  <String Key="FR_MainFolderDesc" Value="すべての自己完結型プロジェクトを保存するメインフォルダーを選択してください。" />
+  <String Key="FR_Example" Value="例： " />
+  <String Key="FR_SelectFolderFirst" Value="続行する前にメインフォルダーを選択してください。" />
+  <String Key="FR_NoRootDrive" Value="ルートドライブ（例： C:\）をメインフォルダーとして使用することはできません。サブフォルダーを選択または作成してください。" />
+  <String Key="FR_AccessDenied" Value="アクセスが拒否されました。書き込み権限のあるフォルダーを選択してください。" />
+  <String Key="FR_QuitConfirm" Value="アプリケーションを使用し続けるには、メインフォルダーを選択する必要があります。&#x0a;&#x0a;アプリケーションを終了します。よろしいですか？" />
+
+  <!-- ===== Log / Accounts / Splash ===== -->
+  <String Key="Log_Title" Value="ログ" />
+  <String Key="Log_Timestamp" Value="タイムスタンプ" />
+  <String Key="Log_Message" Value="メッセージ" />
+  <String Key="Acc_PatreonInfo" Value="Patreon 情報" />
+  <String Key="Acc_Login" Value="ログイン" />
+  <String Key="Acc_Logout" Value="ログアウト" />
+  <String Key="Acc_LoginFailed" Value="ログインに失敗しました" />
+  <String Key="Splash_Loading" Value="読み込み中..." />
+
+  <!-- ===== Popups (SaveHelper / FileHelper / Home / MainWindow / ProjectWindow / AddonManager / SelectedDrawable / DrawableList) ===== -->
+  <String Key="Save_UnsavedConfirm" Value="未保存の変更があります。この操作を続行しますか？" />
+  <String Key="Save_BrokenFile" Value="このセーブファイルは読み込めず、壊れている可能性があります。&#x0a;&#x0a;セーブファイル：&#x0a;{0}&#x0a;&#x0a;エラー：&#x0a;{1}&#x0a;&#x0a;{2} 件のバックアップセーブが見つかりました。最新のバックアップは {3} に作成されました。&#x0a;&#x0a;代わりに最新の正常なバックアップを読み込みますか？" />
+  <String Key="Save_BackupLoaded" Value="バックアップセーブを読み込みました：&#x0a;{0}" />
+  <String Key="File_OpenLocError" Value="ファイルの場所を開こうとした際にエラーが発生しました：{0}" />
+  <String Key="Home_ConfigureFolder" Value="先に設定でメインプロジェクトフォルダーを構成してください。" />
+  <String Key="Home_FolderMissing" Value="メインプロジェクトフォルダーが存在しません：{0}&#x0a;&#x0a;設定で更新してください。" />
+  <String Key="Home_InvalidName" Value="プロジェクト名に無効な文字が含まれています。別の名前を選んでください。" />
+  <String Key="Home_SaveGone" Value="このセーブファイルは既に存在しません。" />
+  <String Key="MW_SelectMeta" Value=".meta ファイルを選択" />
+  <String Key="MW_SelectMetaAdd" Value="追加する .meta ファイルを選択" />
+  <String Key="MW_ImportTitle" Value="プロジェクトをインポート" />
+  <String Key="MW_ExportTitle" Value="プロジェクトをエクスポート" />
+  <String Key="MW_NoMeta" Value="有効な .meta ファイルが選択されていません。" />
+  <String Key="MW_NoYdd" Value="選択された .meta ファイルに対応する Drawable ファイル (.ydd) が見つかりませんでした。&#x0a;&#x0a;.ydd ファイルが .meta ファイルと同じディレクトリー、またはそのサブディレクトリーにあることを確認してください。" />
+  <String Key="PW_NoSelection" Value="Drawable が選択されていません" />
+  <String Key="PW_DeleteOne" Value="この Drawable を削除してもよろしいですか？（{0}）" />
+  <String Key="PW_DeleteMany" Value="選択された {0} 個の Drawable を削除してもよろしいですか？" />
+  <String Key="PW_DeleteNumbersNote" Value="&#x0a;これより後のすべての Drawable の番号が変わります！&#x0a;&#x0a;代わりに予約スロットへ置き換えますか？" />
+  <String Key="PW_NoProject" Value="現在読み込まれているプロジェクトがありません。先にプロジェクトを作成または開いてください。" />
+  <String Key="PW_DropError" Value="ドロップされたファイルの処理中にエラーが発生しました：&#x0a;&#x0a;{0}" />
+  <String Key="AM_DuplicatePopup" Value="重複する Drawable が検出されました！&#x0a;&#x0a;追加しようとしている Drawable は次の項目と同一のようです：&#x0a;{0}&#x0a;&#x0a;この新しい Drawable は追加されますが、重複としてマークされます。&#x0a;&#x0a;続行しますか？" />
+  <String Key="AM_NoYddMeta" Value="選択された .meta ファイルに対応する .ydd ファイルが見つかりません（{0}）" />
+  <String Key="AM_NoYmtMeta" Value="選択された .meta ファイルに対応する .ymt ファイルが見つかりません（{0}）" />
+  <String Key="AddonTab_Name" Value="Addon {0}" />
+  <String Key="SD_MaxTextures" Value="1 つの Drawable に追加できるテクスチャは最大 {0} 個までです！" />
+  <String Key="SD_LimitReached" Value="テクスチャ {0} 個の上限に達しました。最後に追加されたテクスチャ：{1}。" />
+  <String Key="SD_MixedState" Value="最適化済みのテクスチャと未最適化のテクスチャが混在しています。同じ状態のテクスチャを選択してください。" />
+  <String Key="SD_DropTexError" Value="ドロップされたテクスチャファイルの処理中にエラーが発生しました：&#x0a;&#x0a;{0}" />
+  <String Key="SD_SizeMismatch" Value="テクスチャ {0} のサイズが他のテクスチャと一致しません！" />
+  <String Key="SD_ReplaceFailed" Value="テクスチャの置き換えに失敗しました：{0}" />
+  <String Key="SD_ReplaceEmbeddedFailed" Value="埋め込みテクスチャの置き換えに失敗しました：{0}" />
+  <String Key="SD_NothingToExport" Value="この埋め込みテクスチャは欠落しているため、エクスポートできる画像データがありません。" />
+  <String Key="SD_RenameTitle" Value="埋め込みテクスチャの名前を変更" />
+  <String Key="SD_EnterName" Value="新しい名前を入力：" />
+  <String Key="DL_AddonFull" Value="選択されたアドオンには、選択中の Drawable を収める余裕がありません。" />
+  <String Key="DL_IgnoreConfirm" Value="警告を無視しても、この Drawable の警告アイコンが隠れるだけです。アセット自体には修正が必要な可能性があり、このオプションを無効にすると警告は再び表示されます。&#x0a;&#x0a;この Drawable の警告を無視しますか？" />
+  <String Key="DL_DupFailed" Value="Drawable の複製に失敗しました：{0}" />
+  <String Key="DL_ReplaceFailed" Value="Drawable の置き換えに失敗しました：{0}" />
+  <!-- 3D preview (CodeWalker CustomPedsForm) -->
+  <String Key="Pv_Initialising" Value="初期化中" />
+  <String Key="Pv_Scanning" Value="スキャン中..." />
+  <String Key="Pv_Geometries" Value="{0} 個のジオメトリ" />
+  <String Key="Pv_Status" Value="描画: {0} ジオメトリ、読み込み: {1} dr、{2} tx、Vram: {3}、Fps: {4}" />
+  <String Key="Pv_LoadingTimecycles" Value="タイムサイクルを読み込み中..." />
+  <String Key="Pv_TimecycleFailed" Value="警告：タイムサイクルの読み込みに失敗しました" />
+  <String Key="Pv_LoadingMaterials" Value="マテリアルを読み込み中..." />
+  <String Key="Pv_MaterialsFailed" Value="警告：マテリアルの読み込みに失敗しました" />
+  <String Key="Pv_LoadingWeather" Value="天気を読み込み中..." />
+  <String Key="Pv_WeatherFailed" Value="警告：天気の読み込みに失敗しました" />
+  <String Key="Pv_LoadingClouds" Value="雲を読み込み中..." />
+  <String Key="Pv_CloudsWarning" Value="警告：雲の読み込みに失敗しました" />
+  <String Key="Pv_GtaFilesCorrupted" Value="エラー：GTA V のファイルが見つからないか、破損しています。3D プレビューは利用できません。" />
+  <String Key="Pv_KeysNotFound" Value="キーが見つかりません！これは発生しないはずです。" />
+  <String Key="Pv_ShaderError" Value="シェーダーの読み込みエラー！" />
+  <String Key="Pv_Error" Value="エラー" />
+  <String Key="Pv_TabPed" Value="ペッド" />
+  <String Key="Pv_TabModels" Value="モデル" />
+  <String Key="Pv_TabTextures" Value="テクスチャ" />
+  <String Key="Pv_TabOptions" Value="オプション" />
+  <String Key="Pv_TabCamera" Value="カメラ" />
+  <String Key="Pv_Ped" Value="ペッド：" />
+  <String Key="Pv_Custom" Value="カスタム：" />
+  <String Key="Pv_PolygonCount" Value="ポリゴン数： " />
+  <String Key="Pv_VertexCount" Value="頂点数：" />
+  <String Key="Pv_SelectedDrawable" Value="選択中の Drawable：" />
+  <String Key="Pv_Animation" Value="アニメーション：" />
+  <String Key="Pv_Clip" Value="クリップ：" />
+  <String Key="Pv_ClipDict" Value="クリップ辞書：" />
+  <String Key="Pv_PlaybackSpeed" Value="再生速度：" />
+  <String Key="Pv_EnableAnimation" Value="アニメーションを有効化" />
+  <String Key="Pv_EnableRootMotion" Value="ルートモーションを有効化" />
+  <String Key="Pv_LiveTexturePreview" Value="ライブテクスチャプレビュー" />
+  <String Key="Pv_Diffuse" Value="ディフューズ" />
+  <String Key="Pv_Normal" Value="ノーマル" />
+  <String Key="Pv_Specular" Value="スペキュラー" />
+  <String Key="Pv_Enable" Value="有効" />
+  <String Key="Pv_Disable" Value="無効" />
+  <String Key="Pv_OnlySelectedDrawable" Value="選択中の Drawable のみ" />
+  <String Key="Pv_AutoRotatePed" Value="ペッドを自動回転" />
+  <String Key="Pv_EnableFloor" Value="床を表示" />
+  <String Key="Pv_Wireframe" Value="ワイヤーフレーム" />
+  <String Key="Pv_ShowSkeletons" Value="スケルトンを表示" />
+  <String Key="Pv_Shadows" Value="影（シャドウ）" />
+  <String Key="Pv_HdrRendering" Value="HDR レンダリング" />
+  <String Key="Pv_StatusBar" Value="ステータスバー" />
+  <String Key="Pv_ErrorConsole" Value="エラーコンソール" />
+  <String Key="Pv_TexSampler" Value="テクスチャサンプラー：" />
+  <String Key="Pv_RenderMode" Value="レンダリングモード：" />
+  <String Key="Pv_TexCoords" Value="テクスチャ座標：" />
+  <String Key="Pv_TimeOfDay" Value="時刻：" />
+  <String Key="Pv_ControlLightDirection" Value="光の向きを操作" />
+  <String Key="Pv_SaveAsDefault" Value="デフォルトとして保存" />
+  <String Key="Pv_ResetCamera" Value="カメラをリセット" />
+  <String Key="Pv_AddPreset" Value="プリセットを追加" />
+  <String Key="Pv_Position" Value="位置：" />
+  <String Key="Pv_Rotation" Value="回転：" />
+  <String Key="Pv_Distance" Value="距離：" />
+  <String Key="Pv_EmptyModelHint" Value="（{0} で空のモデル）" />
+  <String Key="Pv_SelectedNode" Value="選択中 ({0})" />
+  <String Key="Pv_SavedNode" Value="保存済み ({0})" />
+  <String Key="Pv_LodHigh" Value="高詳細" />
+  <String Key="Pv_LodMed" Value="中詳細" />
+  <String Key="Pv_LodLow" Value="低詳細" />
+  <String Key="Pv_LodVLow" Value="最低詳細" />
+  <String Key="Pv_NoFolderSpecified" Value="フォルダーが指定されていません" />
+  <String Key="Pv_FolderDoesNotExist" Value="フォルダー &quot;{0}&quot; が存在しません" />
+  <String Key="Pv_ExeNotFound" Value="フォルダー &quot;{0}&quot; に GTA5.exe が見つかりません" />
+  <String Key="Pv_AnimAlreadyLoaded" Value="アニメーションは既に読み込まれています：{0}" />
+  <String Key="Pv_AnimLoaded" Value="カスタムアニメーションを読み込みました：{0}  （{1} クリップ）" />
+  <String Key="Pv_InvalidAnimFile" Value="無効なアニメーションファイル：{0}" />
+  <String Key="Pv_FileLoadError" Value="ファイル {0} の読み込みエラー：&#x0a;{1}" />
+</Language>

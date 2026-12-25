@@ -31,8 +31,8 @@ namespace grzyClothTool.Views
             if (!SetupCompleted)
             {
                 var result = System.Windows.MessageBox.Show(
-                    "You must select a main folder to continue using the application.\n\nThis will close the application. Are you sure?",
-                    "Setup Required",
+                    Lang.T("FR_QuitConfirm"),
+                    Lang.T("Title_SetupRequired"),
                     MessageBoxButton.YesNo,
                     MessageBoxImage.Warning);
 
@@ -73,14 +73,14 @@ namespace grzyClothTool.Views
 
             if (string.IsNullOrWhiteSpace(selectedPath))
             {
-                ValidationMessage.Text = "Please select a main folder before continuing.";
+                ValidationMessage.Text = Lang.T("FR_SelectFolderFirst");
                 ValidationMessage.Visibility = Visibility.Visible;
                 return;
             }
 
             if (PersistentSettingsHelper.IsRootDrive(selectedPath))
             {
-                ValidationMessage.Text = "You cannot use a root drive (e.g., C:\\) as the main folder. Please select or create a subfolder.";
+                ValidationMessage.Text = Lang.T("FR_NoRootDrive");
                 ValidationMessage.Visibility = Visibility.Visible;
                 return;
             }
@@ -105,7 +105,7 @@ namespace grzyClothTool.Views
             }
             catch (UnauthorizedAccessException)
             {
-                ValidationMessage.Text = "Access denied. Please select a folder where you have write permissions.";
+                ValidationMessage.Text = Lang.T("FR_AccessDenied");
                 ValidationMessage.Visibility = Visibility.Visible;
             }
             catch (Exception ex)
