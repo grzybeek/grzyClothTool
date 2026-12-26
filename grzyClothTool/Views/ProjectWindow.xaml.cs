@@ -448,17 +448,17 @@ namespace grzyClothTool.Views
 
             if (count == 0)
             {
-                CustomMessageBox.Show("No drawable(s) selected", "Delete drawable", CustomMessageBox.CustomMessageBoxButtons.OKOnly);
+                CustomMessageBox.Show(Lang.T("PW_NoSelection"), Lang.T("Title_DeleteDrawable"), CustomMessageBox.CustomMessageBoxButtons.OKOnly);
                 return;
             }
 
             var message = count == 1
-                ? $"Are you sure you want to delete this drawable? ({Addon.SelectedDrawable.Name})"
-                : $"Are you sure you want to delete these {count} selected drawables?";
+                ? string.Format(Lang.T("PW_DeleteOne"), Addon.SelectedDrawable.Name)
+                : string.Format(Lang.T("PW_DeleteMany"), count);
 
-            message += "\nThis will CHANGE NUMBERS of everything after this drawable!\n\nDo you want to replace with reserved slot instead?";
+            message += Lang.T("PW_DeleteNumbersNote");
 
-            var result = CustomMessageBox.Show(message, "Delete drawable", CustomMessageBox.CustomMessageBoxButtons.DeleteReplaceCancel);
+            var result = CustomMessageBox.Show(message, Lang.T("Title_DeleteDrawable"), CustomMessageBox.CustomMessageBoxButtons.DeleteReplaceCancel);
             if (result == CustomMessageBox.CustomMessageBoxResult.Delete)
             {
                 MainWindow.AddonManager.DeleteDrawables([.. Addon.SelectedDrawables]);
@@ -507,8 +507,8 @@ namespace grzyClothTool.Views
         {
             if (string.IsNullOrEmpty(MainWindow.AddonManager.ProjectName))
             {
-                CustomMessageBox.Show("No project is currently loaded. Please create or open a project first.", 
-                    "No Project", 
+                CustomMessageBox.Show(Lang.T("PW_NoProject"), 
+                    Lang.T("Title_NoProject"), 
                     CustomMessageBox.CustomMessageBoxButtons.OKOnly, 
                     CustomMessageBox.CustomMessageBoxIcon.Warning);
                 return;
@@ -730,7 +730,7 @@ namespace grzyClothTool.Views
                                   string.Join("\n", inaccessibleFiles.Select(Path.GetFileName)) +
                                   "\n\nThey may be virtual paths. Please extract them to a folder first and drag from there.";
                     
-                    CustomMessageBox.Show(message, "Files Not Accessible", 
+                    CustomMessageBox.Show(message, Lang.T("Title_FilesNotAccessible"), 
                         CustomMessageBox.CustomMessageBoxButtons.OKOnly, 
                         CustomMessageBox.CustomMessageBoxIcon.Warning);
                 }
@@ -748,8 +748,8 @@ namespace grzyClothTool.Views
                 LogHelper.Log($"Error in Drop event: {ex.Message}", LogType.Error);
                 
                 CustomMessageBox.Show(
-                    $"An error occurred while processing dropped files:\n\n{ex.Message}",
-                    "Drag & Drop Error",
+                    string.Format(Lang.T("PW_DropError"), ex.Message),
+                    Lang.T("Title_DragDropError"),
                     CustomMessageBox.CustomMessageBoxButtons.OKOnly,
                     CustomMessageBox.CustomMessageBoxIcon.Error);
             }

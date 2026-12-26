@@ -450,7 +450,7 @@ namespace grzyClothTool.Controls
 
                 if (!addon.CanFitDrawables(selectedDrawables))
                 {
-                    Show("The selected addon cannot fit the selected drawables.", "Addon full", CustomMessageBoxButtons.OKOnly);
+                    Show(Lang.T("DL_AddonFull"), Lang.T("Title_AddonFull"), CustomMessageBoxButtons.OKOnly);
                     return;
                 }
 
@@ -490,8 +490,8 @@ namespace grzyClothTool.Controls
             if (shouldIgnoreWarnings)
             {
                 var result = Show(
-                    "Ignoring warnings only hides warning indicators for this drawable. The asset may still need fixing, and warnings will show again if you disable this option.\n\nDo you want to ignore warnings for this drawable?",
-                    "Ignore warnings",
+                    Lang.T("DL_IgnoreConfirm"),
+                    Lang.T("DL_IgnoreWarnings"),
                     CustomMessageBoxButtons.OKCancel,
                     CustomMessageBoxIcon.Warning);
 
@@ -601,7 +601,7 @@ namespace grzyClothTool.Controls
             catch (Exception ex)
             {
                 LogHelper.Log($"Error duplicating drawable to opposite gender: {ex.Message}", Views.LogType.Error);
-                Show($"Failed to duplicate drawable: {ex.Message}", "Error", CustomMessageBoxButtons.OKOnly, CustomMessageBoxIcon.Error);
+                Show(string.Format(Lang.T("DL_DupFailed"), ex.Message), Lang.T("Title_Error"), CustomMessageBoxButtons.OKOnly, CustomMessageBoxIcon.Error);
             }
         }
 
@@ -632,7 +632,7 @@ namespace grzyClothTool.Controls
                 catch (Exception ex)
                 {
                     LogHelper.Log($"Failed to replace drawable: {ex.Message}", Views.LogType.Error);
-                    Show($"Failed to replace drawable: {ex.Message}", "Error", CustomMessageBoxButtons.OKOnly, CustomMessageBoxIcon.Error);
+                    Show(string.Format(Lang.T("DL_ReplaceFailed"), ex.Message), Lang.T("Title_Error"), CustomMessageBoxButtons.OKOnly, CustomMessageBoxIcon.Error);
                 }
             }
         }

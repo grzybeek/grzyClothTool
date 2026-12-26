@@ -34,6 +34,27 @@ namespace grzyClothTool.Controls
             InitializeComponent();
             this.Loaded += PreviewWindowHost_Loaded;
             this.Unloaded += PreviewWindowHost_Unloaded;
+
+            //refresh the embedded WinForms preview texts when the UI language changes;
+            //paired with Loaded/Unloaded like Home, since docking may unload this control
+            Loaded += (_, _) => { Lang.LanguageChanged -= RefreshPreviewTexts; Lang.LanguageChanged += RefreshPreviewTexts; };
+            Unloaded += (_, _) => Lang.LanguageChanged -= RefreshPreviewTexts;
+            Loaded += (_, _) => RefreshPreviewTexts();
+        }
+
+        private void RefreshPreviewTexts()
+        {
+            try
+            {
+                if (_customPedsForm != null && !_customPedsForm.IsDisposed)
+                {
+                    _customPedsForm.ApplyTexts();
+                }
+            }
+            catch
+            {
+                // preview form may be mid-initialization on another thread
+            }
         }
 
         private void PreviewWindowHost_Loaded(object sender, RoutedEventArgs e)
@@ -68,7 +89,7 @@ namespace grzyClothTool.Controls
             LogHelper.Log($"3D Preview unavailable: {CWHelper.GetGTAFolderInvalidReason()}. Set your GTA V folder in Settings to enable the preview.", Views.LogType.Warning);
             if (PlaceholderText != null)
             {
-                PlaceholderText.Text = "3D Preview unavailable - set a valid GTA V path in Settings";
+                PlaceholderText.Text = Lang.T("Preview_Unavailable");
                 PlaceholderText.Visibility = Visibility.Visible;
             }
 
@@ -123,9 +144,9 @@ namespace grzyClothTool.Controls
                 ErrorLogHelper.LogError("3D Preview initialization failed", ex);
                 
                 bool isGtaError = ex.Message.Contains("GTA") || ex.Message.Contains("DLC") || ex.Message.Contains("corrupted");
-                PlaceholderText.Text = isGtaError 
-                    ? "3D Preview unavailable (GTA V installation issue - see log)" 
-                    : "3D Preview unavailable (GPU/Graphics error - see log)";
+                PlaceholderText.Text = isGtaError
+                    ? Lang.T("Preview_GTAIssue")
+                    : Lang.T("Preview_GPUIssue");
                 
                 SettingsHelper.Preview3DAvailable = false;
                 Preview3DAvailabilityChanged?.Invoke(this, EventArgs.Empty);
@@ -480,7 +501,7 @@ namespace grzyClothTool.Controls
                 {
                     System.Windows.Application.Current.Dispatcher.Invoke(() =>
                     {
-                        PlaceholderText.Text = "3D Preview disabled due to errors (see log)";
+                        PlaceholderText.Text = Lang.T("Preview_DisabledErrors");
                         PlaceholderText.Visibility = Visibility.Visible;
                     });
                 }

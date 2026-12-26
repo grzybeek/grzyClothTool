@@ -194,7 +194,217 @@ namespace CodeWalker
             autoRotateTimer = new System.Windows.Forms.Timer();
             autoRotateTimer.Interval = 16; // About 60 FPS
             autoRotateTimer.Tick += AutoRotateTimer_Tick;
+
+            ApplyTexts();
         }
+
+        /// <summary>
+        /// Sets all user-facing texts from PvLang. Called after InitializeComponent
+        /// and again whenever the host application switches UI language.
+        /// </summary>
+        public void ApplyTexts()
+        {
+            ToolsPedTabPage.Text = PvLang.T("Pv_TabPed");
+            ToolsModelsTabPage.Text = PvLang.T("Pv_TabModels");
+            ToolsTexturesTabPage.Text = PvLang.T("Pv_TabTextures");
+            ToolsOptionsTabPage.Text = PvLang.T("Pv_TabOptions");
+            ToolsCameraTabPage.Text = PvLang.T("Pv_TabCamera");
+
+            label3.Text = PvLang.T("Pv_Ped");
+            label13.Text = PvLang.T("Pv_Custom");
+            label12.Text = PvLang.T("Pv_PolygonCount");
+            label9.Text = PvLang.T("Pv_VertexCount");
+            label8.Text = PvLang.T("Pv_SelectedDrawable");
+            label2.Text = PvLang.T("Pv_PlaybackSpeed");
+            EnableAnimationCheckBox.Text = PvLang.T("Pv_EnableAnimation");
+            EnableRootMotionCheckBox.Text = PvLang.T("Pv_EnableRootMotion");
+            label23.Text = PvLang.T("Pv_Animation");
+            label22.Text = PvLang.T("Pv_Clip");
+            label21.Text = PvLang.T("Pv_ClipDict");
+            Save_defaultComp.Text = PvLang.T("Pv_SaveAsDefault");
+
+            groupBox1.Text = PvLang.T("Pv_LiveTexturePreview");
+            diffuseRadio.Text = PvLang.T("Pv_Diffuse");
+            normalRadio.Text = PvLang.T("Pv_Normal");
+            specularRadio.Text = PvLang.T("Pv_Specular");
+            liveTxtButton.Text = Renderer.LiveTextureEnabled ? PvLang.T("Pv_Disable") : PvLang.T("Pv_Enable");
+
+            OnlySelectedCheckBox.Text = PvLang.T("Pv_OnlySelectedDrawable");
+            AutoRotatePedCheckBox.Text = PvLang.T("Pv_AutoRotatePed");
+            floorCheckbox.Text = PvLang.T("Pv_EnableFloor");
+            label7.Text = PvLang.T("Pv_EmptyModelHint", "0");
+            label6.Text = PvLang.T("Pv_EmptyModelHint", "0");
+            label5.Text = PvLang.T("Pv_EmptyModelHint", "13");
+            label4.Text = PvLang.T("Pv_EmptyModelHint", "13");
+            label1.Text = PvLang.T("Pv_EmptyModelHint", "12");
+            WireframeCheckBox.Text = PvLang.T("Pv_Wireframe");
+            SkeletonsCheckBox.Text = PvLang.T("Pv_ShowSkeletons");
+            ShadowsCheckBox.Text = PvLang.T("Pv_Shadows");
+            HDRRenderingCheckBox.Text = PvLang.T("Pv_HdrRendering");
+            label11.Text = PvLang.T("Pv_TexSampler");
+            label10.Text = PvLang.T("Pv_RenderMode");
+            label14.Text = PvLang.T("Pv_TexCoords");
+            label19.Text = PvLang.T("Pv_TimeOfDay");
+            ControlLightDirCheckBox.Text = PvLang.T("Pv_ControlLightDirection");
+            StatusBarCheckBox.Text = PvLang.T("Pv_StatusBar");
+            ErrorConsoleCheckBox.Text = PvLang.T("Pv_ErrorConsole");
+
+            label100.Text = PvLang.T("Pv_Position");
+            label101.Text = PvLang.T("Pv_Rotation");
+            label102.Text = PvLang.T("Pv_Distance");
+            btn_addCameraPreset.Text = PvLang.T("Pv_AddPreset");
+            btn_restartCamera.Text = PvLang.T("Pv_ResetCamera");
+
+            StatsLabel.Text = PvLang.T("Pv_Geometries", "0");
+
+            ApplyLayout();
+        }
+
+        // The designer uses fixed pixel positions tuned for the English labels. Translated
+        // labels can be much wider and would cover the control to their right, so the
+        // controls are repositioned from the measured (AutoSize) label widths.
+        private readonly Dictionary<Control, int[]> _origBounds = new Dictionary<Control, int[]>();
+
+        private int[] GetOrigBounds(Control c)
+        {
+            int[] b;
+            if (!_origBounds.TryGetValue(c, out b))
+            {
+                b = new[] { c.Left, c.Top, c.Width, c.Height };
+                _origBounds[c] = b;
+            }
+            return b;
+        }
+
+        private void ApplyLayout()
+        {
+            // Ped tab
+            AlignAfterLabel(label3, PedNameComboBox);
+            AlignAfterLabel(label21, ClipDictComboBox);
+            AlignAfterLabel(label22, ClipComboBox);
+            AlignAfterLabel(label13, CustomAnimComboBox, 5, 70, button1.Left - 4);
+            MoveAfterLabel(label2, PlaybackSpeedLabel);
+            MoveAfterLabel(label9, VertexCountText);
+            MoveAfterLabel(label12, PolygonCountText);
+            LayoutAnimationCheckBoxes();
+
+            // Options tab
+            AlignAfterLabel(label10, RenderModeComboBox);
+            AlignAfterLabel(label11, TextureSamplerComboBox);
+            AlignAfterLabel(label14, TextureCoordsComboBox);
+            MoveAfterLabel(label19, TimeOfDayLabel);
+            LayoutFloorCheckBox();
+            LayoutStatusBarRow();
+            FitButtonWidth(Save_defaultComp);
+
+            // Camera tab
+            AlignAfterLabel(label100, CameraPositionTextBox);
+            AlignAfterLabel(label101, CameraRotationTextBox);
+            AlignAfterLabel(label102, CameraDistanceTextBox);
+            FitButtonWidth(btn_addCameraPreset);
+            FitButtonWidth(btn_restartCamera);
+            CameraSavePresetTextBox.Left = btn_addCameraPreset.Right + 6;
+            CameraSavePresetTextBox.Width = Math.Max(40, ToolsCameraTabPage.ClientSize.Width - 4 - CameraSavePresetTextBox.Left);
+
+            // Textures tab
+            FitButtonWidth(liveTxtButton);
+        }
+
+        // Places a control right after its AutoSize label; keeps the original designer
+        // position when the label is short enough, and shrinks the control to fit the page.
+        private void AlignAfterLabel(Label label, Control ctrl, int gap = 5, int minWidth = 70, int limit = -1)
+        {
+            var orig = GetOrigBounds(ctrl);
+            int maxRight = limit > 0 ? limit : ctrl.Parent.ClientSize.Width - 4;
+            int left = Math.Max(orig[0], label.Right + gap);
+            if (left + minWidth > maxRight)
+            {
+                left = Math.Max(orig[0], maxRight - minWidth);
+            }
+            int width = Math.Min(Math.Max(orig[2], minWidth), Math.Max(minWidth, maxRight - left));
+            ctrl.Left = left;
+            ctrl.Width = width;
+        }
+
+        private void MoveAfterLabel(Label label, Control ctrl, int gap = 5)
+        {
+            var orig = GetOrigBounds(ctrl);
+            ctrl.Left = Math.Max(orig[0], label.Right + gap);
+        }
+
+        private void FitButtonWidth(Button btn)
+        {
+            var orig = GetOrigBounds(btn);
+            int maxRight = btn.Parent.ClientSize.Width - 4;
+            int textWidth = TextRenderer.MeasureText(btn.Text, btn.Font).Width + 14;
+            int width = Math.Max(orig[2], textWidth);
+            width = Math.Min(width, Math.Max(orig[2], maxRight - btn.Left));
+            btn.Width = width;
+        }
+
+        // "Enable animation" and "Enable root motion" share one row; wrap the second
+        // checkbox onto a new line and push the block below down when they no longer fit.
+        private void LayoutAnimationCheckBoxes()
+        {
+            var origAnim = GetOrigBounds(EnableAnimationCheckBox);
+            var origRoot = GetOrigBounds(EnableRootMotionCheckBox);
+            int pageRight = ToolsPedTabPage.ClientSize.Width - 4;
+            int rootLeft = EnableAnimationCheckBox.Right + 10;
+            bool wrap = rootLeft + EnableRootMotionCheckBox.Width > pageRight;
+
+            if (wrap)
+            {
+                EnableRootMotionCheckBox.Left = origAnim[0];
+                EnableRootMotionCheckBox.Top = origAnim[1] + 20;
+            }
+            else
+            {
+                EnableRootMotionCheckBox.Left = Math.Max(origRoot[0], rootLeft);
+                EnableRootMotionCheckBox.Top = origRoot[1];
+            }
+
+            int shift = wrap ? 20 : 0;
+            Control[] block =
+            {
+                label21, ClipDictComboBox, label22, ClipComboBox, label13,
+                CustomAnimComboBox, button1, label2, PlaybackSpeedLabel, PlaybackSpeedTrackBar
+            };
+            foreach (var c in block)
+            {
+                c.Top = GetOrigBounds(c)[1] + shift;
+            }
+        }
+
+        // "Enable floor" sits to the right of the HDR checkbox; move it further right
+        // (or right-align it) so a longer translated HDR label does not cover it.
+        private void LayoutFloorCheckBox()
+        {
+            var orig = GetOrigBounds(floorCheckbox);
+            int pageRight = ToolsOptionsTabPage.ClientSize.Width - 4;
+            int left = Math.Max(orig[0], HDRRenderingCheckBox.Right + 8);
+            if (left + floorCheckbox.Width > pageRight)
+            {
+                left = Math.Max(orig[0], pageRight - floorCheckbox.Width);
+            }
+            floorCheckbox.Left = left;
+        }
+
+        // Bottom row: status bar checkbox and error console checkbox. Keep the error
+        // console inside the page and clear of the status bar label; move it left
+        // instead of clipping when its translated text is wider than the original.
+        private void LayoutStatusBarRow()
+        {
+            var orig = GetOrigBounds(ErrorConsoleCheckBox);
+            int pageRight = ToolsOptionsTabPage.ClientSize.Width - 4;
+            int left = Math.Min(orig[0], pageRight - ErrorConsoleCheckBox.Width);
+            left = Math.Max(left, StatusBarCheckBox.Right + 8);
+            ErrorConsoleCheckBox.Left = Math.Max(4, left);
+        }
+
+        private static string SelectedNodeName(string drawableName) => PvLang.T("Pv_SelectedNode", drawableName);
+        private static string SavedNodeName(string drawableName) => PvLang.T("Pv_SavedNode", drawableName);
+        private static bool IsSelectedNodeName(string text) => text.StartsWith(PvLang.T("Pv_SelectedNode", "{0}").Split('{')[0]);
+        private static bool IsSavedNodeName(string text) => text.StartsWith(PvLang.T("Pv_SavedNode", "{0}").Split('{')[0]);
 
         public override void Refresh()
         {
@@ -213,7 +423,7 @@ namespace CodeWalker
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Error loading shaders!\n" + ex.ToString());
+                MessageBox.Show(PvLang.T("Pv_ShaderError") + "\n" + ex.ToString());
                 return;
             }
 
@@ -562,7 +772,7 @@ namespace CodeWalker
                 //main content loading thread.
                 running = true;
 
-                UpdateStatus("Scanning...");
+                UpdateStatus(PvLang.T("Pv_Scanning"));
 
                 try
                 {
@@ -570,7 +780,7 @@ namespace CodeWalker
                 }
                 catch
                 {
-                    MessageBox.Show("Keys not found! This shouldn't happen.");
+                MessageBox.Show(PvLang.T("Pv_KeysNotFound"));
                     running = false;
                     return;
                 }
@@ -591,7 +801,7 @@ namespace CodeWalker
                 {
                     LogError("Failed to initialize game file cache: " + ex.Message);
                     LogError("GTA V installation may be corrupted or incomplete. 3D Preview disabled.");
-                    UpdateStatus("Error: GTA V files not found or corrupted. 3D Preview unavailable.");
+                    UpdateStatus(PvLang.T("Pv_GtaFilesCorrupted"));
                     running = false;
                     return;
                 }
@@ -658,46 +868,46 @@ namespace CodeWalker
         {
             try
             {
-                UpdateStatus("Loading timecycles...");
+                UpdateStatus(PvLang.T("Pv_LoadingTimecycles"));
                 timecycle.Init(GameFileCache, UpdateStatus);
                 timecycle.SetTime(Renderer.timeofday);
             }
             catch (Exception ex)
             {
-                UpdateStatus("Warning: Timecycle loading failed");
+                UpdateStatus(PvLang.T("Pv_TimecycleFailed"));
                 LogError($"Timecycle init error: {ex.Message}");
             }
 
             try
             {
-                UpdateStatus("Loading materials...");
+                UpdateStatus(PvLang.T("Pv_LoadingMaterials"));
                 BoundsMaterialTypes.Init(GameFileCache);
             }
             catch (Exception ex)
             {
-                UpdateStatus("Warning: Materials loading failed");
+                UpdateStatus(PvLang.T("Pv_MaterialsFailed"));
                 LogError($"Materials init error: {ex.Message}");
             }
 
             try
             {
-                UpdateStatus("Loading weather...");
+                UpdateStatus(PvLang.T("Pv_LoadingWeather"));
                 weather.Init(GameFileCache, UpdateStatus, timecycle);
             }
             catch (Exception ex)
             {
-                UpdateStatus("Warning: Weather loading failed");
+                UpdateStatus(PvLang.T("Pv_WeatherFailed"));
                 LogError($"Weather init error: {ex.Message}");
             }
 
             try
             {
-                UpdateStatus("Loading clouds...");
+                UpdateStatus(PvLang.T("Pv_LoadingClouds"));
                 clouds.Init(GameFileCache, UpdateStatus, weather);
             }
             catch (Exception ex)
             {
-                UpdateStatus("Warning: Clouds loading failed");
+                UpdateStatus(PvLang.T("Pv_CloudsWarning"));
                 LogError($"Clouds init error: {ex.Message}");
             }
 
@@ -770,7 +980,7 @@ namespace CodeWalker
             dnode.Tag = drawable;
             dnode.Checked = check;
 
-            if (name.Contains("Selected"))
+            if (IsSelectedNodeName(name))
             {
                 string drawableTypeName;
                 string[] nameParts = name.Split(' ')[1].Trim('(', ')').Split('_');
@@ -780,8 +990,8 @@ namespace CodeWalker
                     drawableTypeName = nameParts[0];
                     var sameName = ModelsTreeView.Nodes.Cast<TreeNode>().Where(n =>
                         n.Text.Contains(drawableTypeName) &&
-                        !n.Text.Contains("Selected") &&
-                        !n.Text.Contains("Saved")
+                        !IsSelectedNodeName(n.Text) &&
+                        !IsSavedNodeName(n.Text)
                     ).ToList();
                     if (sameName.Count > 0)
                     {
@@ -794,10 +1004,10 @@ namespace CodeWalker
                 }
             }
 
-            AddDrawableModelsTreeNodes(drawable.DrawableModels?.High, "High Detail", true, dnode, tnode);
-            AddDrawableModelsTreeNodes(drawable.DrawableModels?.Med, "Medium Detail", false, dnode, tnode);
-            AddDrawableModelsTreeNodes(drawable.DrawableModels?.Low, "Low Detail", false, dnode, tnode);
-            AddDrawableModelsTreeNodes(drawable.DrawableModels?.VLow, "Very Low Detail", false, dnode, tnode);
+            AddDrawableModelsTreeNodes(drawable.DrawableModels?.High, PvLang.T("Pv_LodHigh"), true, dnode, tnode);
+            AddDrawableModelsTreeNodes(drawable.DrawableModels?.Med, PvLang.T("Pv_LodMed"), false, dnode, tnode);
+            AddDrawableModelsTreeNodes(drawable.DrawableModels?.Low, PvLang.T("Pv_LodLow"), false, dnode, tnode);
+            AddDrawableModelsTreeNodes(drawable.DrawableModels?.VLow, PvLang.T("Pv_LodVLow"), false, dnode, tnode);
 
         }
         private void AddDrawableModelsTreeNodes(DrawableModel[] models, string prefix, bool check, TreeNode parentDrawableNode = null, TreeNode parentTextureNode = null)
@@ -982,7 +1192,7 @@ namespace CodeWalker
 
             foreach (var drawable in LoadedDrawables.Values)
             {
-                AddDrawableTreeNode(drawable, $"Selected ({drawable.Name})", true);
+                AddDrawableTreeNode(drawable, SelectedNodeName(drawable.Name), true);
             }
 
             if (SavedDrawables.Count > 0)
@@ -990,7 +1200,7 @@ namespace CodeWalker
                 foreach (var drawable in SavedDrawables.Values)
                 {
                     if (LoadedDrawables.Values.Contains(drawable)) continue;
-                    AddDrawableTreeNode(drawable, $"Saved ({drawable.Name})", true);
+                    AddDrawableTreeNode(drawable, SavedNodeName(drawable.Name), true);
                 }
             }
         }
@@ -1514,8 +1724,8 @@ namespace CodeWalker
         private bool IsPersistableComponentNode(TreeNode node)
         {
             return (node?.Parent == null) &&
-                   !node.Text.StartsWith("Selected (") &&
-                   !node.Text.StartsWith("Saved (");
+                   !IsSelectedNodeName(node.Text) &&
+                   !IsSavedNodeName(node.Text);
         }
 
         private void UpdatePersistedComponentVisibility(TreeNode node, TreeViewAction action)
@@ -1801,7 +2011,7 @@ namespace CodeWalker
                 }
             }
 
-            liveTxtButton.Text = Renderer.LiveTextureEnabled ? "Disable" : "Enable";
+            liveTxtButton.Text = Renderer.LiveTextureEnabled ? PvLang.T("Pv_Disable") : PvLang.T("Pv_Enable");
             diffuseRadio.Enabled = !Renderer.LiveTextureEnabled;
             normalRadio.Enabled = !Renderer.LiveTextureEnabled;
             specularRadio.Enabled = !Renderer.LiveTextureEnabled;
@@ -1812,18 +2022,13 @@ namespace CodeWalker
             RadioButton radioButton = sender as RadioButton;
             if (radioButton.Checked == true)
             {
-                switch (radioButton.Text)
-                {
-                    case "Diffuse":
-                        Renderer.LiveTextureSelectedMode = LiveTextureMode.Diffuse;
-                        break;
-                    case "Normal":
-                        Renderer.LiveTextureSelectedMode = LiveTextureMode.Normal;
-                        break;
-                    case "Specular":
-                        Renderer.LiveTextureSelectedMode = LiveTextureMode.Specular;
-                        break;
-                }
+                //compare control references, not Text - the text is localized
+                if (radioButton == diffuseRadio)
+                    Renderer.LiveTextureSelectedMode = LiveTextureMode.Diffuse;
+                else if (radioButton == normalRadio)
+                    Renderer.LiveTextureSelectedMode = LiveTextureMode.Normal;
+                else if (radioButton == specularRadio)
+                    Renderer.LiveTextureSelectedMode = LiveTextureMode.Specular;
             }
         }
 
@@ -2275,7 +2480,7 @@ namespace CodeWalker
 
                     if (CustomAnimations.ContainsKey(fileName))
                     {
-                        UpdateStatus($"Animation already loaded: {fileName}");
+                        UpdateStatus(PvLang.T("Pv_AnimAlreadyLoaded", fileName));
                         continue;
                     }
 
@@ -2299,17 +2504,17 @@ namespace CodeWalker
                             CustomAnimComboBox.Items.Add(fileName);
                             CustomAnimComboBox.Refresh();
 
-                            UpdateStatus($"Loaded custom animation: {fileName}  ({ycd.ClipMapEntries.Length} clips)");
+                            UpdateStatus(PvLang.T("Pv_AnimLoaded", fileName, ycd.ClipMapEntries.Length));
                         }
                         else
                         {
-                            MessageBox.Show($"Invalid animation file: {fileName}", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                            MessageBox.Show(PvLang.T("Pv_InvalidAnimFile", fileName), PvLang.T("Pv_Error"), MessageBoxButtons.OK, MessageBoxIcon.Error);
                         }
                     }
                     catch (Exception ex)
                     {
-                        MessageBox.Show($"Error loading file {fileName}:\n{ex.Message}",
-                            "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        MessageBox.Show(PvLang.T("Pv_FileLoadError", fileName, ex.Message),
+                            PvLang.T("Pv_Error"), MessageBoxButtons.OK, MessageBoxIcon.Error);
                     }
                 }
             }

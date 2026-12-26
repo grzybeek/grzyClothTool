@@ -216,7 +216,7 @@ public class SaveBackupFile
 
         MainWindow.Instance.Dispatcher.Invoke(() =>
         {
-            var clickResult = Show("You have unsaved changes. Do you want to continue with this action?", "Unsaved changes", CustomMessageBoxButtons.OKCancel, CustomMessageBoxIcon.Warning);
+            var clickResult = Show(Lang.T("Save_UnsavedConfirm"), Lang.T("Title_UnsavedChanges"), CustomMessageBoxButtons.OKCancel, CustomMessageBoxIcon.Warning);
 
             result = clickResult == CustomMessageBoxResult.OK;
         });
@@ -246,13 +246,13 @@ public class SaveBackupFile
             {
                 var newestBackup = backupFiles[0];
                 var message =
-                    $"This save file could not be loaded and is probably broken.\n\n" +
-                    $"Save file:\n{filePath}\n\n" +
-                    $"Error:\n{ex.Message}\n\n" +
-                    $"Found {backupFiles.Count} backup save(s). The newest backup was created on {newestBackup.CreatedAt:g}.\n\n" +
-                    "Do you want to load the newest working backup instead?";
+                    string.Format(Lang.T("Save_BrokenFile"),
+                        filePath,
+                        ex.Message,
+                        backupFiles.Count,
+                        newestBackup.CreatedAt.ToString("g"));
 
-                var result = Show(message, "Broken Save File", CustomMessageBoxButtons.YesNo, CustomMessageBoxIcon.Warning);
+                var result = Show(message, Lang.T("Title_BrokenSave"), CustomMessageBoxButtons.YesNo, CustomMessageBoxIcon.Warning);
                 useBackup = result == CustomMessageBoxResult.Yes;
             });
 
@@ -271,7 +271,7 @@ public class SaveBackupFile
 
                     MainWindow.Instance.Dispatcher.Invoke(() =>
                     {
-                        Show($"Loaded backup save:\n{backupFile.FilePath}", "Backup Loaded", CustomMessageBoxButtons.OKOnly, CustomMessageBoxIcon.Information);
+                        Show(string.Format(Lang.T("Save_BackupLoaded"), backupFile.FilePath), Lang.T("Title_BackupLoaded"), CustomMessageBoxButtons.OKOnly, CustomMessageBoxIcon.Information);
                     });
 
                     return;

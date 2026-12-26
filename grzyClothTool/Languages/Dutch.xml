@@ -1,0 +1,467 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Language Name="Nederlands" Culture="nl-NL">
+  <!-- Navigation / common -->
+  <String Key="Back" Value="Terug" />
+  <String Key="Settings" Value="Instellingen" />
+
+  <!-- Settings page: polygon limits -->
+  <String Key="Settings_PolygonLimit" Value="Limiet voor aantal polygonen per drawable" />
+  <String Key="Settings_PolygonLimit_Hint" Value="Stelt de limiet in voor het aantal polygonen van een drawable; als dit wordt overschreden, wordt een waarschuwing weergegeven" />
+  <String Key="Settings_LodHigh" Value="Hoge LOD" />
+  <String Key="Settings_LodMedium" Value="Gemiddelde LOD" />
+  <String Key="Settings_LodLow" Value="Lage LOD" />
+
+  <!-- Settings page: texture resolution limits -->
+  <String Key="Settings_TextureLimits" Value="Limieten voor textuurresolutie" />
+  <String Key="Settings_TextureLimits_Hint" Value="Stelt de maximale resolutie in voor elk textuurtype. Als de breedte of hoogte de limiet overschrijdt, wordt een waarschuwing weergegeven" />
+  <String Key="Settings_TextureDiffuse" Value="Diffuus" />
+  <String Key="Settings_TextureNormal" Value="Normaal" />
+  <String Key="Settings_TextureSpecular" Value="Speculair" />
+
+  <!-- Settings page: drawable list grouping -->
+  <String Key="Settings_Grouping" Value="Groepering van de drawable-lijst" />
+  <String Key="Settings_Grouping_Hint" Value="Bepaalt de sectiekoppen die in de drawable-lijst worden weergegeven." />
+  <String Key="Settings_Grouping_None" Value="Geen - één platte lijst, geen secties" />
+  <String Key="Settings_Grouping_ByType" Value="Op type - secties voor kleding- of prop-type" />
+  <String Key="Settings_Grouping_ByGroup" Value="Op groep - secties voor je eigen groepen" />
+  <String Key="Settings_Grouping_Both" Value="Beide - eigen groepen eerst, typen erin" />
+
+  <!-- Settings page: drawables per addon -->
+  <String Key="Settings_PerAddon" Value="Drawables per addon" />
+  <String Key="Settings_PerAddon_Hint" Value="Maximaal aantal drawables van elk type in één addon voordat een nieuwe addon wordt aangemaakt. Als je dit wijzigt, worden bestaande addons opnieuw ingedeeld." />
+  <String Key="Settings_PerAddon_MaxNumber" Value="Maximaal aantal drawables per addon (0-255)" />
+
+  <!-- Settings page: general -->
+  <String Key="Settings_General" Value="Algemene instellingen" />
+  <String Key="Settings_MainProjectsFolder" Value="Hoofdmap voor projecten" />
+  <String Key="Settings_MainProjectsFolder_Desc" Value="Hoofdmap waarin al je kledingprojecten worden opgeslagen" />
+  <String Key="Settings_MainProjectsFolder_Title" Value="Selecteer je hoofdmap voor projecten" />
+  <String Key="Settings_GTAVPath" Value="Huidig GTAV-pad" />
+  <String Key="Settings_GTAVPath_Desc" Value="Het GTAV-pad is vereist om de 3D-preview te laten werken" />
+  <String Key="Settings_GTAVPath_Title" Value="Selecteer je GTA V-pad" />
+  <String Key="Settings_DisplayDrawablePath" Value="Drawable-pad weergeven" />
+  <String Key="Settings_DisplayDrawablePath_Desc" Value="Indien ingeschakeld wordt het gebruikte pad voor de geselecteerde drawable weergegeven" />
+  <String Key="Settings_AutoDeleteFiles" Value="Drawable-bestanden automatisch verwijderen" />
+  <String Key="Settings_AutoDeleteFiles_Desc" Value="Indien ingeschakeld worden de bijbehorende bestanden automatisch van je pc verwijderd wanneer je een drawable uit de addon verwijdert" />
+  <String Key="Settings_AutoDeleteFiles_Warning" Value="WAARSCHUWING: Deze functie wijzigt en verwijdert bestanden van je pc. Verwijderde bestanden kunnen niet worden hersteld.&#x0a;&#x0a;Weet je zeker dat je dit wilt inschakelen?" />
+  <String Key="Settings_MarkNewDrawables" Value="Nieuwe drawables markeren" />
+  <String Key="Settings_MarkNewDrawables_Desc" Value="Indien ingeschakeld worden nieuwe drawables gemarkeerd met een gele stip" />
+
+  <!-- Settings page: language -->
+  <String Key="Settings_Language" Value="Taal" />
+  <String Key="Settings_Language_Desc" Value="Selecteer de interfacetaal. Talen worden geladen uit de map Languages - plaats daar een nieuw XML-bestand om een taal toe te voegen." />
+
+  <!-- ===== MainWindow ===== -->
+  <String Key="Menu_Project" Value="_Project" />
+  <String Key="Menu_BackToHome" Value="_Terug naar startscherm" />
+  <String Key="Menu_Save" Value="_Opslaan" />
+  <String Key="Menu_OpenAddon" Value="_Addon openen" />
+  <String Key="Menu_OpenAddonTip" Value="Addon-bestanden openen (vervangt het huidige project)" />
+  <String Key="Menu_AddAddon" Value="_Addon toevoegen" />
+  <String Key="Menu_AddAddonTip" Value="Addon-bestanden aan het huidige project toevoegen" />
+  <String Key="Menu_ImportProject" Value="Project _importeren" />
+  <String Key="Menu_ExportProject" Value="Project _exporteren" />
+  <String Key="Menu_Settings" Value="_Instellingen" />
+  <String Key="Menu_View" Value="_Weergave" />
+  <String Key="Menu_Logs" Value="_Logboeken" />
+  <String Key="Menu_DuplicateInspector" Value="_Duplicaten-inspecteur" />
+  <String Key="Link_Discord" Value="Discord" />
+  <String Key="Link_SourceCode" Value="Broncode" />
+  <String Key="Link_Support" Value="Steun mij!" />
+  <String Key="Dock_3DPreview" Value="3D-preview" />
+
+  <!-- ===== Common buttons / titles ===== -->
+  <String Key="Btn_Close" Value="Sluiten" />
+  <String Key="Btn_Cancel" Value="Annuleren" />
+  <String Key="Btn_Open" Value="Openen" />
+  <String Key="Btn_Refresh" Value="Vernieuwen" />
+  <String Key="Btn_SelectAll" Value="Alles selecteren" />
+  <String Key="Btn_SelectNone" Value="Niets selecteren" />
+  <String Key="Btn_Confirm" Value="Bevestigen" />
+  <String Key="Btn_Create" Value="Aanmaken" />
+  <String Key="Btn_Continue" Value="Doorgaan" />
+  <String Key="Btn_Preview" Value="Voorbeeld" />
+  <String Key="Btn_Browse" Value="Bladeren..." />
+  <String Key="Title_Error" Value="Fout" />
+  <String Key="Title_Info" Value="Info" />
+  <String Key="Title_Warning" Value="Waarschuwing" />
+  <String Key="Title_Success" Value="Gelukt" />
+  <String Key="Title_ConfirmDelete" Value="Verwijderen bevestigen" />
+  <String Key="Title_ConfirmBulkDelete" Value="Bulkverwijdering bevestigen" />
+  <String Key="Title_ConfirmDeleteAll" Value="Alle duplicaten verwijderen bevestigen" />
+  <String Key="Title_SetupRequired" Value="Instellen vereist" />
+  <String Key="Title_ConfigRequired" Value="Configuratie vereist" />
+  <String Key="Title_FolderNotFound" Value="Map niet gevonden" />
+  <String Key="Title_InvalidName" Value="Ongeldige naam" />
+  <String Key="Title_OpenSave" Value="Opslagbestand openen" />
+  <String Key="Title_SaveNotFound" Value="Bestand niet gevonden" />
+  <String Key="Title_NoDrawables" Value="Geen drawables gevonden" />
+  <String Key="Title_DeleteDrawable" Value="Drawable verwijderen" />
+  <String Key="Title_NoProject" Value="Geen project" />
+  <String Key="Title_FilesNotAccessible" Value="Bestanden niet toegankelijk" />
+  <String Key="Title_DragDropError" Value="Fout bij slepen en neerzetten" />
+  <String Key="Title_DuplicateDetected" Value="Dubbele drawable gedetecteerd" />
+  <String Key="Title_AddonFull" Value="Addon vol" />
+  <String Key="Title_BrokenSave" Value="Beschadigd opslagbestand" />
+  <String Key="Title_BackupLoaded" Value="Back-up geladen" />
+  <String Key="Title_UnsavedChanges" Value="Niet-opgeslagen wijzigingen" />
+  <String Key="Title_NothingToExport" Value="Niets om te exporteren" />
+
+  <!-- ===== CustomMessageBox buttons ===== -->
+  <String Key="MsgBox_OK" Value="OK" />
+  <String Key="MsgBox_Cancel" Value="Annuleren" />
+  <String Key="MsgBox_Yes" Value="Ja" />
+  <String Key="MsgBox_No" Value="Nee" />
+  <String Key="MsgBox_OpenFolder" Value="Map openen" />
+  <String Key="MsgBox_Delete" Value="Verwijderen" />
+  <String Key="MsgBox_Replace" Value="Vervangen" />
+  <String Key="MsgBox_Male" Value="Man" />
+  <String Key="MsgBox_Female" Value="Vrouw" />
+
+  <!-- ===== Home ===== -->
+  <String Key="Home_StartJourney" Value="Begin je reis" />
+  <String Key="Home_CreateNewProject" Value="Nieuw project aanmaken" />
+  <String Key="Home_ImportProject" Value="Project importeren" />
+  <String Key="Home_OpenAddon" Value="Addon openen" />
+  <String Key="Home_OpenSave" Value="Opslag openen" />
+  <String Key="Home_RecentlyOpened" Value="Onlangs geopend" />
+  <String Key="Home_SelfContained" Value="ZELFSTANDIG" />
+  <String Key="Home_External" Value="EXTERN" />
+  <String Key="Home_AddonsSuffix" Value=" addons" />
+  <String Key="Home_DrawablesSuffix" Value=" drawables" />
+  <String Key="Home_LastModified" Value="Laatst gewijzigd: " />
+  <String Key="Home_NoRecentProjects" Value="Geen recente projecten" />
+  <String Key="Home_ExploreTools" Value="Ontdek mijn andere tools" />
+  <String Key="Home_ClickToLearnMore" Value="Klik om meer te weten te komen" />
+  <String Key="Home_DidYouKnow" Value="Wist je dat?" />
+  <String Key="Home_LatestChanges" Value="Nieuwste wijzigingen" />
+  <String Key="Home_VersionPrefix" Value="Versie: " />
+  <String Key="Home_ViewChangelog" Value="Bekijk de volledige changelog op GitHub" />
+  <String Key="Home_Supporters" Value="Supporters" />
+  <String Key="Home_ToolOptimizeDesc" Value="Optimaliseer YDD-modellen en verminder het aantal polygonen en vertices met behoud van visuele kwaliteit." />
+  <String Key="Home_ToolTattooDesc" Value="Maak en bewerk tattoos met voorbeeld en genereer snel addon-resources voor FiveM." />
+  <String Key="Home_FetchPatreonsFailed" Value="Kan patreons niet ophalen" />
+  <String Key="Home_FetchVersionFailed" Value="Kan versie niet ophalen" />
+  <String Key="Home_ChangelogFailed" Value="Kan hoogtepunten uit de changelog niet laden" />
+
+  <!-- ===== Did you know ===== -->
+  <String Key="DYK_1" Value="Je kunt een bestaande addon openen en alle eigenschappen zoals hakken of hoeden worden geladen." />
+  <String Key="DYK_2" Value="Je kunt een bestaand project exporteren wanneer je nog niet klaar bent en het later importeren om er verder aan te werken." />
+  <String Key="DYK_3" Value="Er is een schakelaar om het donkere thema in te schakelen in de instellingen." />
+  <String Key="DYK_4" Value="Wist je dat er een 'live texture'-functie is in de 3D-preview? Hiermee zie je in realtime hoe je textuur erop het model uitziet, zelfs na wijzigingen." />
+  <String Key="DYK_5" Value="Je kunt op SHIFT + DEL klikken om een geselecteerde drawable direct te verwijderen, zonder pop-up." />
+  <String Key="DYK_6" Value="Je kunt op CTRL + DEL klikken om een geselecteerde drawable direct te vervangen door een gereserveerde drawable." />
+  <String Key="DYK_7" Value="Je kunt je drawables reserveren en ze later vervangen door een echt model." />
+  <String Key="DYK_8" Value="Als je mij maandelijks via Patreon steunt, gaat de ontwikkeling van de tool sneller!" />
+  <String Key="DYK_9" Value="Je kunt over het waarschuwingspictogram zweven om te zien wat er mis is met je drawable of textuur." />
+
+  <!-- ===== ProjectWindow ===== -->
+  <String Key="PW_Drawables" Value="Drawables" />
+  <String Key="PW_Search" Value="Zoeken..." />
+  <String Key="PW_AddDrawables" Value="DRAWABLES TOEVOEGEN" />
+  <String Key="PW_SelectFolderAuto" Value="Map selecteren (auto)" />
+  <String Key="PW_SelectFilesFemale" Value="Bestanden selecteren als vrouw" />
+  <String Key="PW_SelectFolderFemale" Value="Map selecteren als vrouw" />
+  <String Key="PW_SelectFilesMale" Value="Bestanden selecteren als man" />
+  <String Key="PW_SelectFolderMale" Value="Map selecteren als man" />
+  <String Key="PW_DeleteTip" Value="Geselecteerde drawable verwijderen" />
+  <String Key="PW_3DPreview" Value="3D-PREVIEW" />
+  <String Key="PW_Build" Value="BOUWEN" />
+
+  <!-- ===== SelectedDrawable ===== -->
+  <String Key="SD_NoDrawableSelected" Value="Geen drawable geselecteerd" />
+  <String Key="SD_SelectPrompt" Value="Selecteer een drawable uit de lijst om de eigenschappen te bekijken en te bewerken" />
+  <String Key="SD_ReservedTitle" Value="Gereserveerde drawable" />
+  <String Key="SD_ReservedDesc" Value="Dit is een gereserveerde drawable-slot en kan niet worden bewerkt." />
+  <String Key="SD_ReplaceReserved" Value="GERESERVEERDE DRAWABLE VERVANGEN" />
+  <String Key="SD_OptionsDisabled" Value="Opties uitgeschakeld" />
+  <String Key="SD_Warning" Value="WAARSCHUWING" />
+  <String Key="SD_MismatchWarning" Value="De geselecteerde drawables zijn niet exact hetzelfde. Selecteer dezelfde om drawable-opties te bewerken, of klik op de knop hieronder om overschrijven te forceren." />
+  <String Key="SD_OverrideEnabled" Value="OVERSCHRIJVEN INGESCHAKELD" />
+  <String Key="SD_OverrideDisabledDesc" Value="Overschrijven kan niet worden ingeschakeld voor drawables van een ander type. Selecteer slechts één type drawable" />
+  <String Key="SD_DrawableOptions" Value="Drawable-opties" />
+  <String Key="SD_PreviewOptions" Value="Voorbeeldopties" />
+  <String Key="SD_Organization" Value="Organisatie" />
+  <String Key="SD_Audio" Value="Audio" />
+  <String Key="SD_RenderFlag" Value="RenderFlag" />
+  <String Key="SD_HasSkin" Value="Heeft skin" />
+  <String Key="SD_Flags" Value="Flags" />
+  <String Key="SD_HidesHair" Value="Verbergt haar" />
+  <String Key="SD_EnableHairScale" Value="Haarschaal inschakelen" />
+  <String Key="SD_HairScale" Value="Haarschaal" />
+  <String Key="SD_EnableHighHeels" Value="Hoge hakken inschakelen" />
+  <String Key="SD_HighHeelsAmount" Value="Hoeveelheid hoge hakken" />
+  <String Key="SD_RunPreviewToEnable" Value="Start 3D-preview om opties in te schakelen" />
+  <String Key="SD_KeepPreview" Value="Preview behouden" />
+  <String Key="SD_Group" Value="Groep" />
+  <String Key="SD_MultipleGroups" Value="(Meerdere groepen)" />
+  <String Key="SD_Tags" Value="Tags" />
+  <String Key="SD_DisplayName" Value="Weergavenaam" />
+  <String Key="SD_DrawableType" Value="Drawable-type" />
+  <String Key="SD_Sex" Value="Geslacht" />
+  <String Key="SD_FirstPersonFile" Value="First-person-bestand" />
+  <String Key="SD_ClothPhysicsFile" Value="Kledingfysicabestand (.yld)" />
+  <String Key="SD_Textures" Value="Texturen" />
+  <String Key="SD_Embedded" Value="Ingesloten" />
+  <String Key="SD_TipTexWarning" Value="Minstens één textuur heeft een waarschuwing" />
+  <String Key="SD_TipEmbeddedWarning" Value="Minstens één ingesloten textuur heeft een waarschuwing" />
+  <String Key="SD_TipOptimized" Value="Deze textuur wordt geoptimaliseerd bij het bouwen van de resource" />
+  <String Key="SD_TipNotFound" Value="Textuur niet gevonden. Deze .ytd is waarschijnlijk leeg" />
+  <String Key="SD_AddTextures" Value="TEXTUREN TOEVOEGEN" />
+  <String Key="SD_DeleteSelected" Value="Geselecteerde verwijderen" />
+  <String Key="SD_Menu_Remove" Value="Verwijderen" />
+  <String Key="Menu_Replace" Value="Vervangen" />
+  <String Key="Menu_OpenFileLocation" Value="Bestandslocatie openen" />
+  <String Key="SD_Menu_ExportYTD" Value="Exporteren als YTD" />
+  <String Key="SD_Menu_TexDDS" Value="Textuur exporteren als DDS" />
+  <String Key="SD_Menu_TexPNG" Value="Textuur exporteren als PNG" />
+  <String Key="SD_TipReplacement" Value="Dit is een vervangingstextuur" />
+  <String Key="SD_Menu_Rename" Value="Naam wijzigen" />
+  <String Key="SD_Menu_ExportDDS" Value="Exporteren als DDS" />
+  <String Key="SD_Menu_ExportPNG" Value="Exporteren als PNG" />
+  <String Key="SD_ForceOverride" Value="Overschrijven forceren" />
+  <String Key="SD_OverrideOff" Value="Overschrijven uitgeschakeld" />
+  <String Key="SD_OptimizeTexture" Value="Textuur optimaliseren" />
+  <String Key="SD_UndoOptimize" Value="Optimalisatie ongedaan maken" />
+  <String Key="SD_NotAvailable" Value="N.v.t." />
+  <String Key="SD_SelectedCount" Value="{0} drawable(s) geselecteerd" />
+  <String Key="SD_ExportError" Value="Exportfout" />
+  <String Key="SD_ExportErrorBody" Value="Er is een fout opgetreden tijdens het exporteren: {0}" />
+  <String Key="Preview_GTAIssue" Value="3D-preview niet beschikbaar (probleem met GTA V-installatie - zie logboek)" />
+  <String Key="Preview_GPUIssue" Value="3D-preview niet beschikbaar (GPU-/grafische fout - zie logboek)" />
+  <String Key="DI_NoDuplicates" Value="Geen duplicaten gevonden" />
+  <String Key="PSD_Open" Value="Openen" />
+  <String Key="PSD_FoundDrawablesIn" Value="{0} drawable(s) gevonden in {1} .meta-bestanden" />
+  <String Key="PSD_FoundDrawables" Value="{0} drawable(s) gevonden" />
+  <!-- ===== DrawableList / misc controls ===== -->
+  <String Key="DL_ShowInDupInspector" Value="Tonen in duplicaten-inspecteur" />
+  <String Key="DL_IgnoreWarnings" Value="Waarschuwingen negeren" />
+  <String Key="DL_Delete" Value="Verwijderen" />
+  <String Key="DL_DuplicateToOpposite" Value="Dupliceren naar ander geslacht" />
+  <String Key="DL_MoveToAnotherAddon" Value="Verplaatsen naar andere addon" />
+  <String Key="DL_Move" Value="Verplaatsen" />
+  <String Key="DL_ExportYDD" Value="Exporteren als YDD" />
+  <String Key="DL_ExportYDDTex" Value="Exporteren als YDD met texturen" />
+  <String Key="DL_ExportTexDDS" Value="Alleen texturen exporteren als DDS" />
+  <String Key="DL_ExportTexPNG" Value="Alleen texturen exporteren als PNG" />
+  <String Key="DL_Reserved" Value="Gereserveerd" />
+  <String Key="DL_New" Value="Nieuw" />
+  <String Key="DL_Selected" Value="Geselecteerd" />
+  <String Key="Btn_Add" Value="Toevoegen" />
+  <String Key="Tip_ClearGroup" Value="Groep wissen" />
+  <String Key="Preview_Unavailable" Value="3D-preview niet beschikbaar - stel een geldig GTA V-pad in bij Instellingen" />
+  <String Key="Preview_DisabledErrors" Value="3D-preview uitgeschakeld vanwege fouten (zie logboek)" />
+
+  <!-- ===== DuplicateBatchDialog ===== -->
+  <String Key="Dup_Title" Value="Dubbele drawables gedetecteerd" />
+  <String Key="Dup_Desc" Value="De volgende drawables lijken duplicaten van bestaande items te zijn. Selecteer welke je wilt toevoegen:" />
+  <String Key="Dup_CancelAll" Value="Alles annuleren" />
+
+  <!-- ===== ProjectSetupDialog ===== -->
+  <String Key="PSD_Title" Value="Projectinstellingen" />
+  <String Key="PSD_ProjectName" Value="Projectnaam" />
+  <String Key="PSD_ProjectType" Value="Projecttype" />
+  <String Key="PSD_SelfContained" Value="Zelfstandig" />
+  <String Key="PSD_SelfContainedDesc" Value="Bestanden worden naar de projectmap gekopieerd. Het project kan eenvoudig worden verplaatst of gedeeld." />
+  <String Key="PSD_External" Value="Extern" />
+  <String Key="PSD_ExternalDesc" Value="Bestanden blijven op hun oorspronkelijke locatie. Gebruikt minder schijfruimte, maar is niet overdraagbaar." />
+  <String Key="PSD_ExternalWarning" Value="Als je de oorspronkelijke bestanden verplaatst of verwijdert, raakt het project beschadigd." />
+  <String Key="PSD_CreateNewTitle" Value="Nieuw project aanmaken" />
+  <String Key="PSD_OpenAddonTitle" Value="Bestaande addon openen" />
+  <String Key="PSD_ExistsInline" Value="Er bestaat al een project met de naam &quot;{0}&quot;. Als je doorgaat, wordt het overschreven." />
+  <String Key="PSD_ExistsTitle" Value="Project bestaat al" />
+  <String Key="PSD_ExistsOverwrite" Value="Er bestaat al een project met de naam &quot;{0}&quot;.&#x0a;&#x0a;Wil je het overschrijven? Dit kan niet ongedaan worden gemaakt." />
+
+  <!-- ===== BuildWindow ===== -->
+  <String Key="Build_Title" Value="grzyClothTool - Resource bouwen" />
+  <String Key="Build_SelectType" Value="Selecteer resourcetype" />
+  <String Key="Build_Singleplayer" Value="Singleplayer" />
+  <String Key="Build_ProjectName" Value="Projectnaam" />
+  <String Key="Build_OutputFolder" Value="Uitvoermap" />
+  <String Key="Build_SeparateAddons" Value="Addons als afzonderlijke resources bouwen" />
+  <String Key="Build_Button" Value="Resource bouwen" />
+  <String Key="Build_PathError" Value="Het bouwpad kon niet worden bepaald. Controleer je projectinstellingen." />
+  <String Key="Build_NoDrawables" Value="Geen drawables gevonden. Voeg drawables toe om een resource te kunnen bouwen." />
+  <String Key="Build_FillFields" Value="Vul alle velden in. Zorg ervoor dat er een project is geladen." />
+  <String Key="Build_Done" Value="Bouwen voltooid, verstreken tijd: {0}" />
+  <String Key="Build_DoneTitle" Value="Bouwen voltooid" />
+  <String Key="Build_Failed" Value="Bouwen mislukt:&#x0a;&#x0a;{0}" />
+  <String Key="Build_NameEmpty" Value="Projectnaam mag niet leeg zijn" />
+  <String Key="Build_NameMinLen" Value="Projectnaam moet minstens 3 tekens lang zijn" />
+  <String Key="Build_NameMaxLen" Value="Projectnaam mag niet langer zijn dan 50 tekens" />
+  <String Key="Build_NameChars" Value="Projectnaam mag alleen kleine letters, cijfers en onderstreepjes bevatten" />
+
+  <!-- ===== OptimizeWindow ===== -->
+  <String Key="Opt_Title" Value="Texturen optimaliseren" />
+  <String Key="Opt_CurrentTexture" Value="Huidige textuur" />
+  <String Key="Opt_OutputTexture" Value="Uitvoertextuur" />
+  <String Key="Opt_Name" Value="Naam: " />
+  <String Key="Opt_Compression" Value="Compressie: " />
+  <String Key="Opt_Width" Value="Breedte: " />
+  <String Key="Opt_Height" Value="Hoogte: " />
+  <String Key="Opt_Mipmaps" Value="Aantal mipmaps: " />
+  <String Key="Opt_DownscaleSize" Value="Textuurgrootte verkleinen" />
+  <String Key="Opt_SelectSize" Value="Selecteer textuurgrootte" />
+  <String Key="Opt_ChangeCompression" Value="Textuurcompressie wijzigen" />
+  <String Key="Opt_SelectCompression" Value="Selecteer compressie" />
+  <String Key="Opt_QualityNote" Value="Als je de textuurgrootte hier wijzigt, wordt de kwaliteit slechter. Om de textuurkwaliteit te behouden, kun je dit beter doen met 3D-programma's en texture baking." />
+  <String Key="Btn_Optimize" Value="Optimaliseren" />
+  <String Key="Opt_NoOptions" Value="Geen optimalisatieopties geselecteerd" />
+
+  <!-- ===== DrawableImportResolveWindow ===== -->
+  <String Key="DIR_Title" Value="Drawable-import oplossen" />
+  <String Key="DIR_ShowResolved" Value="Opgeloste tonen" />
+  <String Key="DIR_Gender" Value="Geslacht" />
+  <String Key="DIR_ApplyGender" Value="Geslacht toepassen" />
+  <String Key="DIR_AssetType" Value="Assettype" />
+  <String Key="DIR_DrawableType" Value="Drawable-type" />
+  <String Key="DIR_ApplyProperties" Value="Eigenschappen toepassen" />
+
+  <!-- ===== DuplicateInspectorWindow ===== -->
+  <String Key="DI_Title" Value="Duplicaten-inspecteur" />
+  <String Key="DI_FoundGroups" Value="{0} duplicaatgroepen gevonden" />
+  <String Key="DI_DeleteAllExceptFirst" Value="Alles behalve de eerste verwijderen" />
+  <String Key="DI_DeleteAllDuplicates" Value="Alle duplicaten verwijderen" />
+  <String Key="DI_ConfirmDelete" Value="Weet je zeker dat je '{0}' wilt verwijderen?" />
+  <String Key="DI_ConfirmBulk" Value="Hiermee worden {0} dubbele items uit deze groep verwijderd en blijft alleen de eerste behouden.&#x0a;&#x0a;Weet je het zeker?" />
+  <String Key="DI_ConfirmDeleteAll" Value="Hiermee worden {0} dubbele items in {1} duplicaatgroepen verwijderd en blijft het eerste item van elke groep behouden.&#x0a;&#x0a;Weet je het zeker?" />
+  <String Key="DI_AllResolved" Value="Alle duplicaten zijn opgelost!" />
+  <String Key="DI_DeletedResolved" Value="{0} dubbele items verwijderd!&#x0a;&#x0a;Alle duplicaten zijn opgelost!" />
+  <String Key="DI_DeletedOneResolved" Value="1 dubbel item verwijderd!&#x0a;&#x0a;Alle duplicaten zijn opgelost!" />
+  <String Key="DI_Deleted" Value="{0} dubbele items verwijderd!" />
+  <String Key="DI_DeletedOne" Value="1 dubbel item verwijderd!" />
+
+  <!-- ===== FirstRunSetupWindow ===== -->
+  <String Key="FR_Title" Value="Welkom bij grzyClothTool - Eerste keer instellen" />
+  <String Key="FR_Welcome" Value="Welkom bij grzyClothTool!" />
+  <String Key="FR_FirstTimeSetup" Value="Eerste keer instellen" />
+  <String Key="FR_SelectMainFolder" Value="Hoofdmap voor projecten selecteren" />
+  <String Key="FR_MainFolderDesc" Value="Kies een HOOFDMAP waarin ALLE zelfstandige projecten worden opgeslagen." />
+  <String Key="FR_Example" Value="Voorbeeld: " />
+  <String Key="FR_SelectFolderFirst" Value="Selecteer eerst een hoofdmap voordat je doorgaat." />
+  <String Key="FR_NoRootDrive" Value="Je kunt geen hoofdstation (bijv. C:\) als hoofdmap gebruiken. Selecteer of maak een submap aan." />
+  <String Key="FR_AccessDenied" Value="Toegang geweigerd. Selecteer een map waarvoor je schrijfrechten hebt." />
+  <String Key="FR_QuitConfirm" Value="Je moet een hoofdmap selecteren om de applicatie te kunnen blijven gebruiken.&#x0a;&#x0a;De applicatie wordt nu gesloten. Weet je het zeker?" />
+
+  <!-- ===== Log / Accounts / Splash ===== -->
+  <String Key="Log_Title" Value="Logboeken" />
+  <String Key="Log_Timestamp" Value="Tijdstempel" />
+  <String Key="Log_Message" Value="Bericht" />
+  <String Key="Acc_PatreonInfo" Value="Patreon-informatie" />
+  <String Key="Acc_Login" Value="INLOGGEN" />
+  <String Key="Acc_Logout" Value="UITLOGGEN" />
+  <String Key="Acc_LoginFailed" Value="Inloggen mislukt" />
+  <String Key="Splash_Loading" Value="Laden..." />
+  <!-- ===== Popups (SaveHelper / FileHelper / Home / MainWindow / ProjectWindow / AddonManager / SelectedDrawable / DrawableList) ===== -->
+  <String Key="Save_UnsavedConfirm" Value="Je hebt niet-opgeslagen wijzigingen. Wil je doorgaan met deze actie?" />
+  <String Key="Save_BrokenFile" Value="Dit opslagbestand kon niet worden geladen en is waarschijnlijk beschadigd.&#x0a;&#x0a;Opslagbestand:&#x0a;{0}&#x0a;&#x0a;Fout:&#x0a;{1}&#x0a;&#x0a;{2} back-upopslagbestand(en) gevonden. De nieuwste back-up is gemaakt op {3}.&#x0a;&#x0a;Wil je in plaats daarvan de nieuwste werkende back-up laden?" />
+  <String Key="Save_BackupLoaded" Value="Back-upopslagbestand geladen:&#x0a;{0}" />
+  <String Key="File_OpenLocError" Value="Er is een fout opgetreden bij het openen van de bestandslocatie: {0}" />
+  <String Key="Home_ConfigureFolder" Value="Configureer eerst de hoofdmap voor projecten in de instellingen." />
+  <String Key="Home_FolderMissing" Value="De hoofdmap voor projecten bestaat niet: {0}&#x0a;&#x0a;Werk deze bij in de instellingen." />
+  <String Key="Home_InvalidName" Value="De projectnaam bevat ongeldige tekens. Kies een andere naam." />
+  <String Key="Home_SaveGone" Value="Dit opslagbestand bestaat niet meer." />
+  <String Key="MW_SelectMeta" Value="Selecteer .meta-bestand(en)" />
+  <String Key="MW_SelectMetaAdd" Value="Selecteer .meta-bestand(en) om toe te voegen" />
+  <String Key="MW_ImportTitle" Value="Project importeren" />
+  <String Key="MW_ExportTitle" Value="Project exporteren" />
+  <String Key="MW_NoMeta" Value="Er zijn geen geldige .meta-bestanden geselecteerd." />
+  <String Key="MW_NoYdd" Value="Er zijn geen drawable-bestanden (.ydd) gevonden voor de geselecteerde .meta-bestand(en).&#x0a;&#x0a;Zorg ervoor dat de .ydd-bestanden in dezelfde map of in submappen staan als het .meta-bestand." />
+  <String Key="PW_NoSelection" Value="Geen drawable(s) geselecteerd" />
+  <String Key="PW_DeleteOne" Value="Weet je zeker dat je deze drawable wilt verwijderen? ({0})" />
+  <String Key="PW_DeleteMany" Value="Weet je zeker dat je deze {0} geselecteerde drawables wilt verwijderen?" />
+  <String Key="PW_DeleteNumbersNote" Value="&#x0a;Hiermee worden de NUMMERS van alles na deze drawable GEWIJZIGD!&#x0a;&#x0a;Wil je het in plaats daarvan vervangen door een gereserveerde slot?" />
+  <String Key="PW_NoProject" Value="Er is momenteel geen project geladen. Maak eerst een project aan of open er een." />
+  <String Key="PW_DropError" Value="Er is een fout opgetreden bij het verwerken van de neergezette bestanden:&#x0a;&#x0a;{0}" />
+  <String Key="AM_DuplicatePopup" Value="Er is een dubbele drawable gedetecteerd!&#x0a;&#x0a;De drawable die je probeert toe te voegen lijkt identiek te zijn aan:&#x0a;{0}&#x0a;&#x0a;Deze nieuwe drawable wordt toegevoegd maar gemarkeerd als duplicaat.&#x0a;&#x0a;Wil je doorgaan?" />
+  <String Key="AM_NoYddMeta" Value="Geen .ydd-bestanden gevonden voor het geselecteerde .meta-bestand ({0})" />
+  <String Key="AM_NoYmtMeta" Value="Geen .ymt-bestand gevonden voor het geselecteerde .meta-bestand ({0})" />
+  <String Key="AddonTab_Name" Value="Addon {0}" />
+  <String Key="SD_MaxTextures" Value="Je kunt niet meer dan {0} texturen per drawable hebben!" />
+  <String Key="SD_LimitReached" Value="De limiet van {0} texturen is bereikt. Laatst toegevoegde textuur: {1}." />
+  <String Key="SD_MixedState" Value="Sommige texturen zijn al geoptimaliseerd en andere niet. Selecteer texturen met dezelfde status." />
+  <String Key="SD_DropTexError" Value="Er is een fout opgetreden bij het verwerken van de neergezette textuurbestanden:&#x0a;&#x0a;{0}" />
+  <String Key="SD_SizeMismatch" Value="Textuur {0} heeft niet dezelfde grootte als de andere!" />
+  <String Key="SD_ReplaceFailed" Value="Kan textuur niet vervangen: {0}" />
+  <String Key="SD_ReplaceEmbeddedFailed" Value="Kan ingesloten textuur niet vervangen: {0}" />
+  <String Key="SD_NothingToExport" Value="Deze ingesloten textuur ontbreekt, dus er zijn geen afbeeldingsgegevens om te exporteren." />
+  <String Key="SD_RenameTitle" Value="Ingesloten textuur hernoemen" />
+  <String Key="SD_EnterName" Value="Voer een nieuwe naam in:" />
+  <String Key="DL_AddonFull" Value="De geselecteerde addon kan de geselecteerde drawables niet bevatten." />
+  <String Key="DL_IgnoreConfirm" Value="Waarschuwingen negeren verbergt alleen de waarschuwingsindicatoren voor deze drawable. Het asset moet mogelijk nog steeds worden gerepareerd, en waarschuwingen verschijnen opnieuw als je deze optie uitschakelt.&#x0a;&#x0a;Wil je waarschuwingen voor deze drawable negeren?" />
+  <String Key="DL_DupFailed" Value="Kan drawable niet dupliceren: {0}" />
+  <String Key="DL_ReplaceFailed" Value="Kan drawable niet vervangen: {0}" />
+  <!-- 3D preview (CodeWalker CustomPedsForm) -->
+  <String Key="Pv_Initialising" Value="Initialiseren" />
+  <String Key="Pv_Scanning" Value="Scannen..." />
+  <String Key="Pv_Geometries" Value="{0} geometrieën" />
+  <String Key="Pv_Status" Value="Getekend: {0} geom, Geladen: {1} dr, {2} tx, Vram: {3}, Fps: {4}" />
+  <String Key="Pv_LoadingTimecycles" Value="Timecycles laden..." />
+  <String Key="Pv_TimecycleFailed" Value="Waarschuwing: timecycles laden mislukt" />
+  <String Key="Pv_LoadingMaterials" Value="Materialen laden..." />
+  <String Key="Pv_MaterialsFailed" Value="Waarschuwing: materialen laden mislukt" />
+  <String Key="Pv_LoadingWeather" Value="Weer laden..." />
+  <String Key="Pv_WeatherFailed" Value="Waarschuwing: weer laden mislukt" />
+  <String Key="Pv_LoadingClouds" Value="Wolken laden..." />
+  <String Key="Pv_CloudsWarning" Value="Waarschuwing: wolken laden mislukt" />
+  <String Key="Pv_GtaFilesCorrupted" Value="Fout: GTA V-bestanden niet gevonden of beschadigd. 3D-preview niet beschikbaar." />
+  <String Key="Pv_KeysNotFound" Value="Sleutels niet gevonden! Dit zou niet moeten gebeuren." />
+  <String Key="Pv_ShaderError" Value="Fout bij het laden van shaders!" />
+  <String Key="Pv_Error" Value="Fout" />
+  <String Key="Pv_TabPed" Value="Ped" />
+  <String Key="Pv_TabModels" Value="Modellen" />
+  <String Key="Pv_TabTextures" Value="Texturen" />
+  <String Key="Pv_TabOptions" Value="Opties" />
+  <String Key="Pv_TabCamera" Value="Camera" />
+  <String Key="Pv_Ped" Value="Ped:" />
+  <String Key="Pv_Custom" Value="Aangepast:" />
+  <String Key="Pv_PolygonCount" Value="Aantal polygonen: " />
+  <String Key="Pv_VertexCount" Value="Aantal vertices:" />
+  <String Key="Pv_SelectedDrawable" Value="Geselecteerde drawable:" />
+  <String Key="Pv_Animation" Value="Animatie:" />
+  <String Key="Pv_Clip" Value="Clip:" />
+  <String Key="Pv_ClipDict" Value="Clip-dict:" />
+  <String Key="Pv_PlaybackSpeed" Value="Afspeelsnelheid:" />
+  <String Key="Pv_EnableAnimation" Value="Animatie inschakelen" />
+  <String Key="Pv_EnableRootMotion" Value="Root motion inschakelen" />
+  <String Key="Pv_LiveTexturePreview" Value="Live-textuurvoorbeeld" />
+  <String Key="Pv_Diffuse" Value="Diffuus" />
+  <String Key="Pv_Normal" Value="Normaal" />
+  <String Key="Pv_Specular" Value="Speculair" />
+  <String Key="Pv_Enable" Value="Inschakelen" />
+  <String Key="Pv_Disable" Value="Uitschakelen" />
+  <String Key="Pv_OnlySelectedDrawable" Value="Alleen geselecteerde drawable" />
+  <String Key="Pv_AutoRotatePed" Value="Ped automatisch draaien" />
+  <String Key="Pv_EnableFloor" Value="Toon vloer" />
+  <String Key="Pv_Wireframe" Value="Draadframe" />
+  <String Key="Pv_ShowSkeletons" Value="Skeletten tonen" />
+  <String Key="Pv_Shadows" Value="Schaduwen" />
+  <String Key="Pv_HdrRendering" Value="HDR-rendering" />
+  <String Key="Pv_StatusBar" Value="Statusbalk" />
+  <String Key="Pv_ErrorConsole" Value="Foutconsole" />
+  <String Key="Pv_TexSampler" Value="Tex-sampler:" />
+  <String Key="Pv_RenderMode" Value="Rendermodus:" />
+  <String Key="Pv_TexCoords" Value="Tex-coördinaten:" />
+  <String Key="Pv_TimeOfDay" Value="Tijd van de dag:" />
+  <String Key="Pv_ControlLightDirection" Value="Lichtrichting aanpassen" />
+  <String Key="Pv_SaveAsDefault" Value="Opslaan als standaard" />
+  <String Key="Pv_ResetCamera" Value="Camera resetten" />
+  <String Key="Pv_AddPreset" Value="Preset toevoegen" />
+  <String Key="Pv_Position" Value="Positie:" />
+  <String Key="Pv_Rotation" Value="Rotatie:" />
+  <String Key="Pv_Distance" Value="Afstand:" />
+  <String Key="Pv_EmptyModelHint" Value="({0} voor leeg model)" />
+  <String Key="Pv_SelectedNode" Value="Geselecteerd ({0})" />
+  <String Key="Pv_SavedNode" Value="Opgeslagen ({0})" />
+  <String Key="Pv_LodHigh" Value="Hoge detail" />
+  <String Key="Pv_LodMed" Value="Gemiddelde detail" />
+  <String Key="Pv_LodLow" Value="Lage detail" />
+  <String Key="Pv_LodVLow" Value="Zeer lage detail" />
+  <String Key="Pv_NoFolderSpecified" Value="Geen map opgegeven" />
+  <String Key="Pv_FolderDoesNotExist" Value="Map &quot;{0}&quot; bestaat niet" />
+  <String Key="Pv_ExeNotFound" Value="GTA5.exe niet gevonden in map &quot;{0}&quot;" />
+  <String Key="Pv_AnimAlreadyLoaded" Value="Animatie al geladen: {0}" />
+  <String Key="Pv_AnimLoaded" Value="Aangepaste animatie geladen: {0}  ({1} clips)" />
+  <String Key="Pv_InvalidAnimFile" Value="Ongeldig animatiebestand: {0}" />
+  <String Key="Pv_FileLoadError" Value="Fout bij het laden van bestand {0}:&#x0a;{1}" />
+</Language>

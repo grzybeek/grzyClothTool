@@ -5,6 +5,7 @@
              xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
              xmlns:local="clr-namespace:grzyClothTool.Controls"
              xmlns:helpers="clr-namespace:grzyClothTool.Helpers"
+             xmlns:lex="clr-namespace:grzyClothTool.Helpers"
              xmlns:icons="clr-namespace:Material.Icons.WPF;assembly=Material.Icons.WPF"
              x:Name="MyTagsEditor"
              mc:Ignorable="d" 
@@ -46,7 +47,7 @@
                              VerticalContentAlignment="Center"/>
 
                     <Button Grid.Column="1"
-                            Content="Add"
+                            Content="{lex:Loc Btn_Add}"
                             Margin="4"
                             Padding="12,4"
                             Background="{DynamicResource Brush300}"

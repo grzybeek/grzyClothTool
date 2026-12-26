@@ -4,8 +4,9 @@
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:icons="clr-namespace:Material.Icons.WPF;assembly=Material.Icons.WPF"
+        xmlns:lex="clr-namespace:grzyClothTool.Helpers"
         mc:Ignorable="d"
-        Title="Welcome to grzyClothTool - First Time Setup"
+        Title="{lex:Loc FR_Title}"
         Height="350" Width="600"
         WindowStartupLocation="CenterScreen"
         ResizeMode="NoResize"
@@ -20,12 +21,12 @@
         </Grid.RowDefinitions>
 
         <StackPanel Grid.Row="0" Margin="0,0,0,20">
-            <TextBlock Text="Welcome to grzyClothTool!"
+            <TextBlock Text="{lex:Loc FR_Welcome}"
                        FontSize="24"
                        FontWeight="Bold"
                        Foreground="{DynamicResource Brush950}"
                        HorizontalAlignment="Center"/>
-            <TextBlock Text="First Time Setup"
+            <TextBlock Text="{lex:Loc FR_FirstTimeSetup}"
                        FontSize="16"
                        Foreground="{DynamicResource Brush700}"
                        HorizontalAlignment="Center"
@@ -33,7 +34,7 @@
         </StackPanel>
 
         <StackPanel Grid.Row="1" Margin="0,0,0,20">
-            <TextBlock Text="Select Main Projects Folder"
+            <TextBlock Text="{lex:Loc FR_SelectMainFolder}"
                        FontSize="14"
                        FontWeight="SemiBold"
                        Foreground="{DynamicResource Brush950}"
@@ -43,9 +44,9 @@
                        FontSize="12"
                        Foreground="{DynamicResource Brush700}"
                        Margin="0,0,0,5">
-                <Run Text="Choose a MAIN folder where ALL self-contained projects will be stored."/>
+                <Run Text="{lex:Loc FR_MainFolderDesc}"/>
                 <LineBreak/>
-                <Run Text="Example: " FontWeight="SemiBold"/>
+                <Run Text="{lex:Loc FR_Example}" FontWeight="SemiBold"/>
                 <Run Text="C:\grzyClothTool Projects"/>
             </TextBlock>
             
@@ -75,7 +76,7 @@
 
                 <Button x:Name="BrowseButton"
                         Grid.Column="1"
-                        Content="Browse..."
+                        Content="{lex:Loc Btn_Browse}"
                         Click="BrowseButton_Click"
                         Padding="15,10"
                         Margin="10,0,0,0"
@@ -124,7 +125,7 @@
                     Orientation="Horizontal" 
                     HorizontalAlignment="Right">
             <Button x:Name="ContinueButton"
-                    Content="Continue"
+                    Content="{lex:Loc Btn_Continue}"
                     Click="ContinueButton_Click"
                     Padding="30,10"
                     Background="{DynamicResource Brush950}"

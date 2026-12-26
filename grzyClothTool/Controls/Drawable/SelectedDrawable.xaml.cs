@@ -632,7 +632,7 @@ namespace grzyClothTool.Controls
             int remainingTextures = GlobalConstants.MAX_DRAWABLE_TEXTURES - SelectedDraw.Textures.Count;
             if (remainingTextures <= 0)
             {
-                Show($"You can't have more than {GlobalConstants.MAX_DRAWABLE_TEXTURES} textures per drawable!", "Error", CustomMessageBoxButtons.OKOnly, CustomMessageBoxIcon.Error);
+                Show(string.Format(Lang.T("SD_MaxTextures"), GlobalConstants.MAX_DRAWABLE_TEXTURES), "Error", CustomMessageBoxButtons.OKOnly, CustomMessageBoxIcon.Error);
                 return;
             }
 
@@ -654,7 +654,7 @@ namespace grzyClothTool.Controls
                     if (remainingTextures <= 0)
                     {
                         // break the loop and show which texture was the last one
-                        Show($"Reached the limit of {GlobalConstants.MAX_DRAWABLE_TEXTURES} textures. Last added texture: {Path.GetFileName(file)}.", "Info", CustomMessageBoxButtons.OKOnly, CustomMessageBoxIcon.Warning);
+                        Show(string.Format(Lang.T("SD_LimitReached"), GlobalConstants.MAX_DRAWABLE_TEXTURES, Path.GetFileName(file)), "Info", CustomMessageBoxButtons.OKOnly, CustomMessageBoxIcon.Warning);
                         LogHelper.Log($"Reached the limit of {GlobalConstants.MAX_DRAWABLE_TEXTURES} textures. Last added texture: {Path.GetFileName(file)}.", LogType.Warning);
                         break;
                     }
@@ -700,7 +700,7 @@ namespace grzyClothTool.Controls
 
             if (!allOptimized && !noneOptimized)
             {
-                Show("Some textures are already optimized while others are not. Please select textures with the same state.", "Warning", CustomMessageBoxButtons.OKOnly, CustomMessageBoxIcon.Warning);
+                Show(Lang.T("SD_MixedState"), "Warning", CustomMessageBoxButtons.OKOnly, CustomMessageBoxIcon.Warning);
                 return;
             }
 
@@ -908,7 +908,7 @@ namespace grzyClothTool.Controls
                                   string.Join("\n", inaccessibleFiles.Select(Path.GetFileName)) +
                                   "\n\nThey may be virtual paths. Please extract them to a folder first and drag from there.";
                     
-                    Show(message, "Files Not Accessible", 
+                    Show(message, Lang.T("Title_FilesNotAccessible"),
                         CustomMessageBoxButtons.OKOnly, 
                         CustomMessageBoxIcon.Warning);
                 }
@@ -922,7 +922,7 @@ namespace grzyClothTool.Controls
                 int remainingTextures = GlobalConstants.MAX_DRAWABLE_TEXTURES - SelectedDraw.Textures.Count;
                 if (remainingTextures <= 0)
                 {
-                    Show($"You can't have more than {GlobalConstants.MAX_DRAWABLE_TEXTURES} textures per drawable!", "Error", CustomMessageBoxButtons.OKOnly, CustomMessageBoxIcon.Error);
+                    Show(string.Format(Lang.T("SD_MaxTextures"), GlobalConstants.MAX_DRAWABLE_TEXTURES), "Error", CustomMessageBoxButtons.OKOnly, CustomMessageBoxIcon.Error);
                     return;
                 }
 
@@ -934,7 +934,7 @@ namespace grzyClothTool.Controls
                 {
                     if (remainingTextures <= 0)
                     {
-                        Show($"Reached the limit of {GlobalConstants.MAX_DRAWABLE_TEXTURES} textures. Last added texture: {Path.GetFileName(file)}.", "Info", CustomMessageBoxButtons.OKOnly, CustomMessageBoxIcon.Warning);
+                        Show(string.Format(Lang.T("SD_LimitReached"), GlobalConstants.MAX_DRAWABLE_TEXTURES, Path.GetFileName(file)), "Info", CustomMessageBoxButtons.OKOnly, CustomMessageBoxIcon.Warning);
                         break;
                     }
 
@@ -976,8 +976,8 @@ namespace grzyClothTool.Controls
                 LogHelper.Log($"Error: {ex.Message}", LogType.Error);
                 
                 Show(
-                    $"An error occurred while processing dropped texture files:\n\n{ex.Message}",
-                    "Drag & Drop Error",
+                    string.Format(Lang.T("SD_DropTexError"), ex.Message),
+                    Lang.T("Title_DragDropError"),
                     CustomMessageBoxButtons.OKOnly,
                     CustomMessageBoxIcon.Error);
             }
@@ -998,7 +998,7 @@ namespace grzyClothTool.Controls
             var wrongTextureName = OptimizeWindow.CheckTexturesHaveSameSize(SelectedTextures);
             if (wrongTextureName != null)
             {
-                Show($"Texture {wrongTextureName} does not have the same size as the others!", "Error", CustomMessageBoxButtons.OKCancel, CustomMessageBoxIcon.Error);
+                Show(string.Format(Lang.T("SD_SizeMismatch"), wrongTextureName), "Error", CustomMessageBoxButtons.OKCancel, CustomMessageBoxIcon.Error);
                 LogHelper.Log($"Texture {wrongTextureName} does not have the same size as the others!", LogType.Error);
                 return;
             }
@@ -1132,7 +1132,7 @@ namespace grzyClothTool.Controls
                 }
                 catch (Exception ex)
                 {
-                    MessageBox.Show($"An error occurred during export: {ex.Message}", "Export Error", MessageBoxButton.OK, MessageBoxImage.Error);
+                    MessageBox.Show(string.Format(Lang.T("SD_ExportErrorBody"), ex.Message), Lang.T("SD_ExportError"), MessageBoxButton.OK, MessageBoxImage.Error);
                 }
             }
         }
@@ -1183,7 +1183,7 @@ namespace grzyClothTool.Controls
             catch (Exception ex)
             {
                 LogHelper.Log($"Failed to replace texture: {ex.Message}", Views.LogType.Error);
-                Show($"Failed to replace texture: {ex.Message}", "Error", CustomMessageBoxButtons.OKOnly, CustomMessageBoxIcon.Error);
+                Show(string.Format(Lang.T("SD_ReplaceFailed"), ex.Message), Lang.T("Title_Error"), CustomMessageBoxButtons.OKOnly, CustomMessageBoxIcon.Error);
             }
         }
 
@@ -1255,7 +1255,7 @@ namespace grzyClothTool.Controls
             // Missing embedded textures (no original data and no replacement) have nothing to export
             if (!embeddedTexture.HasOriginalTexture && !embeddedTexture.HasReplacement)
             {
-                Show("This embedded texture is missing, so there is no image data to export.", "Nothing to export", CustomMessageBoxButtons.OKOnly, CustomMessageBoxIcon.Warning);
+                Show(Lang.T("SD_NothingToExport"), Lang.T("Title_NothingToExport"), CustomMessageBoxButtons.OKOnly, CustomMessageBoxIcon.Warning);
                 return;
             }
 
@@ -1277,7 +1277,7 @@ namespace grzyClothTool.Controls
             catch (Exception ex)
             {
                 LogHelper.Log($"Failed to export embedded texture: {ex.Message}", LogType.Error);
-                Show($"An error occurred during export: {ex.Message}", "Export Error", CustomMessageBoxButtons.OKOnly, CustomMessageBoxIcon.Error);
+                Show(string.Format(Lang.T("SD_ExportErrorBody"), ex.Message), Lang.T("SD_ExportError"), CustomMessageBoxButtons.OKOnly, CustomMessageBoxIcon.Error);
             }
         }
 
@@ -1337,7 +1337,7 @@ namespace grzyClothTool.Controls
                 if (embeddedTexture?.HasOriginalTexture != true)
                     return;
 
-                var (result, textBoxValue) = Show("Rename Embedded Texture", "Enter new name:", CustomMessageBoxButtons.OKCancel, CustomMessageBoxIcon.None, true);
+                var (result, textBoxValue) = Show(Lang.T("SD_RenameTitle"), Lang.T("SD_EnterName"), CustomMessageBoxButtons.OKCancel, CustomMessageBoxIcon.None, true);
                 if (result == CustomMessageBoxResult.OK)
                 {
                     embeddedTexture.RenameTexture(textBoxValue);
@@ -1351,7 +1351,7 @@ namespace grzyClothTool.Controls
                 return;
 
             var texture = embeddedTextureEntry.Value.Value;
-            var (res, txtValue) = Show("Rename Embedded Texture", "Enter new name:", CustomMessageBoxButtons.OKCancel, CustomMessageBoxIcon.None, true);
+            var (res, txtValue) = Show(Lang.T("SD_RenameTitle"), Lang.T("SD_EnterName"), CustomMessageBoxButtons.OKCancel, CustomMessageBoxIcon.None, true);
             if (res == CustomMessageBoxResult.OK)
             {
                 texture.RenameTexture(txtValue);
@@ -1411,7 +1411,7 @@ namespace grzyClothTool.Controls
                 catch (Exception ex)
                 {
                     LogHelper.Log($"Failed to replace embedded texture: {ex.Message}", LogType.Error);
-                    CustomMessageBox.Show($"Failed to replace embedded texture: {ex.Message}", "Error", CustomMessageBoxButtons.OKOnly, CustomMessageBoxIcon.Error);
+                    CustomMessageBox.Show(string.Format(Lang.T("SD_ReplaceEmbeddedFailed"), ex.Message), Lang.T("Title_Error"), CustomMessageBoxButtons.OKOnly, CustomMessageBoxIcon.Error);
                 }
             }
         }

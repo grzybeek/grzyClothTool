@@ -1,0 +1,469 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Language Name="Bahasa Indonesia" Culture="id-ID">
+  <!-- Navigation / common -->
+  <String Key="Back" Value="Kembali" />
+  <String Key="Settings" Value="Pengaturan" />
+
+  <!-- Settings page: polygon limits -->
+  <String Key="Settings_PolygonLimit" Value="Batas jumlah poligon drawable" />
+  <String Key="Settings_PolygonLimit_Hint" Value="Mengatur batas jumlah poligon drawable; jika melebihi angka ini, peringatan akan ditampilkan" />
+  <String Key="Settings_LodHigh" Value="LOD Tinggi" />
+  <String Key="Settings_LodMedium" Value="LOD Sedang" />
+  <String Key="Settings_LodLow" Value="LOD Rendah" />
+
+  <!-- Settings page: texture resolution limits -->
+  <String Key="Settings_TextureLimits" Value="Batas resolusi tekstur" />
+  <String Key="Settings_TextureLimits_Hint" Value="Mengatur resolusi maksimum untuk setiap jenis tekstur. Jika lebar atau tinggi melebihi batas, peringatan akan ditampilkan" />
+  <String Key="Settings_TextureDiffuse" Value="Diffuse" />
+  <String Key="Settings_TextureNormal" Value="Normal" />
+  <String Key="Settings_TextureSpecular" Value="Specular" />
+
+  <!-- Settings page: drawable list grouping -->
+  <String Key="Settings_Grouping" Value="Pengelompokan daftar drawable" />
+  <String Key="Settings_Grouping_Hint" Value="Mengontrol judul bagian yang ditampilkan pada daftar drawable." />
+  <String Key="Settings_Grouping_None" Value="Tidak ada - satu daftar datar, tanpa bagian" />
+  <String Key="Settings_Grouping_ByType" Value="Berdasarkan Tipe - bagian untuk tipe pakaian atau prop" />
+  <String Key="Settings_Grouping_ByGroup" Value="Berdasarkan Grup - bagian untuk grup kustom Anda" />
+  <String Key="Settings_Grouping_Both" Value="Keduanya - grup kustom lebih dulu, tipe di dalamnya" />
+
+  <!-- Settings page: drawables per addon -->
+  <String Key="Settings_PerAddon" Value="Drawable per addon" />
+  <String Key="Settings_PerAddon_Hint" Value="Jumlah maksimum drawable dari setiap tipe yang disimpan dalam satu addon sebelum addon baru dibuat. Mengubah ini akan menata ulang addon yang sudah ada." />
+  <String Key="Settings_PerAddon_MaxNumber" Value="Nomor drawable maksimum per addon (0-255)" />
+
+  <!-- Settings page: general -->
+  <String Key="Settings_General" Value="Pengaturan umum" />
+  <String Key="Settings_MainProjectsFolder" Value="Folder Proyek Utama" />
+  <String Key="Settings_MainProjectsFolder_Desc" Value="Folder utama tempat semua proyek pakaian Anda disimpan" />
+  <String Key="Settings_MainProjectsFolder_Title" Value="Pilih Folder Proyek Utama Anda" />
+  <String Key="Settings_GTAVPath" Value="Lokasi GTAV saat ini" />
+  <String Key="Settings_GTAVPath_Desc" Value="Lokasi GTAV diperlukan agar pratinjau 3D dapat berfungsi" />
+  <String Key="Settings_GTAVPath_Title" Value="Pilih lokasi GTA V Anda" />
+  <String Key="Settings_DisplayDrawablePath" Value="Tampilkan lokasi drawable" />
+  <String Key="Settings_DisplayDrawablePath_Desc" Value="Jika diaktifkan, lokasi yang digunakan untuk drawable yang dipilih akan ditampilkan" />
+  <String Key="Settings_AutoDeleteFiles" Value="Hapus file drawable secara otomatis" />
+  <String Key="Settings_AutoDeleteFiles_Desc" Value="Jika diaktifkan, file terkait akan otomatis dihapus dari sistem Anda saat Anda menghapus drawable dari addon" />
+  <String Key="Settings_AutoDeleteFiles_Warning" Value="PERINGATAN: Fungsi ini akan mengubah dan menghapus file dari PC Anda. File yang dihapus tidak dapat dipulihkan.&#x0a;&#x0a;Apakah Anda yakin ingin mengaktifkannya?" />
+  <String Key="Settings_MarkNewDrawables" Value="Tandai drawable baru" />
+  <String Key="Settings_MarkNewDrawables_Desc" Value="Jika diaktifkan, drawable baru akan ditandai dengan titik kuning" />
+
+  <!-- Settings page: language -->
+  <String Key="Settings_Language" Value="Bahasa" />
+  <String Key="Settings_Language_Desc" Value="Pilih bahasa antarmuka. Bahasa dimuat dari folder Languages - letakkan file XML baru di sana untuk menambahkannya." />
+
+  <!-- ===== MainWindow ===== -->
+  <String Key="Menu_Project" Value="_Proyek" />
+  <String Key="Menu_BackToHome" Value="_Kembali ke layar utama" />
+  <String Key="Menu_Save" Value="_Simpan" />
+  <String Key="Menu_OpenAddon" Value="_Buka Addon" />
+  <String Key="Menu_OpenAddonTip" Value="Buka file addon (menggantikan proyek saat ini)" />
+  <String Key="Menu_AddAddon" Value="_Tambah Addon" />
+  <String Key="Menu_AddAddonTip" Value="Tambahkan file addon ke proyek saat ini" />
+  <String Key="Menu_ImportProject" Value="_Impor Proyek" />
+  <String Key="Menu_ExportProject" Value="_Ekspor Proyek" />
+  <String Key="Menu_Settings" Value="_Pengaturan" />
+  <String Key="Menu_View" Value="_Tampilan" />
+  <String Key="Menu_Logs" Value="_Log" />
+  <String Key="Menu_DuplicateInspector" Value="_Pemeriksa Duplikat" />
+  <String Key="Link_Discord" Value="Discord" />
+  <String Key="Link_SourceCode" Value="Kode sumber" />
+  <String Key="Link_Support" Value="Dukung saya!" />
+  <String Key="Dock_3DPreview" Value="Pratinjau 3D" />
+
+  <!-- ===== Common buttons / titles ===== -->
+  <String Key="Btn_Close" Value="Tutup" />
+  <String Key="Btn_Cancel" Value="Batal" />
+  <String Key="Btn_Open" Value="Buka" />
+  <String Key="Btn_Refresh" Value="Segarkan" />
+  <String Key="Btn_SelectAll" Value="Pilih Semua" />
+  <String Key="Btn_SelectNone" Value="Batalkan Semua Pilihan" />
+  <String Key="Btn_Confirm" Value="Konfirmasi" />
+  <String Key="Btn_Create" Value="Buat" />
+  <String Key="Btn_Continue" Value="Lanjutkan" />
+  <String Key="Btn_Preview" Value="Pratinjau" />
+  <String Key="Btn_Browse" Value="Telusuri..." />
+  <String Key="Title_Error" Value="Kesalahan" />
+  <String Key="Title_Info" Value="Info" />
+  <String Key="Title_Warning" Value="Peringatan" />
+  <String Key="Title_Success" Value="Berhasil" />
+  <String Key="Title_ConfirmDelete" Value="Konfirmasi Penghapusan" />
+  <String Key="Title_ConfirmBulkDelete" Value="Konfirmasi Penghapusan Massal" />
+  <String Key="Title_ConfirmDeleteAll" Value="Konfirmasi Hapus Semua Duplikat" />
+  <String Key="Title_SetupRequired" Value="Persiapan Diperlukan" />
+  <String Key="Title_ConfigRequired" Value="Konfigurasi Diperlukan" />
+  <String Key="Title_FolderNotFound" Value="Folder Tidak Ditemukan" />
+  <String Key="Title_InvalidName" Value="Nama Tidak Valid" />
+  <String Key="Title_OpenSave" Value="Buka File Save" />
+  <String Key="Title_SaveNotFound" Value="File Tidak Ditemukan" />
+  <String Key="Title_NoDrawables" Value="Tidak Ada Drawable" />
+  <String Key="Title_DeleteDrawable" Value="Hapus drawable" />
+  <String Key="Title_NoProject" Value="Tidak Ada Proyek" />
+  <String Key="Title_FilesNotAccessible" Value="File Tidak Dapat Diakses" />
+  <String Key="Title_DragDropError" Value="Kesalahan Drag &amp; Drop" />
+  <String Key="Title_DuplicateDetected" Value="Drawable Duplikat Terdeteksi" />
+  <String Key="Title_AddonFull" Value="Addon penuh" />
+  <String Key="Title_BrokenSave" Value="File Save Rusak" />
+  <String Key="Title_BackupLoaded" Value="Cadangan Dimuat" />
+  <String Key="Title_UnsavedChanges" Value="Perubahan belum disimpan" />
+  <String Key="Title_NothingToExport" Value="Tidak ada yang dapat diekspor" />
+
+  <!-- ===== CustomMessageBox buttons ===== -->
+  <String Key="MsgBox_OK" Value="OK" />
+  <String Key="MsgBox_Cancel" Value="Batal" />
+  <String Key="MsgBox_Yes" Value="Ya" />
+  <String Key="MsgBox_No" Value="Tidak" />
+  <String Key="MsgBox_OpenFolder" Value="Buka Folder" />
+  <String Key="MsgBox_Delete" Value="Hapus" />
+  <String Key="MsgBox_Replace" Value="Ganti" />
+  <String Key="MsgBox_Male" Value="Laki-laki" />
+  <String Key="MsgBox_Female" Value="Perempuan" />
+
+  <!-- ===== Home ===== -->
+  <String Key="Home_StartJourney" Value="Mulai perjalanan Anda" />
+  <String Key="Home_CreateNewProject" Value="Buat proyek baru" />
+  <String Key="Home_ImportProject" Value="Impor proyek" />
+  <String Key="Home_OpenAddon" Value="Buka addon" />
+  <String Key="Home_OpenSave" Value="Buka save" />
+  <String Key="Home_RecentlyOpened" Value="Baru dibuka" />
+  <String Key="Home_SelfContained" Value="SELF-CONTAINED" />
+  <String Key="Home_External" Value="EXTERNAL" />
+  <String Key="Home_AddonsSuffix" Value=" addon" />
+  <String Key="Home_DrawablesSuffix" Value=" drawable" />
+  <String Key="Home_LastModified" Value="Terakhir diubah: " />
+  <String Key="Home_NoRecentProjects" Value="Tidak ada proyek terbaru" />
+  <String Key="Home_ExploreTools" Value="Jelajahi alat saya yang lain" />
+  <String Key="Home_ClickToLearnMore" Value="Klik untuk mengetahui lebih lanjut" />
+  <String Key="Home_DidYouKnow" Value="Tahukah Anda?" />
+  <String Key="Home_LatestChanges" Value="Perubahan terbaru" />
+  <String Key="Home_VersionPrefix" Value="Versi: " />
+  <String Key="Home_ViewChangelog" Value="Lihat Changelog Lengkap di GitHub" />
+  <String Key="Home_Supporters" Value="Pendukung" />
+  <String Key="Home_ToolOptimizeDesc" Value="Optimalkan model YDD, kurangi jumlah poligon dan vertex tanpa mengorbankan kualitas visual." />
+  <String Key="Home_ToolTattooDesc" Value="Buat dan edit tato dengan pratinjau serta pembuatan resource addon yang cepat untuk FiveM." />
+  <String Key="Home_FetchPatreonsFailed" Value="Gagal mengambil data patreon" />
+  <String Key="Home_FetchVersionFailed" Value="Tidak dapat mengambil informasi versi" />
+  <String Key="Home_ChangelogFailed" Value="Gagal memuat sorotan changelog" />
+
+  <!-- ===== Did you know ===== -->
+  <String Key="DYK_1" Value="Anda dapat membuka addon yang sudah ada dan semua propertinya seperti heels atau topi akan dimuat." />
+  <String Key="DYK_2" Value="Anda dapat mengekspor proyek yang belum selesai, lalu mengimpornya kembali nanti untuk melanjutkan pengerjaannya." />
+  <String Key="DYK_3" Value="Ada sakelar untuk mengaktifkan tema gelap di pengaturan." />
+  <String Key="DYK_4" Value="Ada fitur 'live texture' di pratinjau 3D? Fitur ini memungkinkan Anda melihat tampilan tekstur pada model secara langsung, bahkan setelah dilakukan perubahan." />
+  <String Key="DYK_5" Value="Anda dapat menekan SHIFT + DEL untuk langsung menghapus drawable yang dipilih, tanpa popup." />
+  <String Key="DYK_6" Value="Anda dapat menekan CTRL + DEL untuk langsung mengganti drawable yang dipilih dengan drawable cadangan." />
+  <String Key="DYK_7" Value="Anda dapat mencadangkan drawable Anda dan mengubahnya menjadi model asli nanti." />
+  <String Key="DYK_8" Value="Mendukung saya dengan patreon bulanan akan mempercepat pengembangan alat ini!" />
+  <String Key="DYK_9" Value="Anda dapat mengarahkan kursor ke ikon peringatan untuk melihat apa yang salah dengan drawable atau tekstur Anda." />
+
+  <!-- ===== ProjectWindow ===== -->
+  <String Key="PW_Drawables" Value="Drawable" />
+  <String Key="PW_Search" Value="Cari..." />
+  <String Key="PW_AddDrawables" Value="TAMBAH DRAWABLE" />
+  <String Key="PW_SelectFolderAuto" Value="Pilih Folder (otomatis)" />
+  <String Key="PW_SelectFilesFemale" Value="Pilih File sebagai Perempuan" />
+  <String Key="PW_SelectFolderFemale" Value="Pilih Folder sebagai Perempuan" />
+  <String Key="PW_SelectFilesMale" Value="Pilih File sebagai Laki-laki" />
+  <String Key="PW_SelectFolderMale" Value="Pilih Folder sebagai Laki-laki" />
+  <String Key="PW_DeleteTip" Value="Hapus drawable yang dipilih" />
+  <String Key="PW_3DPreview" Value="PRATINJAU 3D" />
+  <String Key="PW_Build" Value="BUILD" />
+
+  <!-- ===== SelectedDrawable ===== -->
+  <String Key="SD_NoDrawableSelected" Value="Tidak ada drawable yang dipilih" />
+  <String Key="SD_SelectPrompt" Value="Pilih drawable dari daftar untuk melihat dan mengedit propertinya" />
+  <String Key="SD_ReservedTitle" Value="Drawable Cadangan" />
+  <String Key="SD_ReservedDesc" Value="Ini adalah slot drawable cadangan dan tidak dapat diedit." />
+  <String Key="SD_ReplaceReserved" Value="GANTI DRAWABLE CADANGAN" />
+  <String Key="SD_OptionsDisabled" Value="Opsi Dinonaktifkan" />
+  <String Key="SD_Warning" Value="PERINGATAN" />
+  <String Key="SD_MismatchWarning" Value="Drawable yang dipilih tidak sepenuhnya sama. Untuk mengedit opsi drawable, pilih yang sama atau klik tombol di bawah untuk memaksa penimpaan." />
+  <String Key="SD_OverrideEnabled" Value="PENIMPAAN AKTIF" />
+  <String Key="SD_OverrideDisabledDesc" Value="Penimpaan tidak dapat diaktifkan untuk drawable dengan tipe berbeda. Pilih hanya satu tipe drawable" />
+  <String Key="SD_DrawableOptions" Value="Opsi Drawable" />
+  <String Key="SD_PreviewOptions" Value="Opsi Pratinjau" />
+  <String Key="SD_Organization" Value="Organisasi" />
+  <String Key="SD_Audio" Value="Audio" />
+  <String Key="SD_RenderFlag" Value="RenderFlag" />
+  <String Key="SD_HasSkin" Value="Punya Skin" />
+  <String Key="SD_Flags" Value="Flag" />
+  <String Key="SD_HidesHair" Value="Menyembunyikan Rambut" />
+  <String Key="SD_EnableHairScale" Value="Aktifkan skala rambut" />
+  <String Key="SD_HairScale" Value="Skala rambut" />
+  <String Key="SD_EnableHighHeels" Value="Aktifkan High heels" />
+  <String Key="SD_HighHeelsAmount" Value="Jumlah high heels" />
+  <String Key="SD_RunPreviewToEnable" Value="Jalankan Pratinjau 3D untuk mengaktifkan opsi" />
+  <String Key="SD_KeepPreview" Value="Pertahankan pratinjau" />
+  <String Key="SD_Group" Value="Grup" />
+  <String Key="SD_MultipleGroups" Value="(Beberapa grup)" />
+  <String Key="SD_Tags" Value="Tag" />
+  <String Key="SD_DisplayName" Value="Nama Tampilan" />
+  <String Key="SD_DrawableType" Value="Tipe Drawable" />
+  <String Key="SD_Sex" Value="Jenis Kelamin" />
+  <String Key="SD_FirstPersonFile" Value="File first person" />
+  <String Key="SD_ClothPhysicsFile" Value="File fisika kain (.yld)" />
+  <String Key="SD_Textures" Value="Tekstur" />
+  <String Key="SD_Embedded" Value="Tertanam" />
+  <String Key="SD_TipTexWarning" Value="Setidaknya satu tekstur memiliki peringatan" />
+  <String Key="SD_TipEmbeddedWarning" Value="Setidaknya satu tekstur tertanam memiliki peringatan" />
+  <String Key="SD_TipOptimized" Value="Tekstur ini akan dioptimalkan saat build resource" />
+  <String Key="SD_TipNotFound" Value="Tekstur tidak ditemukan. Kemungkinan besar file .ytd ini kosong" />
+  <String Key="SD_AddTextures" Value="TAMBAH TEKSTUR" />
+  <String Key="SD_DeleteSelected" Value="Hapus yang Dipilih" />
+  <String Key="SD_Menu_Remove" Value="Hapus" />
+  <String Key="Menu_Replace" Value="Ganti" />
+  <String Key="Menu_OpenFileLocation" Value="Buka lokasi file" />
+  <String Key="SD_Menu_ExportYTD" Value="Ekspor sebagai YTD" />
+  <String Key="SD_Menu_TexDDS" Value="Ekspor tekstur sebagai DDS" />
+  <String Key="SD_Menu_TexPNG" Value="Ekspor tekstur sebagai PNG" />
+  <String Key="SD_TipReplacement" Value="Ini adalah tekstur pengganti" />
+  <String Key="SD_Menu_Rename" Value="Ubah Nama" />
+  <String Key="SD_Menu_ExportDDS" Value="Ekspor sebagai DDS" />
+  <String Key="SD_Menu_ExportPNG" Value="Ekspor sebagai PNG" />
+  <String Key="SD_ForceOverride" Value="Paksa Timpa" />
+  <String Key="SD_OverrideOff" Value="Penimpaan Dinonaktifkan" />
+  <String Key="SD_OptimizeTexture" Value="Optimalkan tekstur" />
+  <String Key="SD_UndoOptimize" Value="Batalkan optimasi" />
+  <String Key="SD_NotAvailable" Value="N/A" />
+  <String Key="SD_SelectedCount" Value="{0} drawable dipilih" />
+  <String Key="SD_ExportError" Value="Kesalahan ekspor" />
+  <String Key="SD_ExportErrorBody" Value="Kesalahan terjadi saat ekspor: {0}" />
+  <String Key="Preview_GTAIssue" Value="Pratinjau 3D tidak tersedia (masalah instalasi GTA V - lihat log)" />
+  <String Key="Preview_GPUIssue" Value="Pratinjau 3D tidak tersedia (kesalahan GPU/grafis - lihat log)" />
+  <String Key="DI_NoDuplicates" Value="Tidak ada duplikat yang ditemukan" />
+  <String Key="PSD_Open" Value="Buka" />
+  <String Key="PSD_FoundDrawablesIn" Value="Ditemukan {0} drawable dalam {1} file .meta" />
+  <String Key="PSD_FoundDrawables" Value="Ditemukan {0} drawable" />
+
+  <!-- ===== DrawableList / misc controls ===== -->
+  <String Key="DL_ShowInDupInspector" Value="Tampilkan di pemeriksa duplikat" />
+  <String Key="DL_IgnoreWarnings" Value="Abaikan peringatan" />
+  <String Key="DL_Delete" Value="Hapus" />
+  <String Key="DL_DuplicateToOpposite" Value="Duplikat ke jenis kelamin sebaliknya" />
+  <String Key="DL_MoveToAnotherAddon" Value="Pindah ke addon lain" />
+  <String Key="DL_Move" Value="Pindah" />
+  <String Key="DL_ExportYDD" Value="Ekspor sebagai YDD" />
+  <String Key="DL_ExportYDDTex" Value="Ekspor sebagai YDD dengan tekstur" />
+  <String Key="DL_ExportTexDDS" Value="Ekspor hanya tekstur sebagai DDS" />
+  <String Key="DL_ExportTexPNG" Value="Ekspor hanya tekstur sebagai PNG" />
+  <String Key="DL_Reserved" Value="Cadangan" />
+  <String Key="DL_New" Value="Baru" />
+  <String Key="DL_Selected" Value="Dipilih" />
+  <String Key="Btn_Add" Value="Tambah" />
+  <String Key="Tip_ClearGroup" Value="Kosongkan Grup" />
+  <String Key="Preview_Unavailable" Value="Pratinjau 3D tidak tersedia - atur lokasi GTA V yang valid di Pengaturan" />
+  <String Key="Preview_DisabledErrors" Value="Pratinjau 3D dinonaktifkan karena kesalahan (lihat log)" />
+
+  <!-- ===== DuplicateBatchDialog ===== -->
+  <String Key="Dup_Title" Value="Drawable Duplikat Terdeteksi" />
+  <String Key="Dup_Desc" Value="Drawable berikut tampaknya merupakan duplikat dari item yang sudah ada. Pilih mana yang ingin ditambahkan:" />
+  <String Key="Dup_CancelAll" Value="Batalkan Semua" />
+
+  <!-- ===== ProjectSetupDialog ===== -->
+  <String Key="PSD_Title" Value="Pengaturan Proyek" />
+  <String Key="PSD_ProjectName" Value="Nama Proyek" />
+  <String Key="PSD_ProjectType" Value="Tipe Proyek" />
+  <String Key="PSD_SelfContained" Value="Self-contained" />
+  <String Key="PSD_SelfContainedDesc" Value="File disalin ke folder proyek. Proyek dapat dipindahkan atau dibagikan dengan mudah." />
+  <String Key="PSD_External" Value="External" />
+  <String Key="PSD_ExternalDesc" Value="File tetap di lokasi aslinya. Menggunakan ruang disk lebih sedikit tetapi tidak portabel." />
+  <String Key="PSD_ExternalWarning" Value="Memindahkan atau menghapus file asli akan merusak proyek." />
+  <String Key="PSD_CreateNewTitle" Value="Buat Proyek Baru" />
+  <String Key="PSD_OpenAddonTitle" Value="Buka Addon yang Sudah Ada" />
+  <String Key="PSD_ExistsInline" Value="Proyek bernama &quot;{0}&quot; sudah ada. Melanjutkan akan menimpanya." />
+  <String Key="PSD_ExistsTitle" Value="Proyek Sudah Ada" />
+  <String Key="PSD_ExistsOverwrite" Value="Proyek bernama &quot;{0}&quot; sudah ada.&#x0a;&#x0a;Apakah Anda ingin menimpanya? Tindakan ini tidak dapat dibatalkan." />
+
+  <!-- ===== BuildWindow ===== -->
+  <String Key="Build_Title" Value="grzyClothTool - Build resource" />
+  <String Key="Build_SelectType" Value="Pilih tipe resource" />
+  <String Key="Build_Singleplayer" Value="Singleplayer" />
+  <String Key="Build_ProjectName" Value="Nama proyek" />
+  <String Key="Build_OutputFolder" Value="Folder keluaran" />
+  <String Key="Build_SeparateAddons" Value="Build addon sebagai resource terpisah" />
+  <String Key="Build_Button" Value="Build resource" />
+  <String Key="Build_PathError" Value="Lokasi build tidak dapat ditentukan. Silakan periksa pengaturan proyek Anda." />
+  <String Key="Build_NoDrawables" Value="Tidak ada drawable yang ditemukan. Tambahkan drawable agar dapat build resource." />
+  <String Key="Build_FillFields" Value="Silakan isi semua kolom. Pastikan sebuah proyek telah dimuat." />
+  <String Key="Build_Done" Value="Build selesai, waktu yang berlalu: {0}" />
+  <String Key="Build_DoneTitle" Value="Build selesai" />
+  <String Key="Build_Failed" Value="Build gagal:&#x0a;&#x0a;{0}" />
+  <String Key="Build_NameEmpty" Value="Nama proyek tidak boleh kosong" />
+  <String Key="Build_NameMinLen" Value="Nama proyek harus terdiri dari minimal 3 karakter" />
+  <String Key="Build_NameMaxLen" Value="Nama proyek tidak boleh lebih dari 50 karakter" />
+  <String Key="Build_NameChars" Value="Nama proyek hanya boleh berisi huruf kecil, angka, dan garis bawah" />
+
+  <!-- ===== OptimizeWindow ===== -->
+  <String Key="Opt_Title" Value="Optimalkan tekstur" />
+  <String Key="Opt_CurrentTexture" Value="Tekstur saat ini" />
+  <String Key="Opt_OutputTexture" Value="Tekstur keluaran" />
+  <String Key="Opt_Name" Value="Nama: " />
+  <String Key="Opt_Compression" Value="Kompresi: " />
+  <String Key="Opt_Width" Value="Lebar: " />
+  <String Key="Opt_Height" Value="Tinggi: " />
+  <String Key="Opt_Mipmaps" Value="Jumlah mipmap: " />
+  <String Key="Opt_DownscaleSize" Value="Perkecil ukuran tekstur" />
+  <String Key="Opt_SelectSize" Value="Pilih ukuran tekstur" />
+  <String Key="Opt_ChangeCompression" Value="Ubah kompresi tekstur" />
+  <String Key="Opt_SelectCompression" Value="Pilih kompresi" />
+  <String Key="Opt_QualityNote" Value="Mengubah ukuran tekstur di sini akan menurunkan kualitas. Untuk menjaga kualitas tekstur, ini sebaiknya dilakukan dengan program 3D dan texture baking." />
+  <String Key="Btn_Optimize" Value="Optimalkan" />
+  <String Key="Opt_NoOptions" Value="Tidak ada opsi optimasi yang dipilih" />
+
+  <!-- ===== DrawableImportResolveWindow ===== -->
+  <String Key="DIR_Title" Value="Selesaikan impor drawable" />
+  <String Key="DIR_ShowResolved" Value="Tampilkan yang sudah diselesaikan" />
+  <String Key="DIR_Gender" Value="Jenis kelamin" />
+  <String Key="DIR_ApplyGender" Value="Terapkan jenis kelamin" />
+  <String Key="DIR_AssetType" Value="Tipe aset" />
+  <String Key="DIR_DrawableType" Value="Tipe drawable" />
+  <String Key="DIR_ApplyProperties" Value="Terapkan properti" />
+
+  <!-- ===== DuplicateInspectorWindow ===== -->
+  <String Key="DI_Title" Value="Pemeriksa Duplikat" />
+  <String Key="DI_FoundGroups" Value="Ditemukan {0} grup duplikat" />
+  <String Key="DI_DeleteAllExceptFirst" Value="Hapus Semua Kecuali yang Pertama" />
+  <String Key="DI_DeleteAllDuplicates" Value="Hapus Semua Duplikat" />
+  <String Key="DI_ConfirmDelete" Value="Apakah Anda yakin ingin menghapus '{0}'?" />
+  <String Key="DI_ConfirmBulk" Value="Tindakan ini akan menghapus {0} item duplikat dari grup ini, hanya menyisakan item pertama.&#x0a;&#x0a;Apakah Anda yakin?" />
+  <String Key="DI_ConfirmDeleteAll" Value="Tindakan ini akan menghapus {0} item duplikat di {1} grup duplikat, menyisakan item pertama di setiap grup.&#x0a;&#x0a;Apakah Anda yakin?" />
+  <String Key="DI_AllResolved" Value="Semua duplikat telah diselesaikan!" />
+  <String Key="DI_DeletedResolved" Value="{0} item duplikat telah dihapus!&#x0a;&#x0a;Semua duplikat telah diselesaikan!" />
+  <String Key="DI_DeletedOneResolved" Value="1 item duplikat telah dihapus!&#x0a;&#x0a;Semua duplikat telah diselesaikan!" />
+  <String Key="DI_Deleted" Value="{0} item duplikat telah dihapus!" />
+  <String Key="DI_DeletedOne" Value="1 item duplikat telah dihapus!" />
+
+  <!-- ===== FirstRunSetupWindow ===== -->
+  <String Key="FR_Title" Value="Selamat datang di grzyClothTool - Persiapan Pertama Kali" />
+  <String Key="FR_Welcome" Value="Selamat datang di grzyClothTool!" />
+  <String Key="FR_FirstTimeSetup" Value="Persiapan Pertama Kali" />
+  <String Key="FR_SelectMainFolder" Value="Pilih Folder Proyek Utama" />
+  <String Key="FR_MainFolderDesc" Value="Pilih folder UTAMA tempat SEMUA proyek self-contained akan disimpan." />
+  <String Key="FR_Example" Value="Contoh: " />
+  <String Key="FR_SelectFolderFirst" Value="Silakan pilih folder utama sebelum melanjutkan." />
+  <String Key="FR_NoRootDrive" Value="Anda tidak dapat menggunakan drive utama (misalnya, C:\) sebagai folder utama. Silakan pilih atau buat subfolder." />
+  <String Key="FR_AccessDenied" Value="Akses ditolak. Silakan pilih folder yang memiliki izin tulis." />
+  <String Key="FR_QuitConfirm" Value="Anda harus memilih folder utama untuk terus menggunakan aplikasi ini.&#x0a;&#x0a;Aplikasi akan ditutup. Apakah Anda yakin?" />
+
+  <!-- ===== Log / Accounts / Splash ===== -->
+  <String Key="Log_Title" Value="Log" />
+  <String Key="Log_Timestamp" Value="Stempel waktu" />
+  <String Key="Log_Message" Value="Pesan" />
+  <String Key="Acc_PatreonInfo" Value="Informasi Patreon" />
+  <String Key="Acc_Login" Value="MASUK" />
+  <String Key="Acc_Logout" Value="KELUAR" />
+  <String Key="Acc_LoginFailed" Value="Gagal masuk" />
+  <String Key="Splash_Loading" Value="Memuat..." />
+
+  <!-- ===== Popups (SaveHelper / FileHelper / Home / MainWindow / ProjectWindow / AddonManager / SelectedDrawable / DrawableList) ===== -->
+  <String Key="Save_UnsavedConfirm" Value="Anda memiliki perubahan yang belum disimpan. Apakah Anda ingin melanjutkan tindakan ini?" />
+  <String Key="Save_BrokenFile" Value="File save ini tidak dapat dimuat dan kemungkinan besar rusak.&#x0a;&#x0a;File save:&#x0a;{0}&#x0a;&#x0a;Kesalahan:&#x0a;{1}&#x0a;&#x0a;Ditemukan {2} save cadangan. Cadangan terbaru dibuat pada {3}.&#x0a;&#x0a;Apakah Anda ingin memuat cadangan terbaru yang masih berfungsi sebagai gantinya?" />
+  <String Key="Save_BackupLoaded" Value="Save cadangan yang dimuat:&#x0a;{0}" />
+  <String Key="File_OpenLocError" Value="Terjadi kesalahan saat mencoba membuka lokasi file: {0}" />
+  <String Key="Home_ConfigureFolder" Value="Silakan atur folder proyek utama di pengaturan terlebih dahulu." />
+  <String Key="Home_FolderMissing" Value="Folder proyek utama tidak ada: {0}&#x0a;&#x0a;Silakan perbarui di pengaturan." />
+  <String Key="Home_InvalidName" Value="Nama proyek mengandung karakter tidak valid. Silakan pilih nama lain." />
+  <String Key="Home_SaveGone" Value="File save ini sudah tidak ada lagi." />
+  <String Key="MW_SelectMeta" Value="Pilih file .meta" />
+  <String Key="MW_SelectMetaAdd" Value="Pilih file .meta untuk ditambahkan" />
+  <String Key="MW_ImportTitle" Value="Impor proyek" />
+  <String Key="MW_ExportTitle" Value="Ekspor proyek" />
+  <String Key="MW_NoMeta" Value="Tidak ada file .meta yang valid yang dipilih." />
+  <String Key="MW_NoYdd" Value="Tidak ada file drawable (.ydd) yang ditemukan untuk file .meta yang dipilih.&#x0a;&#x0a;Pastikan file .ydd berada di direktori yang sama atau di subdirektori dengan file .meta." />
+  <String Key="PW_NoSelection" Value="Tidak ada drawable yang dipilih" />
+  <String Key="PW_DeleteOne" Value="Apakah Anda yakin ingin menghapus drawable ini? ({0})" />
+  <String Key="PW_DeleteMany" Value="Apakah Anda yakin ingin menghapus {0} drawable yang dipilih ini?" />
+  <String Key="PW_DeleteNumbersNote" Value="&#x0a;Tindakan ini akan MENGUBAH NOMOR semuanya setelah drawable ini!&#x0a;&#x0a;Apakah Anda ingin menggantinya dengan slot cadangan?" />
+  <String Key="PW_NoProject" Value="Tidak ada proyek yang dimuat saat ini. Silakan buat atau buka proyek terlebih dahulu." />
+  <String Key="PW_DropError" Value="Terjadi kesalahan saat memproses file yang dijatuhkan:&#x0a;&#x0a;{0}" />
+  <String Key="AM_DuplicatePopup" Value="Drawable duplikat telah terdeteksi!&#x0a;&#x0a;Drawable yang Anda coba tambahkan tampaknya identik dengan:&#x0a;{0}&#x0a;&#x0a;Drawable baru ini akan ditambahkan tetapi ditandai sebagai duplikat.&#x0a;&#x0a;Apakah Anda ingin melanjutkan?" />
+  <String Key="AM_NoYddMeta" Value="Tidak ada file .ydd yang ditemukan untuk file .meta yang dipilih ({0})" />
+  <String Key="AM_NoYmtMeta" Value="Tidak ada file .ymt yang ditemukan untuk file .meta yang dipilih ({0})" />
+  <String Key="AddonTab_Name" Value="Addon {0}" />
+  <String Key="SD_MaxTextures" Value="Anda tidak boleh memiliki lebih dari {0} tekstur per drawable!" />
+  <String Key="SD_LimitReached" Value="Mencapai batas {0} tekstur. Tekstur terakhir yang ditambahkan: {1}." />
+  <String Key="SD_MixedState" Value="Beberapa tekstur sudah dioptimalkan sementara yang lain belum. Silakan pilih tekstur dengan status yang sama." />
+  <String Key="SD_DropTexError" Value="Terjadi kesalahan saat memproses file tekstur yang dijatuhkan:&#x0a;&#x0a;{0}" />
+  <String Key="SD_SizeMismatch" Value="Ukuran tekstur {0} tidak sama dengan yang lain!" />
+  <String Key="SD_ReplaceFailed" Value="Gagal mengganti tekstur: {0}" />
+  <String Key="SD_ReplaceEmbeddedFailed" Value="Gagal mengganti tekstur tertanam: {0}" />
+  <String Key="SD_NothingToExport" Value="Tekstur tertanam ini hilang, jadi tidak ada data gambar untuk diekspor." />
+  <String Key="SD_RenameTitle" Value="Ubah Nama Tekstur Tertanam" />
+  <String Key="SD_EnterName" Value="Masukkan nama baru:" />
+  <String Key="DL_AddonFull" Value="Addon yang dipilih tidak dapat menampung drawable yang dipilih." />
+  <String Key="DL_IgnoreConfirm" Value="Mengabaikan peringatan hanya menyembunyikan indikator peringatan untuk drawable ini. Aset mungkin masih perlu diperbaiki, dan peringatan akan muncul kembali jika Anda menonaktifkan opsi ini.&#x0a;&#x0a;Apakah Anda ingin mengabaikan peringatan untuk drawable ini?" />
+  <String Key="DL_DupFailed" Value="Gagal menduplikat drawable: {0}" />
+  <String Key="DL_ReplaceFailed" Value="Gagal mengganti drawable: {0}" />
+  <!-- 3D preview (CodeWalker CustomPedsForm) -->
+  <String Key="Pv_Initialising" Value="Menginisialisasi" />
+  <String Key="Pv_Scanning" Value="Memindai..." />
+  <String Key="Pv_Geometries" Value="{0} geometri" />
+  <String Key="Pv_Status" Value="Digambar: {0} geom, Dimuat: {1} dr, {2} tx, Vram: {3}, Fps: {4}" />
+  <String Key="Pv_LoadingTimecycles" Value="Memuat timecycle..." />
+  <String Key="Pv_TimecycleFailed" Value="Peringatan: Pemuatan timecycle gagal" />
+  <String Key="Pv_LoadingMaterials" Value="Memuat material..." />
+  <String Key="Pv_MaterialsFailed" Value="Peringatan: Pemuatan material gagal" />
+  <String Key="Pv_LoadingWeather" Value="Memuat cuaca..." />
+  <String Key="Pv_WeatherFailed" Value="Peringatan: Pemuatan cuaca gagal" />
+  <String Key="Pv_LoadingClouds" Value="Memuat awan..." />
+  <String Key="Pv_CloudsWarning" Value="Peringatan: Pemuatan awan gagal" />
+  <String Key="Pv_GtaFilesCorrupted" Value="Kesalahan: File GTA V tidak ditemukan atau rusak. Pratinjau 3D tidak tersedia." />
+  <String Key="Pv_KeysNotFound" Value="Kunci tidak ditemukan! Ini seharusnya tidak terjadi." />
+  <String Key="Pv_ShaderError" Value="Kesalahan memuat shader!" />
+  <String Key="Pv_Error" Value="Kesalahan" />
+  <String Key="Pv_TabPed" Value="Ped" />
+  <String Key="Pv_TabModels" Value="Model" />
+  <String Key="Pv_TabTextures" Value="Tekstur" />
+  <String Key="Pv_TabOptions" Value="Opsi" />
+  <String Key="Pv_TabCamera" Value="Kamera" />
+  <String Key="Pv_Ped" Value="Ped:" />
+  <String Key="Pv_Custom" Value="Kustom:" />
+  <String Key="Pv_PolygonCount" Value="Jumlah poligon: " />
+  <String Key="Pv_VertexCount" Value="Jumlah vertex:" />
+  <String Key="Pv_SelectedDrawable" Value="Drawable yang dipilih:" />
+  <String Key="Pv_Animation" Value="Animasi:" />
+  <String Key="Pv_Clip" Value="Clip:" />
+  <String Key="Pv_ClipDict" Value="Clip Dict:" />
+  <String Key="Pv_PlaybackSpeed" Value="Kecepatan pemutaran:" />
+  <String Key="Pv_EnableAnimation" Value="Aktifkan animasi" />
+  <String Key="Pv_EnableRootMotion" Value="Aktifkan root motion" />
+  <String Key="Pv_LiveTexturePreview" Value="Pratinjau tekstur langsung" />
+  <String Key="Pv_Diffuse" Value="Diffuse" />
+  <String Key="Pv_Normal" Value="Normal" />
+  <String Key="Pv_Specular" Value="Specular" />
+  <String Key="Pv_Enable" Value="Aktifkan" />
+  <String Key="Pv_Disable" Value="Nonaktifkan" />
+  <String Key="Pv_OnlySelectedDrawable" Value="Hanya Drawable yang Dipilih" />
+  <String Key="Pv_AutoRotatePed" Value="Rotasi Ped otomatis" />
+  <String Key="Pv_EnableFloor" Value="Aktifkan lantai" />
+  <String Key="Pv_Wireframe" Value="Wireframe" />
+  <String Key="Pv_ShowSkeletons" Value="Tampilkan Kerangka" />
+  <String Key="Pv_Shadows" Value="Bayangan" />
+  <String Key="Pv_HdrRendering" Value="Render HDR" />
+  <String Key="Pv_StatusBar" Value="Bilah status" />
+  <String Key="Pv_ErrorConsole" Value="Konsol kesalahan" />
+  <String Key="Pv_TexSampler" Value="Tex sampler:" />
+  <String Key="Pv_RenderMode" Value="Mode render:" />
+  <String Key="Pv_TexCoords" Value="Tex coords:" />
+  <String Key="Pv_TimeOfDay" Value="Waktu dalam sehari:" />
+  <String Key="Pv_ControlLightDirection" Value="Kontrol arah cahaya" />
+  <String Key="Pv_SaveAsDefault" Value="Simpan sebagai bawaan" />
+  <String Key="Pv_ResetCamera" Value="Atur Ulang Kamera" />
+  <String Key="Pv_AddPreset" Value="Tambah preset" />
+  <String Key="Pv_Position" Value="Posisi:" />
+  <String Key="Pv_Rotation" Value="Rotasi:" />
+  <String Key="Pv_Distance" Value="Jarak:" />
+  <String Key="Pv_EmptyModelHint" Value="({0} untuk model kosong)" />
+  <String Key="Pv_SelectedNode" Value="Dipilih ({0})" />
+  <String Key="Pv_SavedNode" Value="Tersimpan ({0})" />
+  <String Key="Pv_LodHigh" Value="Detail Tinggi" />
+  <String Key="Pv_LodMed" Value="Detail Sedang" />
+  <String Key="Pv_LodLow" Value="Detail Rendah" />
+  <String Key="Pv_LodVLow" Value="Detail Sangat Rendah" />
+  <String Key="Pv_NoFolderSpecified" Value="Tidak ada folder yang ditentukan" />
+  <String Key="Pv_FolderDoesNotExist" Value="Folder &quot;{0}&quot; tidak ada" />
+  <String Key="Pv_ExeNotFound" Value="GTA5.exe tidak ditemukan di folder &quot;{0}&quot;" />
+  <String Key="Pv_AnimAlreadyLoaded" Value="Animasi sudah dimuat: {0}" />
+  <String Key="Pv_AnimLoaded" Value="Animasi kustom dimuat: {0}  ({1} clip)" />
+  <String Key="Pv_InvalidAnimFile" Value="File animasi tidak valid: {0}" />
+  <String Key="Pv_FileLoadError" Value="Kesalahan memuat file {0}:&#x0a;{1}" />
+</Language>

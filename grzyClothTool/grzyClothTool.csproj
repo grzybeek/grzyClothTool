@@ -83,4 +83,7 @@
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>
     </None>
   </ItemGroup>
+  <ItemGroup>
+    <None Update="Languages\**\*.xml" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
 </Project>

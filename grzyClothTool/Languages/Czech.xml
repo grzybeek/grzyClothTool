@@ -1,0 +1,469 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Language Name="Čeština" Culture="cs-CZ">
+  <!-- Navigation / common -->
+  <String Key="Back" Value="Zpět" />
+  <String Key="Settings" Value="Nastavení" />
+
+  <!-- Settings page: polygon limits -->
+  <String Key="Settings_PolygonLimit" Value="Limit počtu polygonů drawable" />
+  <String Key="Settings_PolygonLimit_Hint" Value="Nastaví limit počtu polygonů drawable; při překročení tohoto čísla se zobrazí varování" />
+  <String Key="Settings_LodHigh" Value="Vysoký LOD" />
+  <String Key="Settings_LodMedium" Value="Střední LOD" />
+  <String Key="Settings_LodLow" Value="Nízký LOD" />
+
+  <!-- Settings page: texture resolution limits -->
+  <String Key="Settings_TextureLimits" Value="Limity rozlišení textur" />
+  <String Key="Settings_TextureLimits_Hint" Value="Nastaví maximální rozlišení pro každý typ textury. Pokud šířka nebo výška překročí limit, zobrazí se varování" />
+  <String Key="Settings_TextureDiffuse" Value="Diffuse" />
+  <String Key="Settings_TextureNormal" Value="Normal" />
+  <String Key="Settings_TextureSpecular" Value="Specular" />
+
+  <!-- Settings page: drawable list grouping -->
+  <String Key="Settings_Grouping" Value="Seskupování seznamu drawable" />
+  <String Key="Settings_Grouping_Hint" Value="Ovládá záhlaví sekcí zobrazená v seznamu drawable." />
+  <String Key="Settings_Grouping_None" Value="Žádné - jeden plochý seznam bez sekcí" />
+  <String Key="Settings_Grouping_ByType" Value="Podle typu - sekce pro typ oblečení nebo propu" />
+  <String Key="Settings_Grouping_ByGroup" Value="Podle skupiny - sekce pro vaše vlastní skupiny" />
+  <String Key="Settings_Grouping_Both" Value="Obojí - nejdříve vlastní skupiny, uvnitř typy" />
+
+  <!-- Settings page: drawables per addon -->
+  <String Key="Settings_PerAddon" Value="Drawable na addon" />
+  <String Key="Settings_PerAddon_Hint" Value="Maximální počet drawable každého typu uchovávaných v jednom addonu před vytvořením nového. Změna této volby reorganizuje existující addony." />
+  <String Key="Settings_PerAddon_MaxNumber" Value="Maximální číslo drawable na addon (0-255)" />
+
+  <!-- Settings page: general -->
+  <String Key="Settings_General" Value="Obecná nastavení" />
+  <String Key="Settings_MainProjectsFolder" Value="Hlavní složka projektů" />
+  <String Key="Settings_MainProjectsFolder_Desc" Value="Hlavní složka, kde jsou uloženy všechny vaše oděvní projekty" />
+  <String Key="Settings_MainProjectsFolder_Title" Value="Vyberte hlavní složku projektů" />
+  <String Key="Settings_GTAVPath" Value="Aktuální cesta k GTAV" />
+  <String Key="Settings_GTAVPath_Desc" Value="Cesta k GTAV je vyžadována pro fungování 3D náhledu" />
+  <String Key="Settings_GTAVPath_Title" Value="Vyberte cestu k GTA V" />
+  <String Key="Settings_DisplayDrawablePath" Value="Zobrazit cestu drawable" />
+  <String Key="Settings_DisplayDrawablePath_Desc" Value="Pokud je povoleno, zobrazí se používaná cesta pro vybraný drawable" />
+  <String Key="Settings_AutoDeleteFiles" Value="Automaticky mazat soubory drawable" />
+  <String Key="Settings_AutoDeleteFiles_Desc" Value="Pokud je povoleno, při smazání drawable z addonu se přidružené soubory automaticky odstraní z vašeho systému" />
+  <String Key="Settings_AutoDeleteFiles_Warning" Value="UPOZORNĚNÍ: Tato funkce bude upravovat a odstraňovat soubory z vašeho počítače. Odstraněné soubory nelze obnovit.&#x0a;&#x0a;Opravdu ji chcete povolit?" />
+  <String Key="Settings_MarkNewDrawables" Value="Označovat nové drawables" />
+  <String Key="Settings_MarkNewDrawables_Desc" Value="Pokud je povoleno, nové drawables budou označeny žlutou tečkou" />
+
+  <!-- Settings page: language -->
+  <String Key="Settings_Language" Value="Jazyk" />
+  <String Key="Settings_Language_Desc" Value="Vyberte jazyk rozhraní. Jazyky se načítají ze složky Languages - nový XML soubor stačí tam umístit pro přidání jazyka." />
+
+  <!-- ===== MainWindow ===== -->
+  <String Key="Menu_Project" Value="_Projekt" />
+  <String Key="Menu_BackToHome" Value="_Zpět na úvodní obrazovku" />
+  <String Key="Menu_Save" Value="_Uložit" />
+  <String Key="Menu_OpenAddon" Value="_Otevřít Addon" />
+  <String Key="Menu_OpenAddonTip" Value="Otevřít soubory addonu (nahradí aktuální projekt)" />
+  <String Key="Menu_AddAddon" Value="_Přidat Addon" />
+  <String Key="Menu_AddAddonTip" Value="Přidá soubory addonu do aktuálního projektu" />
+  <String Key="Menu_ImportProject" Value="_Importovat projekt" />
+  <String Key="Menu_ExportProject" Value="_Exportovat projekt" />
+  <String Key="Menu_Settings" Value="_Nastavení" />
+  <String Key="Menu_View" Value="_Zobrazit" />
+  <String Key="Menu_Logs" Value="_Protokoly" />
+  <String Key="Menu_DuplicateInspector" Value="_Inspektor duplicit" />
+  <String Key="Link_Discord" Value="Discord" />
+  <String Key="Link_SourceCode" Value="Zdrojový kód" />
+  <String Key="Link_Support" Value="Podpořte mě!" />
+  <String Key="Dock_3DPreview" Value="3D náhled" />
+
+  <!-- ===== Common buttons / titles ===== -->
+  <String Key="Btn_Close" Value="Zavřít" />
+  <String Key="Btn_Cancel" Value="Zrušit" />
+  <String Key="Btn_Open" Value="Otevřít" />
+  <String Key="Btn_Refresh" Value="Obnovit" />
+  <String Key="Btn_SelectAll" Value="Vybrat vše" />
+  <String Key="Btn_SelectNone" Value="Zrušit výběr" />
+  <String Key="Btn_Confirm" Value="Potvrdit" />
+  <String Key="Btn_Create" Value="Vytvořit" />
+  <String Key="Btn_Continue" Value="Pokračovat" />
+  <String Key="Btn_Preview" Value="Náhled" />
+  <String Key="Btn_Browse" Value="Procházet..." />
+  <String Key="Title_Error" Value="Chyba" />
+  <String Key="Title_Info" Value="Informace" />
+  <String Key="Title_Warning" Value="Varování" />
+  <String Key="Title_Success" Value="Úspěch" />
+  <String Key="Title_ConfirmDelete" Value="Potvrzení smazání" />
+  <String Key="Title_ConfirmBulkDelete" Value="Potvrzení hromadného mazání" />
+  <String Key="Title_ConfirmDeleteAll" Value="Potvrzení smazání všech duplicit" />
+  <String Key="Title_SetupRequired" Value="Vyžadováno nastavení" />
+  <String Key="Title_ConfigRequired" Value="Vyžadována konfigurace" />
+  <String Key="Title_FolderNotFound" Value="Složka nenalezena" />
+  <String Key="Title_InvalidName" Value="Neplatný název" />
+  <String Key="Title_OpenSave" Value="Otevřít soubor uložení" />
+  <String Key="Title_SaveNotFound" Value="Soubor nenalezen" />
+  <String Key="Title_NoDrawables" Value="Nebyly nalezeny žádné drawables" />
+  <String Key="Title_DeleteDrawable" Value="Smazat drawable" />
+  <String Key="Title_NoProject" Value="Žádný projekt" />
+  <String Key="Title_FilesNotAccessible" Value="Soubory nejsou přístupné" />
+  <String Key="Title_DragDropError" Value="Chyba přetahování" />
+  <String Key="Title_DuplicateDetected" Value="Zjištěn duplicitní drawable" />
+  <String Key="Title_AddonFull" Value="Addon je plný" />
+  <String Key="Title_BrokenSave" Value="Poškozený soubor uložení" />
+  <String Key="Title_BackupLoaded" Value="Záloha načtena" />
+  <String Key="Title_UnsavedChanges" Value="Neuložené změny" />
+  <String Key="Title_NothingToExport" Value="Není co exportovat" />
+
+  <!-- ===== CustomMessageBox buttons ===== -->
+  <String Key="MsgBox_OK" Value="OK" />
+  <String Key="MsgBox_Cancel" Value="Zrušit" />
+  <String Key="MsgBox_Yes" Value="Ano" />
+  <String Key="MsgBox_No" Value="Ne" />
+  <String Key="MsgBox_OpenFolder" Value="Otevřít složku" />
+  <String Key="MsgBox_Delete" Value="Smazat" />
+  <String Key="MsgBox_Replace" Value="Nahradit" />
+  <String Key="MsgBox_Male" Value="Mužské" />
+  <String Key="MsgBox_Female" Value="Ženské" />
+
+  <!-- ===== Home ===== -->
+  <String Key="Home_StartJourney" Value="Začněte svou cestu" />
+  <String Key="Home_CreateNewProject" Value="Vytvořit nový projekt" />
+  <String Key="Home_ImportProject" Value="Importovat projekt" />
+  <String Key="Home_OpenAddon" Value="Otevřít addon" />
+  <String Key="Home_OpenSave" Value="Otevřít uložení" />
+  <String Key="Home_RecentlyOpened" Value="Nedávno otevřené" />
+  <String Key="Home_SelfContained" Value="SAMOSTATNÝ" />
+  <String Key="Home_External" Value="EXTERNÍ" />
+  <String Key="Home_AddonsSuffix" Value=" addonů" />
+  <String Key="Home_DrawablesSuffix" Value=" drawable" />
+  <String Key="Home_LastModified" Value="Naposledy změněno: " />
+  <String Key="Home_NoRecentProjects" Value="Žádné nedávné projekty" />
+  <String Key="Home_ExploreTools" Value="Prozkoumejte mé další nástroje" />
+  <String Key="Home_ClickToLearnMore" Value="Klikněte pro více informací" />
+  <String Key="Home_DidYouKnow" Value="Věděli jste?" />
+  <String Key="Home_LatestChanges" Value="Nejnovější změny" />
+  <String Key="Home_VersionPrefix" Value="Verze: " />
+  <String Key="Home_ViewChangelog" Value="Zobrazit celý seznam změn na GitHubu" />
+  <String Key="Home_Supporters" Value="Podporovatelé" />
+  <String Key="Home_ToolOptimizeDesc" Value="Optimalizujte modely YDD, snižte počet polygonů a vrcholů při zachování vizuální kvality." />
+  <String Key="Home_ToolTattooDesc" Value="Vytvářejte a upravujete tetování s náhledem a rychlým generováním addon zdrojů pro FiveM." />
+  <String Key="Home_FetchPatreonsFailed" Value="Nepodařilo se načíst seznam patreonů" />
+  <String Key="Home_FetchVersionFailed" Value="Nepodařilo se načíst verzi" />
+  <String Key="Home_ChangelogFailed" Value="Nepodařilo se načíst přehled změn" />
+
+  <!-- ===== Did you know ===== -->
+  <String Key="DYK_1" Value="Můžete otevřít jakýkoli existující addon a načtou se všechny vlastnosti, jako jsou podpatky nebo klobouky." />
+  <String Key="DYK_2" Value="Nedokončený projekt můžete exportovat a později jej znovu importovat, abyste v práci pokračovali." />
+  <String Key="DYK_3" Value="V nastavení je přepínač pro zapnutí tmavého motivu." />
+  <String Key="DYK_4" Value="V 3D náhledu je funkce 'live texture'? Umožňuje vidět, jak vaše textura vypadá na modelu v reálném čase, a to i po provedených změnách." />
+  <String Key="DYK_5" Value="Stisknutím SHIFT + DEL můžete okamžitě smazat vybraný drawable, bez vyskakovacího okna." />
+  <String Key="DYK_6" Value="Stisknutím CTRL + DEL můžete okamžitě nahradit vybraný drawable rezervovaným drawable." />
+  <String Key="DYK_7" Value="Své drawables si můžete rezervovat a později je nahradit skutečným modelem." />
+  <String Key="DYK_8" Value="Podpora mě měsíčním patreonem urychlí vývoj tohoto nástroje!" />
+  <String Key="DYK_9" Value="Najetím myší na ikonu varování zjistíte, co není v pořádku s vaším drawable nebo texturou." />
+
+  <!-- ===== ProjectWindow ===== -->
+  <String Key="PW_Drawables" Value="Drawables" />
+  <String Key="PW_Search" Value="Hledat..." />
+  <String Key="PW_AddDrawables" Value="PŘIDAT DRAWABLES" />
+  <String Key="PW_SelectFolderAuto" Value="Vybrat složku (automaticky)" />
+  <String Key="PW_SelectFilesFemale" Value="Vybrat soubory jako ženské" />
+  <String Key="PW_SelectFolderFemale" Value="Vybrat složku jako ženskou" />
+  <String Key="PW_SelectFilesMale" Value="Vybrat soubory jako mužské" />
+  <String Key="PW_SelectFolderMale" Value="Vybrat složku jako mužskou" />
+  <String Key="PW_DeleteTip" Value="Smazat vybraný drawable" />
+  <String Key="PW_3DPreview" Value="3D NÁHLED" />
+  <String Key="PW_Build" Value="SESTAVIT" />
+
+  <!-- ===== SelectedDrawable ===== -->
+  <String Key="SD_NoDrawableSelected" Value="Není vybrán žádný drawable" />
+  <String Key="SD_SelectPrompt" Value="Vyberte drawable ze seznamu pro zobrazení a úpravu jeho vlastností" />
+  <String Key="SD_ReservedTitle" Value="Rezervovaný drawable" />
+  <String Key="SD_ReservedDesc" Value="Toto je rezervovaný slot drawable a nelze jej upravovat." />
+  <String Key="SD_ReplaceReserved" Value="NAHRADIT REZERVOVANÝ DRAWABLE" />
+  <String Key="SD_OptionsDisabled" Value="Možnosti zakázány" />
+  <String Key="SD_Warning" Value="UPOZORNĚNÍ" />
+  <String Key="SD_MismatchWarning" Value="Vybrané drawables nejsou úplně stejné. Chcete-li upravovat možnosti drawable, vyberte stejné, nebo klikněte na tlačítko níže pro vynucené přepsání." />
+  <String Key="SD_OverrideEnabled" Value="PŘEPSÁNÍ POVOLENO" />
+  <String Key="SD_OverrideDisabledDesc" Value="Přepsání nelze povolit pro drawables různých typů. Vyberte drawables pouze jednoho typu" />
+  <String Key="SD_DrawableOptions" Value="Možnosti drawable" />
+  <String Key="SD_PreviewOptions" Value="Možnosti náhledu" />
+  <String Key="SD_Organization" Value="Organizace" />
+  <String Key="SD_Audio" Value="Zvuk" />
+  <String Key="SD_RenderFlag" Value="RenderFlag" />
+  <String Key="SD_HasSkin" Value="Má skin" />
+  <String Key="SD_Flags" Value="Příznaky" />
+  <String Key="SD_HidesHair" Value="Skrývá vlasy" />
+  <String Key="SD_EnableHairScale" Value="Povolit měřítko vlasů" />
+  <String Key="SD_HairScale" Value="Měřítko vlasů" />
+  <String Key="SD_EnableHighHeels" Value="Povolit vysoké podpatky" />
+  <String Key="SD_HighHeelsAmount" Value="Výška podpatků" />
+  <String Key="SD_RunPreviewToEnable" Value="Spusťte 3D náhled pro povolení možností" />
+  <String Key="SD_KeepPreview" Value="Ponechat náhled" />
+  <String Key="SD_Group" Value="Skupina" />
+  <String Key="SD_MultipleGroups" Value="(Více skupin)" />
+  <String Key="SD_Tags" Value="Štítky" />
+  <String Key="SD_DisplayName" Value="Zobrazovaný název" />
+  <String Key="SD_DrawableType" Value="Typ drawable" />
+  <String Key="SD_Sex" Value="Pohlaví" />
+  <String Key="SD_FirstPersonFile" Value="Soubor první osoby" />
+  <String Key="SD_ClothPhysicsFile" Value="Soubor fyziky látky (.yld)" />
+  <String Key="SD_Textures" Value="Textury" />
+  <String Key="SD_Embedded" Value="Vložená" />
+  <String Key="SD_TipTexWarning" Value="Nejméně jedna textura má varování" />
+  <String Key="SD_TipEmbeddedWarning" Value="Nejméně jedna vložená textura má varování" />
+  <String Key="SD_TipOptimized" Value="Tato textura bude optimalizována při sestavení zdroje" />
+  <String Key="SD_TipNotFound" Value="Textura nenalezena. Tento .ytd je pravděpodobně prázdný" />
+  <String Key="SD_AddTextures" Value="PŘIDAT TEXTURY" />
+  <String Key="SD_DeleteSelected" Value="Smazat vybrané" />
+  <String Key="SD_Menu_Remove" Value="Odebrat" />
+  <String Key="Menu_Replace" Value="Nahradit" />
+  <String Key="Menu_OpenFileLocation" Value="Otevřít umístění souboru" />
+  <String Key="SD_Menu_ExportYTD" Value="Exportovat jako YTD" />
+  <String Key="SD_Menu_TexDDS" Value="Exportovat texturu jako DDS" />
+  <String Key="SD_Menu_TexPNG" Value="Exportovat texturu jako PNG" />
+  <String Key="SD_TipReplacement" Value="Toto je náhradní textura" />
+  <String Key="SD_Menu_Rename" Value="Přejmenovat" />
+  <String Key="SD_Menu_ExportDDS" Value="Exportovat jako DDS" />
+  <String Key="SD_Menu_ExportPNG" Value="Exportovat jako PNG" />
+  <String Key="SD_ForceOverride" Value="Vynucené přepsání" />
+  <String Key="SD_OverrideOff" Value="Přepsání zakázáno" />
+  <String Key="SD_OptimizeTexture" Value="Optimalizovat texturu" />
+  <String Key="SD_UndoOptimize" Value="Vrátit optimalizaci" />
+  <String Key="SD_NotAvailable" Value="N/A" />
+  <String Key="SD_SelectedCount" Value="Vybráno {0} drawable" />
+  <String Key="SD_ExportError" Value="Chyba exportu" />
+  <String Key="SD_ExportErrorBody" Value="Při exportu došlo k chybě: {0}" />
+  <String Key="Preview_GTAIssue" Value="3D náhled není k dispozici (problém instalace GTA V - viz protokol)" />
+  <String Key="Preview_GPUIssue" Value="3D náhled není k dispozici (chyba GPU/grafiky - viz protokol)" />
+  <String Key="DI_NoDuplicates" Value="Nebyly nalezeny žádné duplicity" />
+  <String Key="PSD_Open" Value="Otevřít" />
+  <String Key="PSD_FoundDrawablesIn" Value="Nalezeno {0} drawable v {1} souborech .meta" />
+  <String Key="PSD_FoundDrawables" Value="Nalezeno {0} drawable" />
+
+  <!-- ===== DrawableList / misc controls ===== -->
+  <String Key="DL_ShowInDupInspector" Value="Zobrazit v inspektoru duplicit" />
+  <String Key="DL_IgnoreWarnings" Value="Ignorovat varování" />
+  <String Key="DL_Delete" Value="Smazat" />
+  <String Key="DL_DuplicateToOpposite" Value="Duplikovat na opačné pohlaví" />
+  <String Key="DL_MoveToAnotherAddon" Value="Přesunout do jiného addonu" />
+  <String Key="DL_Move" Value="Přesunout" />
+  <String Key="DL_ExportYDD" Value="Exportovat jako YDD" />
+  <String Key="DL_ExportYDDTex" Value="Exportovat jako YDD s texturami" />
+  <String Key="DL_ExportTexDDS" Value="Exportovat pouze textury jako DDS" />
+  <String Key="DL_ExportTexPNG" Value="Exportovat pouze textury jako PNG" />
+  <String Key="DL_Reserved" Value="Rezervováno" />
+  <String Key="DL_New" Value="Nový" />
+  <String Key="DL_Selected" Value="Vybráno" />
+  <String Key="Btn_Add" Value="Přidat" />
+  <String Key="Tip_ClearGroup" Value="Vymazat skupinu" />
+  <String Key="Preview_Unavailable" Value="3D náhled není k dispozici - nastavte platnou cestu k GTA V v Nastavení" />
+  <String Key="Preview_DisabledErrors" Value="3D náhled je zakázán kvůli chybám (viz protokol)" />
+
+  <!-- ===== DuplicateBatchDialog ===== -->
+  <String Key="Dup_Title" Value="Zjištěny duplicitní drawables" />
+  <String Key="Dup_Desc" Value="Následující drawables se zdají být duplikáty existujících položek. Vyberte, které z nich chcete přidat:" />
+  <String Key="Dup_CancelAll" Value="Zrušit vše" />
+
+  <!-- ===== ProjectSetupDialog ===== -->
+  <String Key="PSD_Title" Value="Nastavení projektu" />
+  <String Key="PSD_ProjectName" Value="Název projektu" />
+  <String Key="PSD_ProjectType" Value="Typ projektu" />
+  <String Key="PSD_SelfContained" Value="Samostatný" />
+  <String Key="PSD_SelfContainedDesc" Value="Soubory se kopírují do složky projektu. Projekt lze snadno přesunout nebo sdílet." />
+  <String Key="PSD_External" Value="Externí" />
+  <String Key="PSD_ExternalDesc" Value="Soubory zůstávají v původních umístěních. Zabírá méně místa na disku, ale není přenositelný." />
+  <String Key="PSD_ExternalWarning" Value="Přesunutí nebo smazání původních souborů projekt rozbije." />
+  <String Key="PSD_CreateNewTitle" Value="Vytvořit nový projekt" />
+  <String Key="PSD_OpenAddonTitle" Value="Otevřít existující addon" />
+  <String Key="PSD_ExistsInline" Value="Projekt s názvem &quot;{0}&quot; již existuje. Pokračováním jej přepíšete." />
+  <String Key="PSD_ExistsTitle" Value="Projekt již existuje" />
+  <String Key="PSD_ExistsOverwrite" Value="Projekt s názvem &quot;{0}&quot; již existuje.&#x0a;&#x0a;Chcete jej přepsat? Tuto akci nelze vrátit zpět." />
+
+  <!-- ===== BuildWindow ===== -->
+  <String Key="Build_Title" Value="grzyClothTool - Sestavení zdroje" />
+  <String Key="Build_SelectType" Value="Vyberte typ zdroje" />
+  <String Key="Build_Singleplayer" Value="Singleplayer" />
+  <String Key="Build_ProjectName" Value="Název projektu" />
+  <String Key="Build_OutputFolder" Value="Výstupní složka" />
+  <String Key="Build_SeparateAddons" Value="Sestavit addony jako samostatné zdroje" />
+  <String Key="Build_Button" Value="Sestavit zdroj" />
+  <String Key="Build_PathError" Value="Cestu sestavení se nepodařilo určit. Zkontrolujte nastavení projektu." />
+  <String Key="Build_NoDrawables" Value="Nebyly nalezeny žádné drawables. Přidejte drawables, aby bylo možné sestavit zdroj." />
+  <String Key="Build_FillFields" Value="Vyplňte prosím všechna pole. Ujistěte se, že je načten projekt." />
+  <String Key="Build_Done" Value="Sestavení dokončeno, uplynulý čas: {0}" />
+  <String Key="Build_DoneTitle" Value="Sestavení dokončeno" />
+  <String Key="Build_Failed" Value="Sestavení se nezdařilo:&#x0a;&#x0a;{0}" />
+  <String Key="Build_NameEmpty" Value="Název projektu nemůže být prázdný" />
+  <String Key="Build_NameMinLen" Value="Název projektu musí mít alespoň 3 znaky" />
+  <String Key="Build_NameMaxLen" Value="Název projektu nemůže být delší než 50 znaků" />
+  <String Key="Build_NameChars" Value="Název projektu může obsahovat pouze malá písmena, číslice a podtržítka" />
+
+  <!-- ===== OptimizeWindow ===== -->
+  <String Key="Opt_Title" Value="Optimalizace textur" />
+  <String Key="Opt_CurrentTexture" Value="Aktuální textura" />
+  <String Key="Opt_OutputTexture" Value="Výstupní textura" />
+  <String Key="Opt_Name" Value="Název: " />
+  <String Key="Opt_Compression" Value="Komprese: " />
+  <String Key="Opt_Width" Value="Šířka: " />
+  <String Key="Opt_Height" Value="Výška: " />
+  <String Key="Opt_Mipmaps" Value="Počet mipmap: " />
+  <String Key="Opt_DownscaleSize" Value="Zmenšit velikost textury" />
+  <String Key="Opt_SelectSize" Value="Vyberte velikost textury" />
+  <String Key="Opt_ChangeCompression" Value="Změnit kompresi textury" />
+  <String Key="Opt_SelectCompression" Value="Vyberte kompresi" />
+  <String Key="Opt_QualityNote" Value="Změna velikosti textury zde zhorší kvalitu. Pro zachování kvality textury by to mělo být provedeno v 3D programech pomocí bakingu textur." />
+  <String Key="Btn_Optimize" Value="Optimalizovat" />
+  <String Key="Opt_NoOptions" Value="Nebyly vybrány žádné možnosti optimalizace" />
+
+  <!-- ===== DrawableImportResolveWindow ===== -->
+  <String Key="DIR_Title" Value="Vyřešit import drawable" />
+  <String Key="DIR_ShowResolved" Value="Zobrazit vyřešené" />
+  <String Key="DIR_Gender" Value="Pohlaví" />
+  <String Key="DIR_ApplyGender" Value="Použít pohlaví" />
+  <String Key="DIR_AssetType" Value="Typ zdroje" />
+  <String Key="DIR_DrawableType" Value="Typ drawable" />
+  <String Key="DIR_ApplyProperties" Value="Použít vlastnosti" />
+
+  <!-- ===== DuplicateInspectorWindow ===== -->
+  <String Key="DI_Title" Value="Inspektor duplicit" />
+  <String Key="DI_FoundGroups" Value="Nalezeno {0} skupin duplicit" />
+  <String Key="DI_DeleteAllExceptFirst" Value="Smazat vše kromě prvního" />
+  <String Key="DI_DeleteAllDuplicates" Value="Smazat všechny duplicity" />
+  <String Key="DI_ConfirmDelete" Value="Opravdu chcete smazat '{0}'?" />
+  <String Key="DI_ConfirmBulk" Value="Tímto se z této skupiny smaže {0} duplicitních položek a zůstane pouze první.&#x0a;&#x0a;Jste si jisti?" />
+  <String Key="DI_ConfirmDeleteAll" Value="Tímto se smaže {0} duplicitních položek v {1} skupinách duplicit a v každé skupině zůstane první položka.&#x0a;&#x0a;Jste si jisti?" />
+  <String Key="DI_AllResolved" Value="Všechny duplicity byly vyřešeny!" />
+  <String Key="DI_DeletedResolved" Value="Smazáno {0} duplicitních položek!&#x0a;&#x0a;Všechny duplicity byly vyřešeny!" />
+  <String Key="DI_DeletedOneResolved" Value="Smazána 1 duplicitní položka!&#x0a;&#x0a;Všechny duplicity byly vyřešeny!" />
+  <String Key="DI_Deleted" Value="Smazáno {0} duplicitních položek!" />
+  <String Key="DI_DeletedOne" Value="Smazána 1 duplicitní položka!" />
+
+  <!-- ===== FirstRunSetupWindow ===== -->
+  <String Key="FR_Title" Value="Vítejte v grzyClothTool - První nastavení" />
+  <String Key="FR_Welcome" Value="Vítejte v grzyClothTool!" />
+  <String Key="FR_FirstTimeSetup" Value="První nastavení" />
+  <String Key="FR_SelectMainFolder" Value="Vyberte hlavní složku projektů" />
+  <String Key="FR_MainFolderDesc" Value="Vyberte HLAVNÍ složku, kde budou uloženy VŠECHNY samostatné projekty." />
+  <String Key="FR_Example" Value="Příklad: " />
+  <String Key="FR_SelectFolderFirst" Value="Před pokračováním vyberte prosím hlavní složku." />
+  <String Key="FR_NoRootDrive" Value="Kořenovou jednotku (např. C:\) nelze použít jako hlavní složku. Vyberte nebo vytvořte podsložku." />
+  <String Key="FR_AccessDenied" Value="Přístup odepřen. Vyberte složku, do které máte oprávnění k zápisu." />
+  <String Key="FR_QuitConfirm" Value="Pro další používání aplikace musíte vybrat hlavní složku.&#x0a;&#x0a;Tímto se aplikace zavře. Jste si jisti?" />
+
+  <!-- ===== Log / Accounts / Splash ===== -->
+  <String Key="Log_Title" Value="Protokoly" />
+  <String Key="Log_Timestamp" Value="Časové razítko" />
+  <String Key="Log_Message" Value="Zpráva" />
+  <String Key="Acc_PatreonInfo" Value="Informace o Patreonu" />
+  <String Key="Acc_Login" Value="PŘIHLÁSIT SE" />
+  <String Key="Acc_Logout" Value="ODHLÁSIT SE" />
+  <String Key="Acc_LoginFailed" Value="Přihlášení se nezdařilo" />
+  <String Key="Splash_Loading" Value="Načítání..." />
+
+  <!-- ===== Popups (SaveHelper / FileHelper / Home / MainWindow / ProjectWindow / AddonManager / SelectedDrawable / DrawableList) ===== -->
+  <String Key="Save_UnsavedConfirm" Value="Máte neuložené změny. Chcete v této akci pokračovat?" />
+  <String Key="Save_BrokenFile" Value="Tento soubor uložení nelze načíst a je pravděpodobně poškozen.&#x0a;&#x0a;Soubor uložení:&#x0a;{0}&#x0a;&#x0a;Chyba:&#x0a;{1}&#x0a;&#x0a;Nalezeny {2} záložní uložení. Nejnovější záloha byla vytvořena {3}.&#x0a;&#x0a;Chcete místo toho načíst nejnovější funkční zálohu?" />
+  <String Key="Save_BackupLoaded" Value="Načteno záložní uložení:&#x0a;{0}" />
+  <String Key="File_OpenLocError" Value="Při pokusu o otevření umístění souboru došlo k chybě: {0}" />
+  <String Key="Home_ConfigureFolder" Value="Nejprve prosím nakonfigurujte hlavní složku projektů v nastavení." />
+  <String Key="Home_FolderMissing" Value="Hlavní složka projektů neexistuje: {0}&#x0a;&#x0a;Aktualizujte ji prosím v nastavení." />
+  <String Key="Home_InvalidName" Value="Název projektu obsahuje neplatné znaky. Zvolte prosím jiný název." />
+  <String Key="Home_SaveGone" Value="Tento soubor uložení již neexistuje." />
+  <String Key="MW_SelectMeta" Value="Vyberte soubory .meta" />
+  <String Key="MW_SelectMetaAdd" Value="Vyberte soubory .meta k přidání" />
+  <String Key="MW_ImportTitle" Value="Import projektu" />
+  <String Key="MW_ExportTitle" Value="Export projektu" />
+  <String Key="MW_NoMeta" Value="Nebyly vybrány žádné platné soubory .meta." />
+  <String Key="MW_NoYdd" Value="Pro vybrané soubory .meta nebyly nalezeny žádné soubory drawable (.ydd).&#x0a;&#x0a;Ujistěte se, že soubory .ydd jsou ve stejném adresáři nebo podadresářích jako soubor .meta." />
+  <String Key="PW_NoSelection" Value="Není vybrán žádný drawable" />
+  <String Key="PW_DeleteOne" Value="Opravdu chcete smazat tento drawable? ({0})" />
+  <String Key="PW_DeleteMany" Value="Opravdu chcete smazat těchto {0} vybraných drawable?" />
+  <String Key="PW_DeleteNumbersNote" Value="&#x0a;Tímto se ZMĚNÍ ČÍSLA všeho po tomto drawable!&#x0a;&#x0a;Chcete jej místo toho nahradit rezervovaným slotem?" />
+  <String Key="PW_NoProject" Value="Aktuálně není načten žádný projekt. Nejprve vytvořte nebo otevřete projekt." />
+  <String Key="PW_DropError" Value="Při zpracování přetažených souborů došlo k chybě:&#x0a;&#x0a;{0}" />
+  <String Key="AM_DuplicatePopup" Value="Byl zjištěn duplicitní drawable!&#x0a;&#x0a;Drawable, který se snažíte přidat, vypadá identicky jako:&#x0a;{0}&#x0a;&#x0a;Tento nový drawable bude přidán, ale označen jako duplicitní.&#x0a;&#x0a;Chcete pokračovat?" />
+  <String Key="AM_NoYddMeta" Value="Pro vybraný soubor .meta ({0}) nebyly nalezeny žádné soubory .ydd" />
+  <String Key="AM_NoYmtMeta" Value="Pro vybraný soubor .meta ({0}) nebyl nalezen žádný soubor .ymt" />
+  <String Key="AddonTab_Name" Value="Addon {0}" />
+  <String Key="SD_MaxTextures" Value="Na jeden drawable nemůžete mít více než {0} textur!" />
+  <String Key="SD_LimitReached" Value="Dosažen limit {0} textur. Naposledy přidaná textura: {1}." />
+  <String Key="SD_MixedState" Value="Některé textury jsou již optimalizovány, zatímco jiné nikoli. Vyberte prosím textury se stejným stavem." />
+  <String Key="SD_DropTexError" Value="Při zpracování přetažených souborů textur došlo k chybě:&#x0a;&#x0a;{0}" />
+  <String Key="SD_SizeMismatch" Value="Textura {0} nemá stejnou velikost jako ostatní!" />
+  <String Key="SD_ReplaceFailed" Value="Nepodařilo se nahradit texturu: {0}" />
+  <String Key="SD_ReplaceEmbeddedFailed" Value="Nepodařilo se nahradit vloženou texturu: {0}" />
+  <String Key="SD_NothingToExport" Value="Tato vložená textura chybí, takže neexistují žádná obrazová data k exportu." />
+  <String Key="SD_RenameTitle" Value="Přejmenovat vloženou texturu" />
+  <String Key="SD_EnterName" Value="Zadejte nový název:" />
+  <String Key="DL_AddonFull" Value="Vybraný addon nemůže pojmout vybrané drawables." />
+  <String Key="DL_IgnoreConfirm" Value="Ignorování varování pouze skryje indikátory varování pro tento drawable. Zdroj může stále vyžadovat opravu a varování se znovu zobrazí, pokud tuto možnost zakážete.&#x0a;&#x0a;Chcete ignorovat varování pro tento drawable?" />
+  <String Key="DL_DupFailed" Value="Nepodařilo se duplikovat drawable: {0}" />
+  <String Key="DL_ReplaceFailed" Value="Nepodařilo se nahradit drawable: {0}" />
+  <!-- 3D preview (CodeWalker CustomPedsForm) -->
+  <String Key="Pv_Initialising" Value="Inicializace" />
+  <String Key="Pv_Scanning" Value="Skenuji..." />
+  <String Key="Pv_Geometries" Value="{0} geometrií" />
+  <String Key="Pv_Status" Value="Vykresleno: {0} geom, Načteno: {1} dr, {2} tx, Vram: {3}, Fps: {4}" />
+  <String Key="Pv_LoadingTimecycles" Value="Načítání timecycles..." />
+  <String Key="Pv_TimecycleFailed" Value="Varování: Načtení timecycle se nezdařilo" />
+  <String Key="Pv_LoadingMaterials" Value="Načítání materiálů..." />
+  <String Key="Pv_MaterialsFailed" Value="Varování: Načtení materiálů se nezdařilo" />
+  <String Key="Pv_LoadingWeather" Value="Načítání počasí..." />
+  <String Key="Pv_WeatherFailed" Value="Varování: Načtení počasí se nezdařilo" />
+  <String Key="Pv_LoadingClouds" Value="Načítání mraků..." />
+  <String Key="Pv_CloudsWarning" Value="Varování: Načtení mraků se nezdařilo" />
+  <String Key="Pv_GtaFilesCorrupted" Value="Chyba: Soubory GTA V nenalezeny nebo jsou poškozeny. 3D náhled není k dispozici." />
+  <String Key="Pv_KeysNotFound" Value="Klíče nenalezeny! To by se nemělo stát." />
+  <String Key="Pv_ShaderError" Value="Chyba načítání shaderů!" />
+  <String Key="Pv_Error" Value="Chyba" />
+  <String Key="Pv_TabPed" Value="Ped" />
+  <String Key="Pv_TabModels" Value="Modely" />
+  <String Key="Pv_TabTextures" Value="Textury" />
+  <String Key="Pv_TabOptions" Value="Možnosti" />
+  <String Key="Pv_TabCamera" Value="Kamera" />
+  <String Key="Pv_Ped" Value="Ped:" />
+  <String Key="Pv_Custom" Value="Vlastní:" />
+  <String Key="Pv_PolygonCount" Value="Počet polygonů: " />
+  <String Key="Pv_VertexCount" Value="Počet vrcholů:" />
+  <String Key="Pv_SelectedDrawable" Value="Vybraný drawable:" />
+  <String Key="Pv_Animation" Value="Animace:" />
+  <String Key="Pv_Clip" Value="Klip:" />
+  <String Key="Pv_ClipDict" Value="Slovník klipů:" />
+  <String Key="Pv_PlaybackSpeed" Value="Rychlost přehrávání:" />
+  <String Key="Pv_EnableAnimation" Value="Povolit animaci" />
+  <String Key="Pv_EnableRootMotion" Value="Povolit root motion" />
+  <String Key="Pv_LiveTexturePreview" Value="Náhled textury v reálném čase" />
+  <String Key="Pv_Diffuse" Value="Diffuse" />
+  <String Key="Pv_Normal" Value="Normal" />
+  <String Key="Pv_Specular" Value="Specular" />
+  <String Key="Pv_Enable" Value="Povolit" />
+  <String Key="Pv_Disable" Value="Zakázat" />
+  <String Key="Pv_OnlySelectedDrawable" Value="Pouze vybraný drawable" />
+  <String Key="Pv_AutoRotatePed" Value="Automatické otáčení Peda" />
+  <String Key="Pv_EnableFloor" Value="Povolit podlahu" />
+  <String Key="Pv_Wireframe" Value="Drátěný model" />
+  <String Key="Pv_ShowSkeletons" Value="Zobrazit kostry" />
+  <String Key="Pv_Shadows" Value="Stíny" />
+  <String Key="Pv_HdrRendering" Value="HDR vykreslování" />
+  <String Key="Pv_StatusBar" Value="Stavový řádek" />
+  <String Key="Pv_ErrorConsole" Value="Konzola chyb" />
+  <String Key="Pv_TexSampler" Value="Tex sampler:" />
+  <String Key="Pv_RenderMode" Value="Režim vykreslování:" />
+  <String Key="Pv_TexCoords" Value="Tex souřadnice:" />
+  <String Key="Pv_TimeOfDay" Value="Denní doba:" />
+  <String Key="Pv_ControlLightDirection" Value="Ovládat směr světla" />
+  <String Key="Pv_SaveAsDefault" Value="Uložit jako výchozí" />
+  <String Key="Pv_ResetCamera" Value="Obnovit kameru" />
+  <String Key="Pv_AddPreset" Value="Přidat preset" />
+  <String Key="Pv_Position" Value="Pozice:" />
+  <String Key="Pv_Rotation" Value="Otočení:" />
+  <String Key="Pv_Distance" Value="Vzdálenost:" />
+  <String Key="Pv_EmptyModelHint" Value="({0} pro prázdný model)" />
+  <String Key="Pv_SelectedNode" Value="Vybráno ({0})" />
+  <String Key="Pv_SavedNode" Value="Uloženo ({0})" />
+  <String Key="Pv_LodHigh" Value="Vysoký detail" />
+  <String Key="Pv_LodMed" Value="Střední detail" />
+  <String Key="Pv_LodLow" Value="Nízký detail" />
+  <String Key="Pv_LodVLow" Value="Velmi nízký detail" />
+  <String Key="Pv_NoFolderSpecified" Value="Nezadána žádná složka" />
+  <String Key="Pv_FolderDoesNotExist" Value="Složka &quot;{0}&quot; neexistuje" />
+  <String Key="Pv_ExeNotFound" Value="GTA5.exe nenalezeno ve složce &quot;{0}&quot;" />
+  <String Key="Pv_AnimAlreadyLoaded" Value="Animace již byla načtena: {0}" />
+  <String Key="Pv_AnimLoaded" Value="Načtena vlastní animace: {0}  ({1} klipů)" />
+  <String Key="Pv_InvalidAnimFile" Value="Neplatný soubor animace: {0}" />
+  <String Key="Pv_FileLoadError" Value="Chyba načítání souboru {0}:&#x0a;{1}" />
+</Language>

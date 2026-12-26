@@ -1,0 +1,469 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Language Name="Русский" Culture="ru-RU">
+  <!-- Navigation / common -->
+  <String Key="Back" Value="Назад" />
+  <String Key="Settings" Value="Настройки" />
+
+  <!-- Settings page: polygon limits -->
+  <String Key="Settings_PolygonLimit" Value="Лимит полигонов drawable" />
+  <String Key="Settings_PolygonLimit_Hint" Value="Устанавливает лимит количества полигонов drawable; при превышении отображается предупреждение" />
+  <String Key="Settings_LodHigh" Value="Высокий LOD" />
+  <String Key="Settings_LodMedium" Value="Средний LOD" />
+  <String Key="Settings_LodLow" Value="Низкий LOD" />
+
+  <!-- Settings page: texture resolution limits -->
+  <String Key="Settings_TextureLimits" Value="Ограничения разрешения текстур" />
+  <String Key="Settings_TextureLimits_Hint" Value="Устанавливает максимальное разрешение для каждого типа текстур. Если ширина или высота превышает лимит, отображается предупреждение" />
+  <String Key="Settings_TextureDiffuse" Value="Диффуз" />
+  <String Key="Settings_TextureNormal" Value="Нормаль" />
+  <String Key="Settings_TextureSpecular" Value="Спекуляр" />
+
+  <!-- Settings page: drawable list grouping -->
+  <String Key="Settings_Grouping" Value="Группировка списка drawable" />
+  <String Key="Settings_Grouping_Hint" Value="Управляет заголовками разделов в списке drawable." />
+  <String Key="Settings_Grouping_None" Value="Нет - один общий список, без разделов" />
+  <String Key="Settings_Grouping_ByType" Value="По типу - разделы для одежды или пропсов" />
+  <String Key="Settings_Grouping_ByGroup" Value="По группе - разделы для ваших групп" />
+  <String Key="Settings_Grouping_Both" Value="Оба - сначала группы, внутри типы" />
+
+  <!-- Settings page: drawables per addon -->
+  <String Key="Settings_PerAddon" Value="Drawable в аддоне" />
+  <String Key="Settings_PerAddon_Hint" Value="Максимальное количество drawable каждого типа в одном аддоне до создания нового. Изменение этого параметра реорганизует существующие аддоны." />
+  <String Key="Settings_PerAddon_MaxNumber" Value="Максимум drawable в аддоне (0-255)" />
+
+  <!-- Settings page: general -->
+  <String Key="Settings_General" Value="Общие настройки" />
+  <String Key="Settings_MainProjectsFolder" Value="Основная папка проектов" />
+  <String Key="Settings_MainProjectsFolder_Desc" Value="Основная папка, в которой хранятся все ваши проекты одежды" />
+  <String Key="Settings_MainProjectsFolder_Title" Value="Выберите основную папку проектов" />
+  <String Key="Settings_GTAVPath" Value="Текущий путь к GTA5" />
+  <String Key="Settings_GTAVPath_Desc" Value="Путь к GTA5 необходим для работы 3D-предпросмотра" />
+  <String Key="Settings_GTAVPath_Title" Value="Выберите путь к GTA V" />
+  <String Key="Settings_DisplayDrawablePath" Value="Показывать путь drawable" />
+  <String Key="Settings_DisplayDrawablePath_Desc" Value="Если включено, отображается путь выбранного drawable" />
+  <String Key="Settings_AutoDeleteFiles" Value="Автоудаление файлов drawable" />
+  <String Key="Settings_AutoDeleteFiles_Desc" Value="Если включено, связанные файлы будут автоматически удаляться с компьютера при удалении drawable из аддона" />
+  <String Key="Settings_AutoDeleteFiles_Warning" Value="ВНИМАНИЕ: эта функция изменит и удалит файлы на вашем ПК. Удалённые файлы невозможно восстановить.&#x0a;&#x0a;Вы уверены, что хотите включить её?" />
+  <String Key="Settings_MarkNewDrawables" Value="Отмечать новые drawable" />
+  <String Key="Settings_MarkNewDrawables_Desc" Value="Если включено, новые drawable отмечаются жёлтой точкой" />
+
+  <!-- Settings page: language -->
+  <String Key="Settings_Language" Value="Язык" />
+  <String Key="Settings_Language_Desc" Value="Выберите язык интерфейса. Языки загружаются из папки Languages - добавьте новый XML-файл, чтобы добавить язык." />
+
+  <!-- ===== MainWindow ===== -->
+  <String Key="Menu_Project" Value="_Проект" />
+  <String Key="Menu_BackToHome" Value="_На главный экран" />
+  <String Key="Menu_Save" Value="_Сохранить" />
+  <String Key="Menu_OpenAddon" Value="_Открыть аддон" />
+  <String Key="Menu_OpenAddonTip" Value="Открыть файлы аддона (заменяет текущий проект)" />
+  <String Key="Menu_AddAddon" Value="_Добавить аддон" />
+  <String Key="Menu_AddAddonTip" Value="Добавить файлы аддона в текущий проект" />
+  <String Key="Menu_ImportProject" Value="_Импортировать проект" />
+  <String Key="Menu_ExportProject" Value="_Экспортировать проект" />
+  <String Key="Menu_Settings" Value="_Настройки" />
+  <String Key="Menu_View" Value="_Вид" />
+  <String Key="Menu_Logs" Value="_Журналы" />
+  <String Key="Menu_DuplicateInspector" Value="_Инспектор дубликатов" />
+  <String Key="Link_Discord" Value="Discord" />
+  <String Key="Link_SourceCode" Value="Исходный код" />
+  <String Key="Link_Support" Value="Поддержи меня!" />
+  <String Key="Dock_3DPreview" Value="3D-предпросмотр" />
+
+  <!-- ===== Common buttons / titles ===== -->
+  <String Key="Btn_Close" Value="Закрыть" />
+  <String Key="Btn_Cancel" Value="Отмена" />
+  <String Key="Btn_Open" Value="Открыть" />
+  <String Key="Btn_Refresh" Value="Обновить" />
+  <String Key="Btn_SelectAll" Value="Выбрать все" />
+  <String Key="Btn_SelectNone" Value="Снять выделение" />
+  <String Key="Btn_Confirm" Value="Подтвердить" />
+  <String Key="Btn_Create" Value="Создать" />
+  <String Key="Btn_Continue" Value="Продолжить" />
+  <String Key="Btn_Preview" Value="Предпросмотр" />
+  <String Key="Btn_Browse" Value="Обзор..." />
+  <String Key="Title_Error" Value="Ошибка" />
+  <String Key="Title_Info" Value="Информация" />
+  <String Key="Title_Warning" Value="Предупреждение" />
+  <String Key="Title_Success" Value="Успех" />
+  <String Key="Title_ConfirmDelete" Value="Подтверждение удаления" />
+  <String Key="Title_ConfirmBulkDelete" Value="Подтверждение массового удаления" />
+  <String Key="Title_ConfirmDeleteAll" Value="Удалить все дубликаты" />
+  <String Key="Title_SetupRequired" Value="Требуется настройка" />
+  <String Key="Title_ConfigRequired" Value="Требуется конфигурация" />
+  <String Key="Title_FolderNotFound" Value="Папка не найдена" />
+  <String Key="Title_InvalidName" Value="Недопустимое имя" />
+  <String Key="Title_OpenSave" Value="Открыть файл сохранения" />
+  <String Key="Title_SaveNotFound" Value="Файл не найден" />
+  <String Key="Title_NoDrawables" Value="Drawable не найдены" />
+  <String Key="Title_DeleteDrawable" Value="Удаление drawable" />
+  <String Key="Title_NoProject" Value="Нет проекта" />
+  <String Key="Title_FilesNotAccessible" Value="Файлы недоступны" />
+  <String Key="Title_DragDropError" Value="Ошибка перетаскивания" />
+  <String Key="Title_DuplicateDetected" Value="Обнаружен дубликат drawable" />
+  <String Key="Title_AddonFull" Value="Аддон заполнен" />
+  <String Key="Title_BrokenSave" Value="Повреждённый файл сохранения" />
+  <String Key="Title_BackupLoaded" Value="Загружена резервная копия" />
+  <String Key="Title_UnsavedChanges" Value="Несохранённые изменения" />
+  <String Key="Title_NothingToExport" Value="Нечего экспортировать" />
+
+  <!-- ===== CustomMessageBox buttons ===== -->
+  <String Key="MsgBox_OK" Value="ОК" />
+  <String Key="MsgBox_Cancel" Value="Отмена" />
+  <String Key="MsgBox_Yes" Value="Да" />
+  <String Key="MsgBox_No" Value="Нет" />
+  <String Key="MsgBox_OpenFolder" Value="Открыть папку" />
+  <String Key="MsgBox_Delete" Value="Удалить" />
+  <String Key="MsgBox_Replace" Value="Заменить" />
+  <String Key="MsgBox_Male" Value="Мужской" />
+  <String Key="MsgBox_Female" Value="Женский" />
+
+  <!-- ===== Home ===== -->
+  <String Key="Home_StartJourney" Value="Начните своё путешествие" />
+  <String Key="Home_CreateNewProject" Value="Создать новый проект" />
+  <String Key="Home_ImportProject" Value="Импортировать проект" />
+  <String Key="Home_OpenAddon" Value="Открыть аддон" />
+  <String Key="Home_OpenSave" Value="Открыть сохранение" />
+  <String Key="Home_RecentlyOpened" Value="Недавние" />
+  <String Key="Home_SelfContained" Value="АВТОНОМНЫЙ" />
+  <String Key="Home_External" Value="ВНЕШНИЙ" />
+  <String Key="Home_AddonsSuffix" Value=" аддон(ов)" />
+  <String Key="Home_DrawablesSuffix" Value=" drawable" />
+  <String Key="Home_LastModified" Value="Изменён: " />
+  <String Key="Home_NoRecentProjects" Value="Нет недавних проектов" />
+  <String Key="Home_ExploreTools" Value="Мои другие инструменты" />
+  <String Key="Home_ClickToLearnMore" Value="Нажмите, чтобы узнать больше" />
+  <String Key="Home_DidYouKnow" Value="А вы знали?" />
+  <String Key="Home_LatestChanges" Value="Последние изменения" />
+  <String Key="Home_VersionPrefix" Value="Версия: " />
+  <String Key="Home_ViewChangelog" Value="Полный список изменений на GitHub" />
+  <String Key="Home_Supporters" Value="Спонсоры" />
+  <String Key="Home_ToolOptimizeDesc" Value="Оптимизируйте YDD-модели, сокращая количество полигонов и вершин без потери визуального качества." />
+  <String Key="Home_ToolTattooDesc" Value="Создавайте и редактируйте татуировки с предпросмотром и быстрым созданием ресурсов аддона для FiveM." />
+  <String Key="Home_FetchPatreonsFailed" Value="Не удалось получить список спонсоров" />
+  <String Key="Home_FetchVersionFailed" Value="Не удалось получить версию" />
+  <String Key="Home_ChangelogFailed" Value="Не удалось загрузить основные изменения" />
+
+  <!-- ===== Did you know ===== -->
+  <String Key="DYK_1" Value="Можно открыть любой существующий аддон, и он загрузит все свойства, такие как каблуки или шляпы." />
+  <String Key="DYK_2" Value="Незавершённый проект можно экспортировать, а позже импортировать снова и продолжить работу." />
+  <String Key="DYK_3" Value="В настройках есть переключатель тёмной темы." />
+  <String Key="DYK_4" Value="В 3D-предпросмотре есть функция «живой текстуры»? Она позволяет видеть, как текстура выглядит на модели в реальном времени, даже после изменений." />
+  <String Key="DYK_5" Value="Нажмите SHIFT + DEL, чтобы мгновенно удалить выбранный drawable без всплывающего окна." />
+  <String Key="DYK_6" Value="Нажмите CTRL + DEL, чтобы мгновенно заменить выбранный drawable резервным." />
+  <String Key="DYK_7" Value="Вы можете зарезервировать drawable, а позже заменить его настоящей моделью." />
+  <String Key="DYK_8" Value="Ежемесячная подписка на мой Patreon ускорит разработку инструмента!" />
+  <String Key="DYK_9" Value="Наведите курсор на значок предупреждения, чтобы увидеть, что не так с вашим drawable или текстурой." />
+
+  <!-- ===== ProjectWindow ===== -->
+  <String Key="PW_Drawables" Value="Drawable" />
+  <String Key="PW_Search" Value="Поиск..." />
+  <String Key="PW_AddDrawables" Value="ДОБАВИТЬ DRAWABLE" />
+  <String Key="PW_SelectFolderAuto" Value="Выбрать папку (авто)" />
+  <String Key="PW_SelectFilesFemale" Value="Выбрать файлы (женские)" />
+  <String Key="PW_SelectFolderFemale" Value="Выбрать папку (женская)" />
+  <String Key="PW_SelectFilesMale" Value="Выбрать файлы (мужские)" />
+  <String Key="PW_SelectFolderMale" Value="Выбрать папку (мужская)" />
+  <String Key="PW_DeleteTip" Value="Удалить выбранный drawable" />
+  <String Key="PW_3DPreview" Value="3D-ПРЕДПРОСМОТР" />
+  <String Key="PW_Build" Value="СБОРКА" />
+
+  <!-- ===== SelectedDrawable ===== -->
+  <String Key="SD_NoDrawableSelected" Value="Drawable не выбран" />
+  <String Key="SD_SelectPrompt" Value="Выберите drawable из списка, чтобы просмотреть и изменить его свойства" />
+  <String Key="SD_ReservedTitle" Value="Зарезервированный drawable" />
+  <String Key="SD_ReservedDesc" Value="Это зарезервированный слот drawable, его нельзя редактировать." />
+  <String Key="SD_ReplaceReserved" Value="ЗАМЕНИТЬ РЕЗЕРВНЫЙ DRAWABLE" />
+  <String Key="SD_OptionsDisabled" Value="Опции недоступны" />
+  <String Key="SD_Warning" Value="ПРЕДУПРЕЖДЕНИЕ" />
+  <String Key="SD_MismatchWarning" Value="Выбранные drawable не полностью совпадают. Чтобы редактировать опции drawable, выберите одинаковые или нажмите кнопку ниже для принудительного переопределения." />
+  <String Key="SD_OverrideEnabled" Value="ПЕРЕОПРЕДЕЛЕНИЕ ВКЛЮЧЕНО" />
+  <String Key="SD_OverrideDisabledDesc" Value="Переопределение невозможно для drawable разных типов. Выберите drawable только одного типа" />
+  <String Key="SD_DrawableOptions" Value="Опции drawable" />
+  <String Key="SD_PreviewOptions" Value="Опции предпросмотра" />
+  <String Key="SD_Organization" Value="Организация" />
+  <String Key="SD_Audio" Value="Звук" />
+  <String Key="SD_RenderFlag" Value="RenderFlag" />
+  <String Key="SD_HasSkin" Value="Has Skin" />
+  <String Key="SD_Flags" Value="Флаги" />
+  <String Key="SD_HidesHair" Value="Скрывать волосы" />
+  <String Key="SD_EnableHairScale" Value="Включить масштаб волос" />
+  <String Key="SD_HairScale" Value="Масштаб волос" />
+  <String Key="SD_EnableHighHeels" Value="Включить высокие каблуки" />
+  <String Key="SD_HighHeelsAmount" Value="Высота каблуков" />
+  <String Key="SD_RunPreviewToEnable" Value="Запустите 3D-предпросмотр, чтобы включить опции" />
+  <String Key="SD_KeepPreview" Value="Сохранить предпросмотр" />
+  <String Key="SD_Group" Value="Группа" />
+  <String Key="SD_MultipleGroups" Value="(Несколько групп)" />
+  <String Key="SD_Tags" Value="Теги" />
+  <String Key="SD_DisplayName" Value="Отображаемое имя" />
+  <String Key="SD_DrawableType" Value="Тип drawable" />
+  <String Key="SD_Sex" Value="Пол" />
+  <String Key="SD_FirstPersonFile" Value="Файл от первого лица" />
+  <String Key="SD_ClothPhysicsFile" Value="Файл физики ткани (.yld)" />
+  <String Key="SD_Textures" Value="Текстуры" />
+  <String Key="SD_Embedded" Value="Встроенная" />
+  <String Key="SD_TipTexWarning" Value="Как минимум у одной текстуры есть предупреждение" />
+  <String Key="SD_TipEmbeddedWarning" Value="Как минимум у одной встроенной текстуры есть предупреждение" />
+  <String Key="SD_TipOptimized" Value="Эта текстура будет оптимизирована при сборке ресурса" />
+  <String Key="SD_TipNotFound" Value="Текстура не найдена. Скорее всего, этот .ytd пуст" />
+  <String Key="SD_AddTextures" Value="ДОБАВИТЬ ТЕКСТУРЫ" />
+  <String Key="SD_DeleteSelected" Value="Удалить выбранные" />
+  <String Key="SD_Menu_Remove" Value="Убрать" />
+  <String Key="Menu_Replace" Value="Заменить" />
+  <String Key="Menu_OpenFileLocation" Value="Открыть расположение файла" />
+  <String Key="SD_Menu_ExportYTD" Value="Экспортировать как YTD" />
+  <String Key="SD_Menu_TexDDS" Value="Экспортировать текстуру как DDS" />
+  <String Key="SD_Menu_TexPNG" Value="Экспортировать текстуру как PNG" />
+  <String Key="SD_TipReplacement" Value="Это заменяющая текстура" />
+  <String Key="SD_Menu_Rename" Value="Переименовать" />
+  <String Key="SD_Menu_ExportDDS" Value="Экспортировать как DDS" />
+  <String Key="SD_Menu_ExportPNG" Value="Экспортировать как PNG" />
+  <String Key="SD_ForceOverride" Value="Принудительное переопределение" />
+  <String Key="SD_OverrideOff" Value="Переопределение отключено" />
+  <String Key="SD_OptimizeTexture" Value="Оптимизировать текстуру" />
+  <String Key="SD_UndoOptimize" Value="Отменить оптимизацию" />
+  <String Key="SD_NotAvailable" Value="Н/Д" />
+  <String Key="SD_SelectedCount" Value="Выбрано drawable: {0}" />
+  <String Key="SD_ExportError" Value="Ошибка экспорта" />
+  <String Key="SD_ExportErrorBody" Value="Произошла ошибка при экспорте: {0}" />
+  <String Key="Preview_GTAIssue" Value="3D-предпросмотр недоступен (проблема с установкой GTA V - см. журнал)" />
+  <String Key="Preview_GPUIssue" Value="3D-предпросмотр недоступен (ошибка GPU/графики - см. журнал)" />
+  <String Key="DI_NoDuplicates" Value="Дубликаты не найдены" />
+  <String Key="PSD_Open" Value="Открыть" />
+  <String Key="PSD_FoundDrawablesIn" Value="Найдено drawable: {0} в {1} файлах .meta" />
+  <String Key="PSD_FoundDrawables" Value="Найдено drawable: {0}" />
+
+  <!-- ===== DrawableList / misc controls ===== -->
+  <String Key="DL_ShowInDupInspector" Value="Показать в инспекторе дубликатов" />
+  <String Key="DL_IgnoreWarnings" Value="Игнорировать предупреждения" />
+  <String Key="DL_Delete" Value="Удалить" />
+  <String Key="DL_DuplicateToOpposite" Value="Дублировать для противоположного пола" />
+  <String Key="DL_MoveToAnotherAddon" Value="Переместить в другой аддон" />
+  <String Key="DL_Move" Value="Переместить" />
+  <String Key="DL_ExportYDD" Value="Экспортировать как YDD" />
+  <String Key="DL_ExportYDDTex" Value="Экспортировать как YDD с текстурами" />
+  <String Key="DL_ExportTexDDS" Value="Экспортировать только текстуры как DDS" />
+  <String Key="DL_ExportTexPNG" Value="Экспортировать только текстуры как PNG" />
+  <String Key="DL_Reserved" Value="Резерв" />
+  <String Key="DL_New" Value="Новое" />
+  <String Key="DL_Selected" Value="Выбрано" />
+  <String Key="Btn_Add" Value="Добавить" />
+  <String Key="Tip_ClearGroup" Value="Очистить группу" />
+  <String Key="Preview_Unavailable" Value="3D-предпросмотр недоступен - укажите корректный путь к GTA V в настройках" />
+  <String Key="Preview_DisabledErrors" Value="3D-предпросмотр отключён из-за ошибок (см. журнал)" />
+
+  <!-- ===== DuplicateBatchDialog ===== -->
+  <String Key="Dup_Title" Value="Обнаружены дубликаты drawable" />
+  <String Key="Dup_Desc" Value="Следующие drawable, похоже, дублируют существующие элементы. Выберите, какие из них добавить:" />
+  <String Key="Dup_CancelAll" Value="Отменить все" />
+
+  <!-- ===== ProjectSetupDialog ===== -->
+  <String Key="PSD_Title" Value="Настройка проекта" />
+  <String Key="PSD_ProjectName" Value="Название проекта" />
+  <String Key="PSD_ProjectType" Value="Тип проекта" />
+  <String Key="PSD_SelfContained" Value="Автономный" />
+  <String Key="PSD_SelfContainedDesc" Value="Файлы копируются в папку проекта. Проект можно легко переместить или поделиться им." />
+  <String Key="PSD_External" Value="Внешний" />
+  <String Key="PSD_ExternalDesc" Value="Файлы остаются на своих местах. Занимает меньше места на диске, но не переносится." />
+  <String Key="PSD_ExternalWarning" Value="Перемещение или удаление исходных файлов нарушит работу проекта." />
+  <String Key="PSD_CreateNewTitle" Value="Создание нового проекта" />
+  <String Key="PSD_OpenAddonTitle" Value="Открытие существующего аддона" />
+  <String Key="PSD_ExistsInline" Value="Проект с именем &quot;{0}&quot; уже существует. Продолжение перезапишет его." />
+  <String Key="PSD_ExistsTitle" Value="Проект уже существует" />
+  <String Key="PSD_ExistsOverwrite" Value="Проект с именем &quot;{0}&quot; уже существует.&#x0a;&#x0a;Перезаписать его? Это действие нельзя отменить." />
+
+  <!-- ===== BuildWindow ===== -->
+  <String Key="Build_Title" Value="grzyClothTool - Сборка ресурса" />
+  <String Key="Build_SelectType" Value="Выберите тип ресурса" />
+  <String Key="Build_Singleplayer" Value="Одиночная игра" />
+  <String Key="Build_ProjectName" Value="Название проекта" />
+  <String Key="Build_OutputFolder" Value="Папка вывода" />
+  <String Key="Build_SeparateAddons" Value="Собирать аддоны как отдельные ресурсы" />
+  <String Key="Build_Button" Value="Собрать ресурс" />
+  <String Key="Build_PathError" Value="Не удалось определить путь сборки. Проверьте настройки проекта." />
+  <String Key="Build_NoDrawables" Value="Drawable не найдены. Добавьте drawable, чтобы собрать ресурс." />
+  <String Key="Build_FillFields" Value="Заполните все поля. Убедитесь, что проект загружен." />
+  <String Key="Build_Done" Value="Сборка завершена, затрачено времени: {0}" />
+  <String Key="Build_DoneTitle" Value="Сборка завершена" />
+  <String Key="Build_Failed" Value="Сборка не удалась:&#x0a;&#x0a;{0}" />
+  <String Key="Build_NameEmpty" Value="Название проекта не может быть пустым" />
+  <String Key="Build_NameMinLen" Value="Название проекта должно содержать не менее 3 символов" />
+  <String Key="Build_NameMaxLen" Value="Название проекта не может быть длиннее 50 символов" />
+  <String Key="Build_NameChars" Value="Название проекта может содержать только строчные буквы, цифры и знаки подчёркивания" />
+
+  <!-- ===== OptimizeWindow ===== -->
+  <String Key="Opt_Title" Value="Оптимизация текстур" />
+  <String Key="Opt_CurrentTexture" Value="Текущая текстура" />
+  <String Key="Opt_OutputTexture" Value="Итоговая текстура" />
+  <String Key="Opt_Name" Value="Название: " />
+  <String Key="Opt_Compression" Value="Сжатие: " />
+  <String Key="Opt_Width" Value="Ширина: " />
+  <String Key="Opt_Height" Value="Высота: " />
+  <String Key="Opt_Mipmaps" Value="Количество мипмапов: " />
+  <String Key="Opt_DownscaleSize" Value="Уменьшить размер текстуры" />
+  <String Key="Opt_SelectSize" Value="Выберите размер текстуры" />
+  <String Key="Opt_ChangeCompression" Value="Изменить сжатие текстуры" />
+  <String Key="Opt_SelectCompression" Value="Выберите сжатие" />
+  <String Key="Opt_QualityNote" Value="Изменение размера текстуры здесь ухудшит качество. Чтобы сохранить качество, это следует делать в 3D-программах с запеканием текстур." />
+  <String Key="Btn_Optimize" Value="Оптимизировать" />
+  <String Key="Opt_NoOptions" Value="Не выбраны параметры оптимизации" />
+
+  <!-- ===== DrawableImportResolveWindow ===== -->
+  <String Key="DIR_Title" Value="Разрешение импорта drawable" />
+  <String Key="DIR_ShowResolved" Value="Показать обработанные" />
+  <String Key="DIR_Gender" Value="Пол" />
+  <String Key="DIR_ApplyGender" Value="Применить пол" />
+  <String Key="DIR_AssetType" Value="Тип ресурса" />
+  <String Key="DIR_DrawableType" Value="Тип drawable" />
+  <String Key="DIR_ApplyProperties" Value="Применить свойства" />
+
+  <!-- ===== DuplicateInspectorWindow ===== -->
+  <String Key="DI_Title" Value="Инспектор дубликатов" />
+  <String Key="DI_FoundGroups" Value="Найдено групп дубликатов: {0}" />
+  <String Key="DI_DeleteAllExceptFirst" Value="Удалить все, кроме первого" />
+  <String Key="DI_DeleteAllDuplicates" Value="Удалить все дубликаты" />
+  <String Key="DI_ConfirmDelete" Value="Вы уверены, что хотите удалить &quot;{0}&quot;?" />
+  <String Key="DI_ConfirmBulk" Value="Будет удалено {0} дубликатов из этой группы, останется только первый.&#x0a;&#x0a;Вы уверены?" />
+  <String Key="DI_ConfirmDeleteAll" Value="Будет удалено {0} дубликатов в {1} группах, в каждой группе останется первый элемент.&#x0a;&#x0a;Вы уверены?" />
+  <String Key="DI_AllResolved" Value="Все дубликаты обработаны!" />
+  <String Key="DI_DeletedResolved" Value="Удалено дубликатов: {0}!&#x0a;&#x0a;Все дубликаты обработаны!" />
+  <String Key="DI_DeletedOneResolved" Value="Удалён 1 дубликат!&#x0a;&#x0a;Все дубликаты обработаны!" />
+  <String Key="DI_Deleted" Value="Удалено дубликатов: {0}!" />
+  <String Key="DI_DeletedOne" Value="Удалён 1 дубликат!" />
+
+  <!-- ===== FirstRunSetupWindow ===== -->
+  <String Key="FR_Title" Value="Добро пожаловать в grzyClothTool - Первичная настройка" />
+  <String Key="FR_Welcome" Value="Добро пожаловать в grzyClothTool!" />
+  <String Key="FR_FirstTimeSetup" Value="Первичная настройка" />
+  <String Key="FR_SelectMainFolder" Value="Выберите основную папку проектов" />
+  <String Key="FR_MainFolderDesc" Value="Выберите ОСНОВНУЮ папку, в которой будут храниться ВСЕ автономные проекты." />
+  <String Key="FR_Example" Value="Пример: " />
+  <String Key="FR_SelectFolderFirst" Value="Пожалуйста, выберите основную папку перед продолжением." />
+  <String Key="FR_NoRootDrive" Value="Нельзя использовать корень диска (например, C:\) в качестве основной папки. Выберите или создайте подпапку." />
+  <String Key="FR_AccessDenied" Value="Доступ запрещён. Выберите папку, в которой у вас есть права на запись." />
+  <String Key="FR_QuitConfirm" Value="Чтобы продолжить работу с приложением, необходимо выбрать основную папку.&#x0a;&#x0a;Приложение будет закрыто. Вы уверены?" />
+
+  <!-- ===== Log / Accounts / Splash ===== -->
+  <String Key="Log_Title" Value="Журналы" />
+  <String Key="Log_Timestamp" Value="Время" />
+  <String Key="Log_Message" Value="Сообщение" />
+  <String Key="Acc_PatreonInfo" Value="Информация о Patreon" />
+  <String Key="Acc_Login" Value="ВОЙТИ" />
+  <String Key="Acc_Logout" Value="ВЫЙТИ" />
+  <String Key="Acc_LoginFailed" Value="Не удалось войти" />
+  <String Key="Splash_Loading" Value="Загрузка..." />
+
+  <!-- ===== Popups ===== -->
+  <String Key="Save_UnsavedConfirm" Value="У вас есть несохранённые изменения. Продолжить это действие?" />
+  <String Key="Save_BrokenFile" Value="Не удалось загрузить этот файл сохранения, возможно, он повреждён.&#x0a;&#x0a;Файл сохранения:&#x0a;{0}&#x0a;&#x0a;Ошибка:&#x0a;{1}&#x0a;&#x0a;Найдено резервных копий: {2}. Самая новая была создана {3}.&#x0a;&#x0a;Загрузить последнюю рабочую резервную копию вместо него?" />
+  <String Key="Save_BackupLoaded" Value="Загружена резервная копия:&#x0a;{0}" />
+  <String Key="File_OpenLocError" Value="Произошла ошибка при попытке открыть расположение файла: {0}" />
+  <String Key="Home_ConfigureFolder" Value="Сначала настройте основную папку проектов в настройках." />
+  <String Key="Home_FolderMissing" Value="Основная папка проектов не существует: {0}&#x0a;&#x0a;Обновите её в настройках." />
+  <String Key="Home_InvalidName" Value="Название проекта содержит недопустимые символы. Выберите другое название." />
+  <String Key="Home_SaveGone" Value="Этот файл сохранения больше не существует." />
+  <String Key="MW_SelectMeta" Value="Выберите файл(ы) .meta" />
+  <String Key="MW_SelectMetaAdd" Value="Выберите файл(ы) .meta для добавления" />
+  <String Key="MW_ImportTitle" Value="Импорт проекта" />
+  <String Key="MW_ExportTitle" Value="Экспорт проекта" />
+  <String Key="MW_NoMeta" Value="Не выбрано ни одного корректного файла .meta." />
+  <String Key="MW_NoYdd" Value="Не найдены файлы drawable (.ydd) для выбранных файлов .meta.&#x0a;&#x0a;Убедитесь, что файлы .ydd находятся в том же каталоге или подкаталогах, что и файл .meta." />
+  <String Key="PW_NoSelection" Value="Drawable не выбраны" />
+  <String Key="PW_DeleteOne" Value="Вы уверены, что хотите удалить этот drawable? ({0})" />
+  <String Key="PW_DeleteMany" Value="Вы уверены, что хотите удалить эти {0} выбранных drawable?" />
+  <String Key="PW_DeleteNumbersNote" Value="&#x0a;Это ИЗМЕНИТ НОМЕРА всего, что идёт после этого drawable!&#x0a;&#x0a;Вместо этого заменить резервным слотом?" />
+  <String Key="PW_NoProject" Value="Сейчас не загружен ни один проект. Сначала создайте или откройте проект." />
+  <String Key="PW_DropError" Value="Произошла ошибка при обработке перетащенных файлов:&#x0a;&#x0a;{0}" />
+  <String Key="AM_DuplicatePopup" Value="Обнаружен дубликат drawable!&#x0a;&#x0a;Добавляемый drawable, похоже, идентичен:&#x0a;{0}&#x0a;&#x0a;Этот новый drawable будет добавлен, но помечен как дубликат.&#x0a;&#x0a;Продолжить?" />
+  <String Key="AM_NoYddMeta" Value="Не найдены файлы .ydd для выбранного файла .meta ({0})" />
+  <String Key="AM_NoYmtMeta" Value="Не найден файл .ymt для выбранного файла .meta ({0})" />
+  <String Key="AddonTab_Name" Value="Аддон {0}" />
+  <String Key="SD_MaxTextures" Value="Нельзя иметь больше {0} текстур на drawable!" />
+  <String Key="SD_LimitReached" Value="Достигнут лимит в {0} текстур. Последняя добавленная текстура: {1}." />
+  <String Key="SD_MixedState" Value="Некоторые текстуры уже оптимизированы, а другие нет. Выберите текстуры в одинаковом состоянии." />
+  <String Key="SD_DropTexError" Value="Произошла ошибка при обработке перетащенных файлов текстур:&#x0a;&#x0a;{0}" />
+  <String Key="SD_SizeMismatch" Value="Текстура {0} не совпадает по размеру с остальными!" />
+  <String Key="SD_ReplaceFailed" Value="Не удалось заменить текстуру: {0}" />
+  <String Key="SD_ReplaceEmbeddedFailed" Value="Не удалось заменить встроенную текстуру: {0}" />
+  <String Key="SD_NothingToExport" Value="Эта встроенная текстура отсутствует, поэтому нет данных изображения для экспорта." />
+  <String Key="SD_RenameTitle" Value="Переименовать встроенную текстуру" />
+  <String Key="SD_EnterName" Value="Введите новое имя:" />
+  <String Key="DL_AddonFull" Value="Выбранный аддон не может вместить выбранные drawable." />
+  <String Key="DL_IgnoreConfirm" Value="Игнорирование предупреждений лишь скрывает индикаторы предупреждений для этого drawable. Ресурсу всё ещё может требоваться исправление, а предупреждения появятся снова, если отключить эту опцию.&#x0a;&#x0a;Игнорировать предупреждения для этого drawable?" />
+  <String Key="DL_DupFailed" Value="Не удалось дублировать drawable: {0}" />
+  <String Key="DL_ReplaceFailed" Value="Не удалось заменить drawable: {0}" />
+  <!-- 3D preview (CodeWalker CustomPedsForm) -->
+  <String Key="Pv_Initialising" Value="Инициализация" />
+  <String Key="Pv_Scanning" Value="Сканирование..." />
+  <String Key="Pv_Geometries" Value="{0} геометрий" />
+  <String Key="Pv_Status" Value="Отрисовано: {0} геом., Загружено: {1} dr, {2} tx, Видео-память: {3}, Fps: {4}" />
+  <String Key="Pv_LoadingTimecycles" Value="Загрузка таймциклов..." />
+  <String Key="Pv_TimecycleFailed" Value="Предупреждение: не удалось загрузить таймциклы" />
+  <String Key="Pv_LoadingMaterials" Value="Загрузка материалов..." />
+  <String Key="Pv_MaterialsFailed" Value="Предупреждение: не удалось загрузить материалы" />
+  <String Key="Pv_LoadingWeather" Value="Загрузка погоды..." />
+  <String Key="Pv_WeatherFailed" Value="Предупреждение: не удалось загрузить погоду" />
+  <String Key="Pv_LoadingClouds" Value="Загрузка облаков..." />
+  <String Key="Pv_CloudsWarning" Value="Предупреждение: не удалось загрузить облака" />
+  <String Key="Pv_GtaFilesCorrupted" Value="Ошибка: файлы GTA V не найдены или повреждены. 3D-предпросмотр недоступен." />
+  <String Key="Pv_KeysNotFound" Value="Ключи не найдены! Так быть не должно." />
+  <String Key="Pv_ShaderError" Value="Ошибка загрузки шейдеров!" />
+  <String Key="Pv_Error" Value="Ошибка" />
+  <String Key="Pv_TabPed" Value="Пед" />
+  <String Key="Pv_TabModels" Value="Модели" />
+  <String Key="Pv_TabTextures" Value="Текстуры" />
+  <String Key="Pv_TabOptions" Value="Опции" />
+  <String Key="Pv_TabCamera" Value="Камера" />
+  <String Key="Pv_Ped" Value="Пед:" />
+  <String Key="Pv_Custom" Value="Пользовательский:" />
+  <String Key="Pv_PolygonCount" Value="Количество полигонов: " />
+  <String Key="Pv_VertexCount" Value="Количество вершин:" />
+  <String Key="Pv_SelectedDrawable" Value="Выбранный drawable:" />
+  <String Key="Pv_Animation" Value="Анимация:" />
+  <String Key="Pv_Clip" Value="Клип:" />
+  <String Key="Pv_ClipDict" Value="Словарь клипов:" />
+  <String Key="Pv_PlaybackSpeed" Value="Скорость воспроизведения:" />
+  <String Key="Pv_EnableAnimation" Value="Включить анимацию" />
+  <String Key="Pv_EnableRootMotion" Value="Включить корневое движение" />
+  <String Key="Pv_LiveTexturePreview" Value="Предпросмотр живой текстуры" />
+  <String Key="Pv_Diffuse" Value="Диффуз" />
+  <String Key="Pv_Normal" Value="Нормаль" />
+  <String Key="Pv_Specular" Value="Спекуляр" />
+  <String Key="Pv_Enable" Value="Включить" />
+  <String Key="Pv_Disable" Value="Отключить" />
+  <String Key="Pv_OnlySelectedDrawable" Value="Только выбранный drawable" />
+  <String Key="Pv_AutoRotatePed" Value="Автовращение педа" />
+  <String Key="Pv_EnableFloor" Value="Включить пол" />
+  <String Key="Pv_Wireframe" Value="Каркасный режим" />
+  <String Key="Pv_ShowSkeletons" Value="Показывать скелеты" />
+  <String Key="Pv_Shadows" Value="Тени" />
+  <String Key="Pv_HdrRendering" Value="HDR-рендеринг" />
+  <String Key="Pv_StatusBar" Value="Строка состояния" />
+  <String Key="Pv_ErrorConsole" Value="Консоль ошибок" />
+  <String Key="Pv_TexSampler" Value="Сэмплер текстуры:" />
+  <String Key="Pv_RenderMode" Value="Режим рендеринга:" />
+  <String Key="Pv_TexCoords" Value="Координаты текстуры:" />
+  <String Key="Pv_TimeOfDay" Value="Время суток:" />
+  <String Key="Pv_ControlLightDirection" Value="Управление направлением света" />
+  <String Key="Pv_SaveAsDefault" Value="Сохранить по умолчанию" />
+  <String Key="Pv_ResetCamera" Value="Сбросить камеру" />
+  <String Key="Pv_AddPreset" Value="Добавить пресет" />
+  <String Key="Pv_Position" Value="Позиция:" />
+  <String Key="Pv_Rotation" Value="Поворот:" />
+  <String Key="Pv_Distance" Value="Дистанция:" />
+  <String Key="Pv_EmptyModelHint" Value="({0} для пустой модели)" />
+  <String Key="Pv_SelectedNode" Value="Выбрано ({0})" />
+  <String Key="Pv_SavedNode" Value="Сохранено ({0})" />
+  <String Key="Pv_LodHigh" Value="Высокая детализация" />
+  <String Key="Pv_LodMed" Value="Средняя детализация" />
+  <String Key="Pv_LodLow" Value="Низкая детализация" />
+  <String Key="Pv_LodVLow" Value="Очень низкая детализация" />
+  <String Key="Pv_NoFolderSpecified" Value="Папка не указана" />
+  <String Key="Pv_FolderDoesNotExist" Value="Папка &quot;{0}&quot; не существует" />
+  <String Key="Pv_ExeNotFound" Value="GTA5.exe не найден в папке &quot;{0}&quot;" />
+  <String Key="Pv_AnimAlreadyLoaded" Value="Анимация уже загружена: {0}" />
+  <String Key="Pv_AnimLoaded" Value="Загружена пользовательская анимация: {0}  ({1} клипов)" />
+  <String Key="Pv_InvalidAnimFile" Value="Недопустимый файл анимации: {0}" />
+  <String Key="Pv_FileLoadError" Value="Ошибка загрузки файла {0}:&#x0a;{1}" />
+</Language>

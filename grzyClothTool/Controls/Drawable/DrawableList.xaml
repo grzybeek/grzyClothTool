@@ -6,6 +6,7 @@
          xmlns:icons="clr-namespace:Material.Icons.WPF;assembly=Material.Icons.WPF"
          xmlns:models="clr-namespace:grzyClothTool.Models"
          xmlns:helpers="clr-namespace:grzyClothTool.Helpers"
+         xmlns:lex="clr-namespace:grzyClothTool.Helpers"
          xmlns:converters="clr-namespace:grzyClothTool.Converters"
          xmlns:local="clr-namespace:grzyClothTool.Controls"
          d:DataContext="{d:DesignInstance Type=models:AddonManagerDesign, IsDesignTimeCreatable=True}"
@@ -17,7 +18,7 @@
     <converters:HexColorToBrushConverter x:Key="HexColorToBrushConverter" />
 
         <ContextMenu x:Key="SingleSelectionContextMenu">
-            <MenuItem Header="Show in duplicate inspector" Click="ShowDuplicateInspector_Click" x:Name="ShowDuplicateInspectorMenuItem">
+            <MenuItem Header="{lex:Loc DL_ShowInDupInspector}" Click="ShowDuplicateInspector_Click" x:Name="ShowDuplicateInspectorMenuItem">
                 <MenuItem.Style>
                     <Style TargetType="MenuItem">
                         <Setter Property="Visibility" Value="Collapsed" />
@@ -41,10 +42,10 @@
                     </Style>
                 </Separator.Style>
             </Separator>
-            <MenuItem Header="Delete" Click="DeleteDrawable_Click" />
-            <MenuItem Header="Replace" Click="ReplaceDrawable_Click" />
-            <MenuItem Header="Duplicate to opposite gender" Click="DuplicateToOppositeGender_Click" />
-            <MenuItem Header="Move to another addon" ItemsSource="{Binding AddonManager.MoveMenuItems, RelativeSource={RelativeSource AncestorType=Window}}">
+            <MenuItem Header="{lex:Loc DL_Delete}" Click="DeleteDrawable_Click" />
+            <MenuItem Header="{lex:Loc Menu_Replace}" Click="ReplaceDrawable_Click" />
+            <MenuItem Header="{lex:Loc DL_DuplicateToOpposite}" Click="DuplicateToOppositeGender_Click" />
+            <MenuItem Header="{lex:Loc DL_MoveToAnotherAddon}" ItemsSource="{Binding AddonManager.MoveMenuItems, RelativeSource={RelativeSource AncestorType=Window}}">
                 <MenuItem.ItemContainerStyle>
                     <Style TargetType="MenuItem">
                         <Setter Property="Header" Value="{Binding Header}" />
@@ -53,20 +54,20 @@
                     </Style>
                 </MenuItem.ItemContainerStyle>
             </MenuItem>
-            <MenuItem Header="Open file location" Click="OpenFileLocation_Click" />
-            <MenuItem Header="Export as YDD" Click="ExportDrawable_Click" />
-            <MenuItem Header="Export as YDD with textures" Click="ExportDrawable_Click" Tag="YTD" />
-            <MenuItem Header="Export only textures as DDS" Click="ExportDrawable_Click" Tag="DDS" />
-            <MenuItem Header="Export only textures as PNG" Click="ExportDrawable_Click" Tag="PNG" />
+            <MenuItem Header="{lex:Loc Menu_OpenFileLocation}" Click="OpenFileLocation_Click" />
+            <MenuItem Header="{lex:Loc DL_ExportYDD}" Click="ExportDrawable_Click" />
+            <MenuItem Header="{lex:Loc DL_ExportYDDTex}" Click="ExportDrawable_Click" Tag="YTD" />
+            <MenuItem Header="{lex:Loc DL_ExportTexDDS}" Click="ExportDrawable_Click" Tag="DDS" />
+            <MenuItem Header="{lex:Loc DL_ExportTexPNG}" Click="ExportDrawable_Click" Tag="PNG" />
             <Separator />
-            <MenuItem Header="Ignore warnings"
+            <MenuItem Header="{lex:Loc DL_IgnoreWarnings}"
                       IsCheckable="True"
                       IsChecked="{Binding PlacementTarget.SelectedItem.IgnoreWarnings, RelativeSource={RelativeSource AncestorType=ContextMenu}, Mode=OneWay}"
                       Click="IgnoreWarnings_Click" />
         </ContextMenu>
         <ContextMenu x:Key="MultipleSelectionContextMenu">
-            <MenuItem Header="Delete" Click="DeleteDrawable_Click" />
-            <MenuItem Header="Move" ItemsSource="{Binding AddonManager.MoveMenuItems, RelativeSource={RelativeSource AncestorType=Window}}">
+            <MenuItem Header="{lex:Loc DL_Delete}" Click="DeleteDrawable_Click" />
+            <MenuItem Header="{lex:Loc DL_Move}" ItemsSource="{Binding AddonManager.MoveMenuItems, RelativeSource={RelativeSource AncestorType=Window}}">
                 <MenuItem.ItemContainerStyle>
                     <Style TargetType="MenuItem">
                         <Setter Property="Header" Value="{Binding Header}" />
@@ -75,10 +76,10 @@
                     </Style>
                 </MenuItem.ItemContainerStyle>
             </MenuItem>
-            <MenuItem Header="Export as YDD" Click="ExportDrawable_Click" />
-            <MenuItem Header="Export as YDD with textures" Click="ExportDrawable_Click" Tag="YTD" />
-            <MenuItem Header="Export only textures as DDS" Click="ExportDrawable_Click" Tag="DDS" />
-            <MenuItem Header="Export only textures as PNG" Click="ExportDrawable_Click" Tag="PNG" />
+            <MenuItem Header="{lex:Loc DL_ExportYDD}" Click="ExportDrawable_Click" />
+            <MenuItem Header="{lex:Loc DL_ExportYDDTex}" Click="ExportDrawable_Click" Tag="YTD" />
+            <MenuItem Header="{lex:Loc DL_ExportTexDDS}" Click="ExportDrawable_Click" Tag="DDS" />
+            <MenuItem Header="{lex:Loc DL_ExportTexPNG}" Click="ExportDrawable_Click" Tag="PNG" />
         </ContextMenu>
 
         <Style TargetType="ListBox" x:Key="ListBoxStyleWithContextMenu">
@@ -237,7 +238,7 @@
                                                Padding="4,1"
                                                Margin="0,0,2,0"
                                                Visibility="Collapsed"
-                                               ToolTip="Reserved"
+                                               ToolTip="{lex:Loc DL_Reserved}"
                                                ToolTipService.InitialShowDelay="0">
                                             <TextBlock Text="RSV" 
                                                       FontSize="8" 
@@ -252,7 +253,7 @@
                                                Padding="4,1"
                                                Margin="0,0,2,0"
                                                Visibility="Collapsed"
-                                               ToolTip="New"
+                                               ToolTip="{lex:Loc DL_New}"
                                                ToolTipService.InitialShowDelay="0">
                                             <TextBlock Text="NEW" 
                                                       FontSize="8" 
@@ -288,7 +289,7 @@
                                             Fill="#10b981"
                                             Margin="2,0,0,0"
                                             Visibility="Collapsed"
-                                            ToolTip="Selected"
+                                            ToolTip="{lex:Loc DL_Selected}"
                                             ToolTipService.InitialShowDelay="0" />
                                         </StackPanel>
                                     

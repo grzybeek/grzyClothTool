@@ -4,6 +4,7 @@ using System.Diagnostics;
 using System.Runtime.CompilerServices;
 using System.Windows;
 using System.Windows.Navigation;
+using grzyClothTool.Helpers;
 
 namespace grzyClothTool.Views
 {
@@ -146,7 +147,7 @@ namespace grzyClothTool.Views
             }
             catch
             {
-                MessageBox.Show("Failed to login");
+                MessageBox.Show(Lang.T("Acc_LoginFailed"), Lang.T("Title_Error"));
             }
         }
 

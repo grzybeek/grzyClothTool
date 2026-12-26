@@ -4,8 +4,9 @@
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     xmlns:icons="clr-namespace:Material.Icons.WPF;assembly=Material.Icons.WPF"
+    xmlns:lex="clr-namespace:grzyClothTool.Helpers"
     mc:Ignorable="d"
-    Title="Duplicate Inspector" 
+    Title="{lex:Loc DI_Title}" 
     Height="700" 
     Width="900"
     WindowStartupLocation="CenterOwner"
@@ -54,12 +55,12 @@
         </Grid.RowDefinitions>
 
         <StackPanel Grid.Row="0" Margin="0,0,0,20">
-            <TextBlock Text="Duplicate Inspector" 
+            <TextBlock Text="{lex:Loc DI_Title}" 
                       FontSize="24" 
                       FontWeight="Bold"
                       Foreground="{DynamicResource Brush900}"/>
             <TextBlock x:Name="SubtitleText"
-                      Text="Found X duplicate groups"
+                      Text="{lex:Loc DI_FoundGroups}"
                       FontSize="14"
                       Foreground="{DynamicResource Brush600}"
                       Margin="0,4,0,0"/>
@@ -115,7 +116,7 @@
                                         </StackPanel>
                                         
                                         <Button Grid.Column="2"
-                                               Content="Delete All Except First"
+                                               Content="{lex:Loc DI_DeleteAllExceptFirst}"
                                                Tag="{Binding}"
                                                Click="DeleteGroupExceptFirst_Click"
                                                Style="{StaticResource ActionButton}"
@@ -169,13 +170,13 @@
                                                     <StackPanel Grid.Column="1" 
                                                               Orientation="Horizontal"
                                                               VerticalAlignment="Center">
-                                                        <Button Content="Open"
+                                                        <Button Content="{lex:Loc Btn_Open}"
                                                                Tag="{Binding}"
                                                                Click="OpenItem_Click"
                                                                Style="{StaticResource ActionButton}"
                                                                Padding="8,4"
                                                                FontSize="10"/>
-                                                        <Button Content="Delete"
+                                                        <Button Content="{lex:Loc MsgBox_Delete}"
                                                                Tag="{Binding}"
                                                                Click="DeleteItem_Click"
                                                                Style="{StaticResource ActionButton}"
@@ -211,17 +212,17 @@
         <Grid Grid.Row="2"
               Margin="0,16,0,0">
                 <Button x:Name="DeleteAllDuplicatesButton"
-                        Content="Delete All Duplicates"
+                        Content="{lex:Loc DI_DeleteAllDuplicates}"
                         Click="DeleteAllDuplicates_Click"
                         Style="{StaticResource ActionButton}"
                         HorizontalAlignment="Left"/>
 
             <StackPanel Orientation="Horizontal" 
                         HorizontalAlignment="Right">
-                <Button Content="Refresh"
+                <Button Content="{lex:Loc Btn_Refresh}"
                         Click="Refresh_Click"
                         Style="{StaticResource ActionButton}"/>
-                <Button Content="Close"
+                <Button Content="{lex:Loc Btn_Close}"
                         Click="Close_Click"
                         Style="{StaticResource ActionButton}"
                         Margin="0"/>

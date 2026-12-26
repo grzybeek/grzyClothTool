@@ -367,7 +367,7 @@ public static class FileHelper
         }
         catch (Exception ex)
         {
-            MessageBox.Show($"An error occurred while trying to open the file location: {ex.Message}", "Error", MessageBoxButton.OK, MessageBoxImage.Error);
+            MessageBox.Show(string.Format(Lang.T("File_OpenLocError"), ex.Message), Lang.T("Title_Error"), MessageBoxButton.OK, MessageBoxImage.Error);
         }
     }
 

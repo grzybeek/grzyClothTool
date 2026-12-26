@@ -6,6 +6,7 @@
         xmlns:icons="clr-namespace:Material.Icons.WPF;assembly=Material.Icons.WPF"
         xmlns:local="clr-namespace:grzyClothTool.Views"
         xmlns:c="clr-namespace:grzyClothTool.Controls"
+        xmlns:lex="clr-namespace:grzyClothTool.Helpers"
         Background="{DynamicResource Brush50}"
         mc:Ignorable="d"
         Title="Patreon" MinHeight="320" MaxHeight="320" MinWidth="300" MaxWidth="300">
@@ -19,7 +20,7 @@
         <Grid Grid.Row="0">
             <Grid>
                 <StackPanel Orientation="Vertical" Margin="5">
-                    <TextBlock Text="Patreon information" Foreground="{DynamicResource Brush950}" Padding="5"></TextBlock>
+                    <TextBlock Text="{lex:Loc Acc_PatreonInfo}" Foreground="{DynamicResource Brush950}" Padding="5"></TextBlock>
                     <Border Visibility="{Binding IsPatreonLoggedIn, Converter={StaticResource BooleanToVisibilityConverter}}" BorderBrush="{DynamicResource Brush600}" BorderThickness="1" CornerRadius="5" Margin="5">
                         <Grid>
                             <Grid.ColumnDefinitions>
@@ -48,7 +49,7 @@
                         </Grid>
                     </Border>
 
-                    <c:CustomButton Label="LOGIN" Padding="5" Height="50" CornerRadius="5" MyBtnClickEvent="LoginPatreon_Click">
+                    <c:CustomButton Label="{lex:Loc Acc_Login}" Padding="5" Height="50" CornerRadius="5" MyBtnClickEvent="LoginPatreon_Click">
                         <c:CustomButton.Style>
                             <Style TargetType="{x:Type c:CustomButton}">
                                 <Setter Property="Visibility" Value="Collapsed"/>
@@ -60,7 +61,7 @@
                             </Style>
                         </c:CustomButton.Style>
                     </c:CustomButton>
-                    <c:CustomButton Label="LOGOUT" Padding="5" Height="50" CornerRadius="5" MyBtnClickEvent="LogoutPatreon_Click">
+                    <c:CustomButton Label="{lex:Loc Acc_Logout}" Padding="5" Height="50" CornerRadius="5" MyBtnClickEvent="LogoutPatreon_Click">
                         <c:CustomButton.Style>
                             <Style TargetType="{x:Type c:CustomButton}">
                                 <Setter Property="Visibility" Value="Visible"/>
@@ -84,7 +85,7 @@
                     Padding="5"
                     CornerRadius="5"
                     Height="50"
-                    Label="Close"
+                    Label="{lex:Loc Btn_Close}"
                     MyBtnClickEvent="CloseBtn_Click"
                 />
         </Grid>

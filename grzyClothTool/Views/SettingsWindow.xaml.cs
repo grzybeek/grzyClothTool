@@ -22,6 +22,20 @@ namespace grzyClothTool.Views
 
         public int[] TextureResolutionOptions { get; } = [128, 256, 512, 1024, 2048, 4096];
 
+        public System.Collections.Generic.IReadOnlyList<Lang.LanguageInfo> AvailableLanguages => Lang.Languages;
+
+        public Lang.LanguageInfo SelectedLanguage
+        {
+            get => Lang.Current;
+            set
+            {
+                if (value != null && !Equals(value, Lang.Current))
+                {
+                    Lang.SetLanguage(value);
+                }
+            }
+        }
+
         private string _mainProjectsFolder;
         public string MainProjectsFolder
         {

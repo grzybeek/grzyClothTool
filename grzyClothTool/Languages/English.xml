@@ -1,0 +1,469 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Language Name="English" Culture="en-US">
+  <!-- Navigation / common -->
+  <String Key="Back" Value="Back" />
+  <String Key="Settings" Value="Settings" />
+
+  <!-- Settings page: polygon limits -->
+  <String Key="Settings_PolygonLimit" Value="Drawable polygon count limit" />
+  <String Key="Settings_PolygonLimit_Hint" Value="Sets limit for drawable polygon count, if it exceeds this number it will display warning" />
+  <String Key="Settings_LodHigh" Value="High LOD" />
+  <String Key="Settings_LodMedium" Value="Medium LOD" />
+  <String Key="Settings_LodLow" Value="Low LOD" />
+
+  <!-- Settings page: texture resolution limits -->
+  <String Key="Settings_TextureLimits" Value="Texture resolution limits" />
+  <String Key="Settings_TextureLimits_Hint" Value="Sets maximum resolution for each texture type. If width or height exceeds the limit, a warning will be displayed" />
+  <String Key="Settings_TextureDiffuse" Value="Diffuse" />
+  <String Key="Settings_TextureNormal" Value="Normal" />
+  <String Key="Settings_TextureSpecular" Value="Specular" />
+
+  <!-- Settings page: drawable list grouping -->
+  <String Key="Settings_Grouping" Value="Drawable list grouping" />
+  <String Key="Settings_Grouping_Hint" Value="Controls the section headers shown in the drawable list." />
+  <String Key="Settings_Grouping_None" Value="None - one flat list, no sections" />
+  <String Key="Settings_Grouping_ByType" Value="By Type - sections for clothing or prop type" />
+  <String Key="Settings_Grouping_ByGroup" Value="By Group - sections for your custom groups" />
+  <String Key="Settings_Grouping_Both" Value="Both - custom groups first, types inside" />
+
+  <!-- Settings page: drawables per addon -->
+  <String Key="Settings_PerAddon" Value="Drawables per addon" />
+  <String Key="Settings_PerAddon_Hint" Value="Maximum number of drawables of each type kept in a single addon before a new one is created. Changing this reorganizes existing addons." />
+  <String Key="Settings_PerAddon_MaxNumber" Value="Max drawable number per addon (0-255)" />
+
+  <!-- Settings page: general -->
+  <String Key="Settings_General" Value="General settings" />
+  <String Key="Settings_MainProjectsFolder" Value="Main Projects Folder" />
+  <String Key="Settings_MainProjectsFolder_Desc" Value="Main folder where all your clothing projects are stored" />
+  <String Key="Settings_MainProjectsFolder_Title" Value="Select your Main Projects Folder" />
+  <String Key="Settings_GTAVPath" Value="Current GTAV Path" />
+  <String Key="Settings_GTAVPath_Desc" Value="GTAV path is required for 3D preview to work" />
+  <String Key="Settings_GTAVPath_Title" Value="Select your GTA V Path" />
+  <String Key="Settings_DisplayDrawablePath" Value="Display drawable path" />
+  <String Key="Settings_DisplayDrawablePath_Desc" Value="Enabled will display used path for selected drawable" />
+  <String Key="Settings_AutoDeleteFiles" Value="Delete drawable files automatically" />
+  <String Key="Settings_AutoDeleteFiles_Desc" Value="When enabled, it will automatically remove the associated files from your system when you delete a drawable from the addon" />
+  <String Key="Settings_AutoDeleteFiles_Warning" Value="WARNING: This function will modify and remove files from your PC. Any removed files cannot be recovered.&#x0a;&#x0a;Are you sure you want to enable it?" />
+  <String Key="Settings_MarkNewDrawables" Value="Mark new drawables" />
+  <String Key="Settings_MarkNewDrawables_Desc" Value="When enabled, new drawables will be marked with a yellow dot" />
+
+  <!-- Settings page: language -->
+  <String Key="Settings_Language" Value="Language" />
+  <String Key="Settings_Language_Desc" Value="Select interface language. Languages load from the Languages folder - drop a new XML file there to add one." />
+
+  <!-- ===== MainWindow ===== -->
+  <String Key="Menu_Project" Value="_Project" />
+  <String Key="Menu_BackToHome" Value="_Back to home screen" />
+  <String Key="Menu_Save" Value="_Save" />
+  <String Key="Menu_OpenAddon" Value="_Open Addon" />
+  <String Key="Menu_OpenAddonTip" Value="Open addon files (replaces current project)" />
+  <String Key="Menu_AddAddon" Value="_Add Addon" />
+  <String Key="Menu_AddAddonTip" Value="Add addon files to current project" />
+  <String Key="Menu_ImportProject" Value="_Import Project" />
+  <String Key="Menu_ExportProject" Value="_Export Project" />
+  <String Key="Menu_Settings" Value="_Settings" />
+  <String Key="Menu_View" Value="_View" />
+  <String Key="Menu_Logs" Value="_Logs" />
+  <String Key="Menu_DuplicateInspector" Value="_Duplicate Inspector" />
+  <String Key="Link_Discord" Value="Discord" />
+  <String Key="Link_SourceCode" Value="Source code" />
+  <String Key="Link_Support" Value="Support me!" />
+  <String Key="Dock_3DPreview" Value="3D Preview" />
+
+  <!-- ===== Common buttons / titles ===== -->
+  <String Key="Btn_Close" Value="Close" />
+  <String Key="Btn_Cancel" Value="Cancel" />
+  <String Key="Btn_Open" Value="Open" />
+  <String Key="Btn_Refresh" Value="Refresh" />
+  <String Key="Btn_SelectAll" Value="Select All" />
+  <String Key="Btn_SelectNone" Value="Select None" />
+  <String Key="Btn_Confirm" Value="Confirm" />
+  <String Key="Btn_Create" Value="Create" />
+  <String Key="Btn_Continue" Value="Continue" />
+  <String Key="Btn_Preview" Value="Preview" />
+  <String Key="Btn_Browse" Value="Browse..." />
+  <String Key="Title_Error" Value="Error" />
+  <String Key="Title_Info" Value="Info" />
+  <String Key="Title_Warning" Value="Warning" />
+  <String Key="Title_Success" Value="Success" />
+  <String Key="Title_ConfirmDelete" Value="Confirm Delete" />
+  <String Key="Title_ConfirmBulkDelete" Value="Confirm Bulk Delete" />
+  <String Key="Title_ConfirmDeleteAll" Value="Confirm Delete All Duplicates" />
+  <String Key="Title_SetupRequired" Value="Setup Required" />
+  <String Key="Title_ConfigRequired" Value="Configuration Required" />
+  <String Key="Title_FolderNotFound" Value="Folder Not Found" />
+  <String Key="Title_InvalidName" Value="Invalid Name" />
+  <String Key="Title_OpenSave" Value="Open Save File" />
+  <String Key="Title_SaveNotFound" Value="File Not Found" />
+  <String Key="Title_NoDrawables" Value="No Drawables Found" />
+  <String Key="Title_DeleteDrawable" Value="Delete drawable" />
+  <String Key="Title_NoProject" Value="No Project" />
+  <String Key="Title_FilesNotAccessible" Value="Files Not Accessible" />
+  <String Key="Title_DragDropError" Value="Drag &amp; Drop Error" />
+  <String Key="Title_DuplicateDetected" Value="Duplicate Drawable Detected" />
+  <String Key="Title_AddonFull" Value="Addon full" />
+  <String Key="Title_BrokenSave" Value="Broken Save File" />
+  <String Key="Title_BackupLoaded" Value="Backup Loaded" />
+  <String Key="Title_UnsavedChanges" Value="Unsaved changes" />
+  <String Key="Title_NothingToExport" Value="Nothing to export" />
+
+  <!-- ===== CustomMessageBox buttons ===== -->
+  <String Key="MsgBox_OK" Value="OK" />
+  <String Key="MsgBox_Cancel" Value="Cancel" />
+  <String Key="MsgBox_Yes" Value="Yes" />
+  <String Key="MsgBox_No" Value="No" />
+  <String Key="MsgBox_OpenFolder" Value="Open Folder" />
+  <String Key="MsgBox_Delete" Value="Delete" />
+  <String Key="MsgBox_Replace" Value="Replace" />
+  <String Key="MsgBox_Male" Value="Male" />
+  <String Key="MsgBox_Female" Value="Female" />
+
+  <!-- ===== Home ===== -->
+  <String Key="Home_StartJourney" Value="Start your journey" />
+  <String Key="Home_CreateNewProject" Value="Create new project" />
+  <String Key="Home_ImportProject" Value="Import project" />
+  <String Key="Home_OpenAddon" Value="Open addon" />
+  <String Key="Home_OpenSave" Value="Open save" />
+  <String Key="Home_RecentlyOpened" Value="Recently opened" />
+  <String Key="Home_SelfContained" Value="SELF-CONTAINED" />
+  <String Key="Home_External" Value="EXTERNAL" />
+  <String Key="Home_AddonsSuffix" Value=" addons" />
+  <String Key="Home_DrawablesSuffix" Value=" drawables" />
+  <String Key="Home_LastModified" Value="Last modified: " />
+  <String Key="Home_NoRecentProjects" Value="No recent projects" />
+  <String Key="Home_ExploreTools" Value="Explore my other tools" />
+  <String Key="Home_ClickToLearnMore" Value="Click to learn more" />
+  <String Key="Home_DidYouKnow" Value="Did you know?" />
+  <String Key="Home_LatestChanges" Value="Latest changes" />
+  <String Key="Home_VersionPrefix" Value="Version: " />
+  <String Key="Home_ViewChangelog" Value="View Full Changelog on GitHub" />
+  <String Key="Home_Supporters" Value="Supporters" />
+  <String Key="Home_ToolOptimizeDesc" Value="Optimize YDD models, reduce polygon and vertex count while maintaining visual quality." />
+  <String Key="Home_ToolTattooDesc" Value="Create and edit tattoos with preview and quick addon resource generation for FiveM." />
+  <String Key="Home_FetchPatreonsFailed" Value="Failed to fetch patreons" />
+  <String Key="Home_FetchVersionFailed" Value="Unable to fetch version" />
+  <String Key="Home_ChangelogFailed" Value="Failed to load changelog highlights" />
+
+  <!-- ===== Did you know ===== -->
+  <String Key="DYK_1" Value="You can open any existing addon and it will load all properties such as heels or hats." />
+  <String Key="DYK_2" Value="You can export an existing project when you are not finished and later import it to continue working on it." />
+  <String Key="DYK_3" Value="There is switch to enable dark theme in the settings." />
+  <String Key="DYK_4" Value="There is 'live texture' feature in 3d preview? It allows you to see how your texture looks on the model in real time, even after changes." />
+  <String Key="DYK_5" Value="You can click SHIFT + DEL to instantly delete a selected drawable, without popup." />
+  <String Key="DYK_6" Value="You can click CTRL + DEL to instantly replace a selected drawable with reserved drawable." />
+  <String Key="DYK_7" Value="You can reserve your drawables and later change it to real model." />
+  <String Key="DYK_8" Value="Supporting me with monthly patreon will speed up the development of the tool!" />
+  <String Key="DYK_9" Value="You can hover over warning icon to see what is wrong with your drawable or texture." />
+
+  <!-- ===== ProjectWindow ===== -->
+  <String Key="PW_Drawables" Value="Drawables" />
+  <String Key="PW_Search" Value="Search..." />
+  <String Key="PW_AddDrawables" Value="ADD DRAWABLES" />
+  <String Key="PW_SelectFolderAuto" Value="Select Folder (auto)" />
+  <String Key="PW_SelectFilesFemale" Value="Select Files as Female" />
+  <String Key="PW_SelectFolderFemale" Value="Select Folder as Female" />
+  <String Key="PW_SelectFilesMale" Value="Select Files as Male" />
+  <String Key="PW_SelectFolderMale" Value="Select Folder as Male" />
+  <String Key="PW_DeleteTip" Value="Delete selected drawable" />
+  <String Key="PW_3DPreview" Value="3D PREVIEW" />
+  <String Key="PW_Build" Value="BUILD" />
+
+  <!-- ===== SelectedDrawable ===== -->
+  <String Key="SD_NoDrawableSelected" Value="No drawable selected" />
+  <String Key="SD_SelectPrompt" Value="Select a drawable from the list to view and edit its properties" />
+  <String Key="SD_ReservedTitle" Value="Reserved Drawable" />
+  <String Key="SD_ReservedDesc" Value="This is a reserved drawable slot and cannot be edited." />
+  <String Key="SD_ReplaceReserved" Value="REPLACE RESERVED DRAWABLE" />
+  <String Key="SD_OptionsDisabled" Value="Options Disabled" />
+  <String Key="SD_Warning" Value="WARNING" />
+  <String Key="SD_MismatchWarning" Value="The selected drawables are not exactly the same. To edit drawable options, select the same or click button below to force override." />
+  <String Key="SD_OverrideEnabled" Value="OVERRIDE ENABLED" />
+  <String Key="SD_OverrideDisabledDesc" Value="Override cannot be enabled for drawables of different type. Select only one type of drawables" />
+  <String Key="SD_DrawableOptions" Value="Drawable Options" />
+  <String Key="SD_PreviewOptions" Value="Preview Options" />
+  <String Key="SD_Organization" Value="Organization" />
+  <String Key="SD_Audio" Value="Audio" />
+  <String Key="SD_RenderFlag" Value="RenderFlag" />
+  <String Key="SD_HasSkin" Value="Has Skin" />
+  <String Key="SD_Flags" Value="Flags" />
+  <String Key="SD_HidesHair" Value="Hides Hair" />
+  <String Key="SD_EnableHairScale" Value="Enable Hair scale" />
+  <String Key="SD_HairScale" Value="Hair scale" />
+  <String Key="SD_EnableHighHeels" Value="Enable High heels" />
+  <String Key="SD_HighHeelsAmount" Value="High heels amount" />
+  <String Key="SD_RunPreviewToEnable" Value="Run 3D Preview to enable options" />
+  <String Key="SD_KeepPreview" Value="Keep preview" />
+  <String Key="SD_Group" Value="Group" />
+  <String Key="SD_MultipleGroups" Value="(Multiple groups)" />
+  <String Key="SD_Tags" Value="Tags" />
+  <String Key="SD_DisplayName" Value="Display Name" />
+  <String Key="SD_DrawableType" Value="Drawable Type" />
+  <String Key="SD_Sex" Value="Sex" />
+  <String Key="SD_FirstPersonFile" Value="First person file" />
+  <String Key="SD_ClothPhysicsFile" Value="Cloth physics file (.yld)" />
+  <String Key="SD_Textures" Value="Textures" />
+  <String Key="SD_Embedded" Value="Embedded" />
+  <String Key="SD_TipTexWarning" Value="At least one texture has warning" />
+  <String Key="SD_TipEmbeddedWarning" Value="At least one embedded texture has warning" />
+  <String Key="SD_TipOptimized" Value="This texture will be optimized on resource build" />
+  <String Key="SD_TipNotFound" Value="Texture not found. Most likely this .ytd is empty" />
+  <String Key="SD_AddTextures" Value="ADD TEXTURES" />
+  <String Key="SD_DeleteSelected" Value="Delete Selected" />
+  <String Key="SD_Menu_Remove" Value="Remove" />
+  <String Key="Menu_Replace" Value="Replace" />
+  <String Key="Menu_OpenFileLocation" Value="Open file location" />
+  <String Key="SD_Menu_ExportYTD" Value="Export as YTD" />
+  <String Key="SD_Menu_TexDDS" Value="Export texture as DDS" />
+  <String Key="SD_Menu_TexPNG" Value="Export texture as PNG" />
+  <String Key="SD_TipReplacement" Value="This is a replacement texture" />
+  <String Key="SD_Menu_Rename" Value="Rename" />
+  <String Key="SD_Menu_ExportDDS" Value="Export as DDS" />
+  <String Key="SD_Menu_ExportPNG" Value="Export as PNG" />
+  <String Key="SD_ForceOverride" Value="Force Override" />
+  <String Key="SD_OverrideOff" Value="Override Disabled" />
+  <String Key="SD_OptimizeTexture" Value="Optimize texture" />
+  <String Key="SD_UndoOptimize" Value="Undo optimize" />
+  <String Key="SD_NotAvailable" Value="N/A" />
+  <String Key="SD_SelectedCount" Value="Selected {0} drawable(s)" />
+  <String Key="SD_ExportError" Value="Export error" />
+  <String Key="SD_ExportErrorBody" Value="An error occurred during export: {0}" />
+  <String Key="Preview_GTAIssue" Value="3D Preview unavailable (GTA V installation issue - see log)" />
+  <String Key="Preview_GPUIssue" Value="3D Preview unavailable (GPU/Graphics error - see log)" />
+  <String Key="DI_NoDuplicates" Value="No duplicates found" />
+  <String Key="PSD_Open" Value="Open" />
+  <String Key="PSD_FoundDrawablesIn" Value="Found {0} drawable(s) in {1} .meta files" />
+  <String Key="PSD_FoundDrawables" Value="Found {0} drawable(s)" />
+
+  <!-- ===== DrawableList / misc controls ===== -->
+  <String Key="DL_ShowInDupInspector" Value="Show in duplicate inspector" />
+  <String Key="DL_IgnoreWarnings" Value="Ignore warnings" />
+  <String Key="DL_Delete" Value="Delete" />
+  <String Key="DL_DuplicateToOpposite" Value="Duplicate to opposite gender" />
+  <String Key="DL_MoveToAnotherAddon" Value="Move to another addon" />
+  <String Key="DL_Move" Value="Move" />
+  <String Key="DL_ExportYDD" Value="Export as YDD" />
+  <String Key="DL_ExportYDDTex" Value="Export as YDD with textures" />
+  <String Key="DL_ExportTexDDS" Value="Export only textures as DDS" />
+  <String Key="DL_ExportTexPNG" Value="Export only textures as PNG" />
+  <String Key="DL_Reserved" Value="Reserved" />
+  <String Key="DL_New" Value="New" />
+  <String Key="DL_Selected" Value="Selected" />
+  <String Key="Btn_Add" Value="Add" />
+  <String Key="Tip_ClearGroup" Value="Clear Group" />
+  <String Key="Preview_Unavailable" Value="3D Preview unavailable - set a valid GTA V path in Settings" />
+  <String Key="Preview_DisabledErrors" Value="3D Preview disabled due to errors (see log)" />
+
+  <!-- ===== DuplicateBatchDialog ===== -->
+  <String Key="Dup_Title" Value="Duplicate Drawables Detected" />
+  <String Key="Dup_Desc" Value="The following drawables appear to be duplicates of existing items. Select which ones you want to add:" />
+  <String Key="Dup_CancelAll" Value="Cancel All" />
+
+  <!-- ===== ProjectSetupDialog ===== -->
+  <String Key="PSD_Title" Value="Project Setup" />
+  <String Key="PSD_ProjectName" Value="Project Name" />
+  <String Key="PSD_ProjectType" Value="Project Type" />
+  <String Key="PSD_SelfContained" Value="Self-contained" />
+  <String Key="PSD_SelfContainedDesc" Value="Files are copied to project folder. Project can be moved or shared easily." />
+  <String Key="PSD_External" Value="External" />
+  <String Key="PSD_ExternalDesc" Value="Files stay in original locations. Uses less disk space but not portable." />
+  <String Key="PSD_ExternalWarning" Value="Moving or deleting original files will break the project." />
+  <String Key="PSD_CreateNewTitle" Value="Create New Project" />
+  <String Key="PSD_OpenAddonTitle" Value="Open Existing Addon" />
+  <String Key="PSD_ExistsInline" Value="A project named &quot;{0}&quot; already exists. Continuing will overwrite it." />
+  <String Key="PSD_ExistsTitle" Value="Project Already Exists" />
+  <String Key="PSD_ExistsOverwrite" Value="A project named &quot;{0}&quot; already exists.&#x0a;&#x0a;Do you want to overwrite it? This cannot be undone." />
+
+  <!-- ===== BuildWindow ===== -->
+  <String Key="Build_Title" Value="grzyClothTool - Build resource" />
+  <String Key="Build_SelectType" Value="Select resource type" />
+  <String Key="Build_Singleplayer" Value="Singleplayer" />
+  <String Key="Build_ProjectName" Value="Project name" />
+  <String Key="Build_OutputFolder" Value="Output folder" />
+  <String Key="Build_SeparateAddons" Value="Build addons as separate resources" />
+  <String Key="Build_Button" Value="Build resource" />
+  <String Key="Build_PathError" Value="Build path could not be determined. Please check your project settings." />
+  <String Key="Build_NoDrawables" Value="No drawables found. Add drawables to be able to build resource." />
+  <String Key="Build_FillFields" Value="Please fill in all fields. Make sure a project is loaded." />
+  <String Key="Build_Done" Value="Build done, elapsed time: {0}" />
+  <String Key="Build_DoneTitle" Value="Build done" />
+  <String Key="Build_Failed" Value="Build failed:&#x0a;&#x0a;{0}" />
+  <String Key="Build_NameEmpty" Value="Project name cannot be empty" />
+  <String Key="Build_NameMinLen" Value="Project name must be at least 3 characters long" />
+  <String Key="Build_NameMaxLen" Value="Project name cannot be longer than 50 characters" />
+  <String Key="Build_NameChars" Value="Project name can only contain lowercase letters, numbers, and underscores" />
+
+  <!-- ===== OptimizeWindow ===== -->
+  <String Key="Opt_Title" Value="Optimize textures" />
+  <String Key="Opt_CurrentTexture" Value="Current texture" />
+  <String Key="Opt_OutputTexture" Value="Output texture" />
+  <String Key="Opt_Name" Value="Name: " />
+  <String Key="Opt_Compression" Value="Compression: " />
+  <String Key="Opt_Width" Value="Width: " />
+  <String Key="Opt_Height" Value="Height: " />
+  <String Key="Opt_Mipmaps" Value="Mipmap amount: " />
+  <String Key="Opt_DownscaleSize" Value="Downscale texture size" />
+  <String Key="Opt_SelectSize" Value="Select texture size" />
+  <String Key="Opt_ChangeCompression" Value="Change texture compression" />
+  <String Key="Opt_SelectCompression" Value="Select compression" />
+  <String Key="Opt_QualityNote" Value="Changing texture size here will make quality worse. To preserve texture quality this should be done with 3d programs and texture baking." />
+  <String Key="Btn_Optimize" Value="Optimize" />
+  <String Key="Opt_NoOptions" Value="No optimization options selected" />
+
+  <!-- ===== DrawableImportResolveWindow ===== -->
+  <String Key="DIR_Title" Value="Resolve drawable import" />
+  <String Key="DIR_ShowResolved" Value="Show resolved" />
+  <String Key="DIR_Gender" Value="Gender" />
+  <String Key="DIR_ApplyGender" Value="Apply gender" />
+  <String Key="DIR_AssetType" Value="Asset type" />
+  <String Key="DIR_DrawableType" Value="Drawable type" />
+  <String Key="DIR_ApplyProperties" Value="Apply properties" />
+
+  <!-- ===== DuplicateInspectorWindow ===== -->
+  <String Key="DI_Title" Value="Duplicate Inspector" />
+  <String Key="DI_FoundGroups" Value="Found {0} duplicate groups" />
+  <String Key="DI_DeleteAllExceptFirst" Value="Delete All Except First" />
+  <String Key="DI_DeleteAllDuplicates" Value="Delete All Duplicates" />
+  <String Key="DI_ConfirmDelete" Value="Are you sure you want to delete '{0}'?" />
+  <String Key="DI_ConfirmBulk" Value="This will delete {0} duplicate items from this group, keeping only the first one.&#x0a;&#x0a;Are you sure?" />
+  <String Key="DI_ConfirmDeleteAll" Value="This will delete {0} duplicate items across {1} duplicate groups, keeping the first item in each group.&#x0a;&#x0a;Are you sure?" />
+  <String Key="DI_AllResolved" Value="All duplicates have been resolved!" />
+  <String Key="DI_DeletedResolved" Value="Deleted {0} duplicate items!&#x0a;&#x0a;All duplicates have been resolved!" />
+  <String Key="DI_DeletedOneResolved" Value="Deleted 1 duplicate item!&#x0a;&#x0a;All duplicates have been resolved!" />
+  <String Key="DI_Deleted" Value="Deleted {0} duplicate items!" />
+  <String Key="DI_DeletedOne" Value="Deleted 1 duplicate item!" />
+
+  <!-- ===== FirstRunSetupWindow ===== -->
+  <String Key="FR_Title" Value="Welcome to grzyClothTool - First Time Setup" />
+  <String Key="FR_Welcome" Value="Welcome to grzyClothTool!" />
+  <String Key="FR_FirstTimeSetup" Value="First Time Setup" />
+  <String Key="FR_SelectMainFolder" Value="Select Main Projects Folder" />
+  <String Key="FR_MainFolderDesc" Value="Choose a MAIN folder where ALL self-contained projects will be stored." />
+  <String Key="FR_Example" Value="Example: " />
+  <String Key="FR_SelectFolderFirst" Value="Please select a main folder before continuing." />
+  <String Key="FR_NoRootDrive" Value="You cannot use a root drive (e.g., C:\) as the main folder. Please select or create a subfolder." />
+  <String Key="FR_AccessDenied" Value="Access denied. Please select a folder where you have write permissions." />
+  <String Key="FR_QuitConfirm" Value="You must select a main folder to continue using the application.&#x0a;&#x0a;This will close the application. Are you sure?" />
+
+  <!-- ===== Log / Accounts / Splash ===== -->
+  <String Key="Log_Title" Value="Logs" />
+  <String Key="Log_Timestamp" Value="Timestamp" />
+  <String Key="Log_Message" Value="Message" />
+  <String Key="Acc_PatreonInfo" Value="Patreon information" />
+  <String Key="Acc_Login" Value="LOGIN" />
+  <String Key="Acc_Logout" Value="LOGOUT" />
+  <String Key="Acc_LoginFailed" Value="Failed to login" />
+  <String Key="Splash_Loading" Value="Loading..." />
+
+  <!-- ===== Popups (SaveHelper / FileHelper / Home / MainWindow / ProjectWindow / AddonManager / SelectedDrawable / DrawableList) ===== -->
+  <String Key="Save_UnsavedConfirm" Value="You have unsaved changes. Do you want to continue with this action?" />
+  <String Key="Save_BrokenFile" Value="This save file could not be loaded and is probably broken.&#x0a;&#x0a;Save file:&#x0a;{0}&#x0a;&#x0a;Error:&#x0a;{1}&#x0a;&#x0a;Found {2} backup save(s). The newest backup was created on {3}.&#x0a;&#x0a;Do you want to load the newest working backup instead?" />
+  <String Key="Save_BackupLoaded" Value="Loaded backup save:&#x0a;{0}" />
+  <String Key="File_OpenLocError" Value="An error occurred while trying to open the file location: {0}" />
+  <String Key="Home_ConfigureFolder" Value="Please configure the main projects folder in settings first." />
+  <String Key="Home_FolderMissing" Value="Main projects folder does not exist: {0}&#x0a;&#x0a;Please update it in settings." />
+  <String Key="Home_InvalidName" Value="Project name contains invalid characters. Please choose a different name." />
+  <String Key="Home_SaveGone" Value="This save file no longer exists." />
+  <String Key="MW_SelectMeta" Value="Select .meta file(s)" />
+  <String Key="MW_SelectMetaAdd" Value="Select .meta file(s) to add" />
+  <String Key="MW_ImportTitle" Value="Import project" />
+  <String Key="MW_ExportTitle" Value="Export project" />
+  <String Key="MW_NoMeta" Value="No valid .meta files were selected." />
+  <String Key="MW_NoYdd" Value="No drawable files (.ydd) were found for the selected .meta file(s).&#x0a;&#x0a;Please make sure the .ydd files are in the same directory or subdirectories as the .meta file." />
+  <String Key="PW_NoSelection" Value="No drawable(s) selected" />
+  <String Key="PW_DeleteOne" Value="Are you sure you want to delete this drawable? ({0})" />
+  <String Key="PW_DeleteMany" Value="Are you sure you want to delete these {0} selected drawables?" />
+  <String Key="PW_DeleteNumbersNote" Value="&#x0a;This will CHANGE NUMBERS of everything after this drawable!&#x0a;&#x0a;Do you want to replace with reserved slot instead?" />
+  <String Key="PW_NoProject" Value="No project is currently loaded. Please create or open a project first." />
+  <String Key="PW_DropError" Value="An error occurred while processing dropped files:&#x0a;&#x0a;{0}" />
+  <String Key="AM_DuplicatePopup" Value="A duplicate drawable has been detected!&#x0a;&#x0a;The drawable you're trying to add appears to be identical to:&#x0a;{0}&#x0a;&#x0a;This new drawable will be added but marked as a duplicate.&#x0a;&#x0a;Do you want to continue?" />
+  <String Key="AM_NoYddMeta" Value="No .ydd files found for selected .meta file ({0})" />
+  <String Key="AM_NoYmtMeta" Value="No .ymt file found for selected .meta file ({0})" />
+  <String Key="AddonTab_Name" Value="Addon {0}" />
+  <String Key="SD_MaxTextures" Value="You can't have more than {0} textures per drawable!" />
+  <String Key="SD_LimitReached" Value="Reached the limit of {0} textures. Last added texture: {1}." />
+  <String Key="SD_MixedState" Value="Some textures are already optimized while others are not. Please select textures with the same state." />
+  <String Key="SD_DropTexError" Value="An error occurred while processing dropped texture files:&#x0a;&#x0a;{0}" />
+  <String Key="SD_SizeMismatch" Value="Texture {0} does not have the same size as the others!" />
+  <String Key="SD_ReplaceFailed" Value="Failed to replace texture: {0}" />
+  <String Key="SD_ReplaceEmbeddedFailed" Value="Failed to replace embedded texture: {0}" />
+  <String Key="SD_NothingToExport" Value="This embedded texture is missing, so there is no image data to export." />
+  <String Key="SD_RenameTitle" Value="Rename Embedded Texture" />
+  <String Key="SD_EnterName" Value="Enter new name:" />
+  <String Key="DL_AddonFull" Value="The selected addon cannot fit the selected drawables." />
+  <String Key="DL_IgnoreConfirm" Value="Ignoring warnings only hides warning indicators for this drawable. The asset may still need fixing, and warnings will show again if you disable this option.&#x0a;&#x0a;Do you want to ignore warnings for this drawable?" />
+  <String Key="DL_DupFailed" Value="Failed to duplicate drawable: {0}" />
+  <String Key="DL_ReplaceFailed" Value="Failed to replace drawable: {0}" />
+  <!-- 3D preview (CodeWalker CustomPedsForm) -->
+  <String Key="Pv_Initialising" Value="Initialising" />
+  <String Key="Pv_Scanning" Value="Scanning..." />
+  <String Key="Pv_Geometries" Value="{0} geometries" />
+  <String Key="Pv_Status" Value="Drawn: {0} geom, Loaded: {1} dr, {2} tx, Vram: {3}, Fps: {4}" />
+  <String Key="Pv_LoadingTimecycles" Value="Loading timecycles..." />
+  <String Key="Pv_TimecycleFailed" Value="Warning: Timecycle loading failed" />
+  <String Key="Pv_LoadingMaterials" Value="Loading materials..." />
+  <String Key="Pv_MaterialsFailed" Value="Warning: Materials loading failed" />
+  <String Key="Pv_LoadingWeather" Value="Loading weather..." />
+  <String Key="Pv_WeatherFailed" Value="Warning: Weather loading failed" />
+  <String Key="Pv_LoadingClouds" Value="Loading clouds..." />
+  <String Key="Pv_CloudsWarning" Value="Warning: Clouds loading failed" />
+  <String Key="Pv_GtaFilesCorrupted" Value="Error: GTA V files not found or corrupted. 3D Preview unavailable." />
+  <String Key="Pv_KeysNotFound" Value="Keys not found! This shouldn't happen." />
+  <String Key="Pv_ShaderError" Value="Error loading shaders!" />
+  <String Key="Pv_Error" Value="Error" />
+  <String Key="Pv_TabPed" Value="Ped" />
+  <String Key="Pv_TabModels" Value="Models" />
+  <String Key="Pv_TabTextures" Value="Textures" />
+  <String Key="Pv_TabOptions" Value="Options" />
+  <String Key="Pv_TabCamera" Value="Camera" />
+  <String Key="Pv_Ped" Value="Ped:" />
+  <String Key="Pv_Custom" Value="Custom:" />
+  <String Key="Pv_PolygonCount" Value="Polygon count: " />
+  <String Key="Pv_VertexCount" Value="Vertex count:" />
+  <String Key="Pv_SelectedDrawable" Value="Selected drawable:" />
+  <String Key="Pv_Animation" Value="Animation:" />
+  <String Key="Pv_Clip" Value="Clip:" />
+  <String Key="Pv_ClipDict" Value="Clip Dict:" />
+  <String Key="Pv_PlaybackSpeed" Value="Playback speed:" />
+  <String Key="Pv_EnableAnimation" Value="Enable animation" />
+  <String Key="Pv_EnableRootMotion" Value="Enable root motion" />
+  <String Key="Pv_LiveTexturePreview" Value="Live texture preview" />
+  <String Key="Pv_Diffuse" Value="Diffuse" />
+  <String Key="Pv_Normal" Value="Normal" />
+  <String Key="Pv_Specular" Value="Specular" />
+  <String Key="Pv_Enable" Value="Enable" />
+  <String Key="Pv_Disable" Value="Disable" />
+  <String Key="Pv_OnlySelectedDrawable" Value="Only Selected Drawable" />
+  <String Key="Pv_AutoRotatePed" Value="Auto rotate Ped" />
+  <String Key="Pv_EnableFloor" Value="Enable floor" />
+  <String Key="Pv_Wireframe" Value="Wireframe" />
+  <String Key="Pv_ShowSkeletons" Value="Show Skeletons" />
+  <String Key="Pv_Shadows" Value="Shadows" />
+  <String Key="Pv_HdrRendering" Value="HDR rendering" />
+  <String Key="Pv_StatusBar" Value="Status bar" />
+  <String Key="Pv_ErrorConsole" Value="Error console" />
+  <String Key="Pv_TexSampler" Value="Tex sampler:" />
+  <String Key="Pv_RenderMode" Value="Render mode:" />
+  <String Key="Pv_TexCoords" Value="Tex coords:" />
+  <String Key="Pv_TimeOfDay" Value="Time of day:" />
+  <String Key="Pv_ControlLightDirection" Value="Control light direction" />
+  <String Key="Pv_SaveAsDefault" Value="Save as default" />
+  <String Key="Pv_ResetCamera" Value="Reset Camera" />
+  <String Key="Pv_AddPreset" Value="Add preset" />
+  <String Key="Pv_Position" Value="Position:" />
+  <String Key="Pv_Rotation" Value="Rotation:" />
+  <String Key="Pv_Distance" Value="Distance:" />
+  <String Key="Pv_EmptyModelHint" Value="({0} for empty model)" />
+  <String Key="Pv_SelectedNode" Value="Selected ({0})" />
+  <String Key="Pv_SavedNode" Value="Saved ({0})" />
+  <String Key="Pv_LodHigh" Value="High Detail" />
+  <String Key="Pv_LodMed" Value="Medium Detail" />
+  <String Key="Pv_LodLow" Value="Low Detail" />
+  <String Key="Pv_LodVLow" Value="Very Low Detail" />
+  <String Key="Pv_NoFolderSpecified" Value="No folder specified" />
+  <String Key="Pv_FolderDoesNotExist" Value="Folder &quot;{0}&quot; does not exist" />
+  <String Key="Pv_ExeNotFound" Value="GTA5.exe not found in folder &quot;{0}&quot;" />
+  <String Key="Pv_AnimAlreadyLoaded" Value="Animation already loaded: {0}" />
+  <String Key="Pv_AnimLoaded" Value="Loaded custom animation: {0}  ({1} clips)" />
+  <String Key="Pv_InvalidAnimFile" Value="Invalid animation file: {0}" />
+  <String Key="Pv_FileLoadError" Value="Error loading file {0}:&#x0a;{1}" />
+</Language>

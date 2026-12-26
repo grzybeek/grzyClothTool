@@ -1,0 +1,469 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Language Name="繁體中文" Culture="zh-TW">
+  <!-- Navigation / common -->
+  <String Key="Back" Value="返回" />
+  <String Key="Settings" Value="設定" />
+
+  <!-- Settings page: polygon limits -->
+  <String Key="Settings_PolygonLimit" Value="Drawable 多邊形數量限制" />
+  <String Key="Settings_PolygonLimit_Hint" Value="設定 Drawable 多邊形數量上限，超過該數值時將顯示警告" />
+  <String Key="Settings_LodHigh" Value="高精度 LOD" />
+  <String Key="Settings_LodMedium" Value="中精度 LOD" />
+  <String Key="Settings_LodLow" Value="低精度 LOD" />
+
+  <!-- Settings page: texture resolution limits -->
+  <String Key="Settings_TextureLimits" Value="貼圖解析度限制" />
+  <String Key="Settings_TextureLimits_Hint" Value="設定每種貼圖類型的最大解析度。當寬度或高度超過限制時將顯示警告" />
+  <String Key="Settings_TextureDiffuse" Value="漫反射貼圖" />
+  <String Key="Settings_TextureNormal" Value="法線貼圖" />
+  <String Key="Settings_TextureSpecular" Value="高光貼圖" />
+
+  <!-- Settings page: drawable list grouping -->
+  <String Key="Settings_Grouping" Value="Drawable 清單分組" />
+  <String Key="Settings_Grouping_Hint" Value="控制 Drawable 清單中顯示的分組標題。" />
+  <String Key="Settings_Grouping_None" Value="無 - 單一平鋪清單，不分組" />
+  <String Key="Settings_Grouping_ByType" Value="按類型 - 按服裝或道具類型分組" />
+  <String Key="Settings_Grouping_ByGroup" Value="按分組 - 按你的自訂分組" />
+  <String Key="Settings_Grouping_Both" Value="兩者 - 自訂分組在前，組內再按類型" />
+
+  <!-- Settings page: drawables per addon -->
+  <String Key="Settings_PerAddon" Value="每個 Addon 的 Drawable 數量" />
+  <String Key="Settings_PerAddon_Hint" Value="單個 Addon 中每種類型保留的 Drawable 數量上限，超過後將建立新的 Addon。變更此項會重新整理現有 Addon。" />
+  <String Key="Settings_PerAddon_MaxNumber" Value="每個 Addon 的 Drawable 數量上限 (0-255)" />
+
+  <!-- Settings page: general -->
+  <String Key="Settings_General" Value="一般設定" />
+  <String Key="Settings_MainProjectsFolder" Value="主專案資料夾" />
+  <String Key="Settings_MainProjectsFolder_Desc" Value="存放所有服裝專案的主資料夾" />
+  <String Key="Settings_MainProjectsFolder_Title" Value="選擇你的主專案資料夾" />
+  <String Key="Settings_GTAVPath" Value="目前 GTA5 路徑" />
+  <String Key="Settings_GTAVPath_Desc" Value="使用 3D 預覽功能需要先設定 GTA5 路徑" />
+  <String Key="Settings_GTAVPath_Title" Value="選擇你的 GTA5 路徑" />
+  <String Key="Settings_DisplayDrawablePath" Value="顯示 Drawable 路徑" />
+  <String Key="Settings_DisplayDrawablePath_Desc" Value="啟用後將顯示所選 Drawable 的使用路徑" />
+  <String Key="Settings_AutoDeleteFiles" Value="自動刪除 Drawable 檔案" />
+  <String Key="Settings_AutoDeleteFiles_Desc" Value="啟用後，從 Addon 中刪除 Drawable 時會自動刪除系統中關聯的檔案" />
+  <String Key="Settings_AutoDeleteFiles_Warning" Value="警告：此功能將修改並刪除你電腦上的檔案。被刪除的檔案無法復原。&#x0a;&#x0a;確定要啟用嗎？" />
+  <String Key="Settings_MarkNewDrawables" Value="標記新 Drawable" />
+  <String Key="Settings_MarkNewDrawables_Desc" Value="啟用後，新加入的 Drawable 會用黃點標記" />
+
+  <!-- Settings page: language -->
+  <String Key="Settings_Language" Value="語言" />
+  <String Key="Settings_Language_Desc" Value="選擇介面語言。語言檔從 Languages 資料夾載入 - 放入新的 XML 檔案即可新增語言。" />
+
+  <!-- ===== MainWindow ===== -->
+  <String Key="Menu_Project" Value="專案(_P)" />
+  <String Key="Menu_BackToHome" Value="返回首頁(_B)" />
+  <String Key="Menu_Save" Value="儲存(_S)" />
+  <String Key="Menu_OpenAddon" Value="開啟 Addon(_O)" />
+  <String Key="Menu_OpenAddonTip" Value="開啟 addon 檔案（將取代目前專案）" />
+  <String Key="Menu_AddAddon" Value="新增 Addon(_A)" />
+  <String Key="Menu_AddAddonTip" Value="將 addon 檔案加入目前專案" />
+  <String Key="Menu_ImportProject" Value="匯入專案(_I)" />
+  <String Key="Menu_ExportProject" Value="匯出專案(_E)" />
+  <String Key="Menu_Settings" Value="設定(_S)" />
+  <String Key="Menu_View" Value="檢視(_V)" />
+  <String Key="Menu_Logs" Value="日誌(_L)" />
+  <String Key="Menu_DuplicateInspector" Value="重複檢查器(_D)" />
+  <String Key="Link_Discord" Value="Discord" />
+  <String Key="Link_SourceCode" Value="原始碼" />
+  <String Key="Link_Support" Value="支持作者！" />
+  <String Key="Dock_3DPreview" Value="3D 預覽" />
+
+  <!-- ===== Common buttons / titles ===== -->
+  <String Key="Btn_Close" Value="關閉" />
+  <String Key="Btn_Cancel" Value="取消" />
+  <String Key="Btn_Open" Value="開啟" />
+  <String Key="Btn_Refresh" Value="重新整理" />
+  <String Key="Btn_SelectAll" Value="全選" />
+  <String Key="Btn_SelectNone" Value="全不選" />
+  <String Key="Btn_Confirm" Value="確認" />
+  <String Key="Btn_Create" Value="建立" />
+  <String Key="Btn_Continue" Value="繼續" />
+  <String Key="Btn_Preview" Value="預覽" />
+  <String Key="Btn_Browse" Value="瀏覽..." />
+  <String Key="Title_Error" Value="錯誤" />
+  <String Key="Title_Info" Value="資訊" />
+  <String Key="Title_Warning" Value="警告" />
+  <String Key="Title_Success" Value="成功" />
+  <String Key="Title_ConfirmDelete" Value="確認刪除" />
+  <String Key="Title_ConfirmBulkDelete" Value="確認批次刪除" />
+  <String Key="Title_ConfirmDeleteAll" Value="確認刪除全部重複項" />
+  <String Key="Title_SetupRequired" Value="需要完成設定" />
+  <String Key="Title_ConfigRequired" Value="需要先設定" />
+  <String Key="Title_FolderNotFound" Value="找不到資料夾" />
+  <String Key="Title_InvalidName" Value="名稱無效" />
+  <String Key="Title_OpenSave" Value="開啟存檔檔案" />
+  <String Key="Title_SaveNotFound" Value="找不到檔案" />
+  <String Key="Title_NoDrawables" Value="找不到 Drawable" />
+  <String Key="Title_DeleteDrawable" Value="刪除 Drawable" />
+  <String Key="Title_NoProject" Value="無專案" />
+  <String Key="Title_FilesNotAccessible" Value="檔案無法存取" />
+  <String Key="Title_DragDropError" Value="拖放錯誤" />
+  <String Key="Title_DuplicateDetected" Value="偵測到重複 Drawable" />
+  <String Key="Title_AddonFull" Value="Addon 已滿" />
+  <String Key="Title_BrokenSave" Value="存檔損壞" />
+  <String Key="Title_BackupLoaded" Value="已載入備份" />
+  <String Key="Title_UnsavedChanges" Value="未儲存的變更" />
+  <String Key="Title_NothingToExport" Value="無可匯出內容" />
+
+  <!-- ===== CustomMessageBox buttons ===== -->
+  <String Key="MsgBox_OK" Value="確定" />
+  <String Key="MsgBox_Cancel" Value="取消" />
+  <String Key="MsgBox_Yes" Value="是" />
+  <String Key="MsgBox_No" Value="否" />
+  <String Key="MsgBox_OpenFolder" Value="開啟資料夾" />
+  <String Key="MsgBox_Delete" Value="刪除" />
+  <String Key="MsgBox_Replace" Value="取代" />
+  <String Key="MsgBox_Male" Value="男性" />
+  <String Key="MsgBox_Female" Value="女性" />
+
+  <!-- ===== Home ===== -->
+  <String Key="Home_StartJourney" Value="開始你的創作之旅" />
+  <String Key="Home_CreateNewProject" Value="建立新專案" />
+  <String Key="Home_ImportProject" Value="匯入專案" />
+  <String Key="Home_OpenAddon" Value="開啟 Addon" />
+  <String Key="Home_OpenSave" Value="開啟存檔" />
+  <String Key="Home_RecentlyOpened" Value="最近開啟" />
+  <String Key="Home_SelfContained" Value="獨立模式" />
+  <String Key="Home_External" Value="外部參考" />
+  <String Key="Home_AddonsSuffix" Value=" 個 Addon" />
+  <String Key="Home_DrawablesSuffix" Value=" 個 Drawable" />
+  <String Key="Home_LastModified" Value="最後修改：" />
+  <String Key="Home_NoRecentProjects" Value="尚無最近專案" />
+  <String Key="Home_ExploreTools" Value="探索我的其他工具" />
+  <String Key="Home_ClickToLearnMore" Value="點擊了解更多" />
+  <String Key="Home_DidYouKnow" Value="你知道嗎？" />
+  <String Key="Home_LatestChanges" Value="最新更新" />
+  <String Key="Home_VersionPrefix" Value="版本：" />
+  <String Key="Home_ViewChangelog" Value="在 GitHub 檢視完整更新日誌" />
+  <String Key="Home_Supporters" Value="贊助者" />
+  <String Key="Home_ToolOptimizeDesc" Value="最佳化 YDD 模型，在維持視覺品質的同時減少多邊形與頂點數量。" />
+  <String Key="Home_ToolTattooDesc" Value="建立與編輯紋身，支援預覽，並可快速產生 FiveM 的 addon 資源。" />
+  <String Key="Home_FetchPatreonsFailed" Value="取得贊助者名單失敗" />
+  <String Key="Home_FetchVersionFailed" Value="無法取得版本資訊" />
+  <String Key="Home_ChangelogFailed" Value="載入更新摘要失敗" />
+
+  <!-- ===== Did you know ===== -->
+  <String Key="DYK_1" Value="你可以開啟任何現有 addon，它會自動載入所有屬性，例如高跟鞋或帽子。" />
+  <String Key="DYK_2" Value="專案還沒完成時可以先匯出，之後再匯入繼續製作。" />
+  <String Key="DYK_3" Value="設定裡有深色主題的開關。" />
+  <String Key="DYK_4" Value="3D 預覽裡有「即時貼圖」功能？可以即時查看貼圖在模型上的效果，修改後立刻更新。" />
+  <String Key="DYK_5" Value="按 SHIFT + DEL 可以不需彈出視窗直接刪除選取的 Drawable。" />
+  <String Key="DYK_6" Value="按 CTRL + DEL 可以把選取的 Drawable 瞬間取代為保留位。" />
+  <String Key="DYK_7" Value="你可以先保留 Drawable 佔位，之後再換成真實模型。" />
+  <String Key="DYK_8" Value="透過 Patreon 按月贊助我，可以加快工具的開發進度！" />
+  <String Key="DYK_9" Value="把滑鼠游標停在警告圖示上，可以查看 Drawable 或貼圖出了什麼問題。" />
+
+  <!-- ===== ProjectWindow ===== -->
+  <String Key="PW_Drawables" Value="Drawable 清單" />
+  <String Key="PW_Search" Value="搜尋..." />
+  <String Key="PW_AddDrawables" Value="新增 DRAWABLE" />
+  <String Key="PW_SelectFolderAuto" Value="選擇資料夾（自動）" />
+  <String Key="PW_SelectFilesFemale" Value="選擇檔案（女性）" />
+  <String Key="PW_SelectFolderFemale" Value="選擇資料夾（女性）" />
+  <String Key="PW_SelectFilesMale" Value="選擇檔案（男性）" />
+  <String Key="PW_SelectFolderMale" Value="選擇資料夾（男性）" />
+  <String Key="PW_DeleteTip" Value="刪除選取的 Drawable" />
+  <String Key="PW_3DPreview" Value="3D 預覽" />
+  <String Key="PW_Build" Value="建置資源" />
+
+  <!-- ===== SelectedDrawable ===== -->
+  <String Key="SD_NoDrawableSelected" Value="未選取 Drawable" />
+  <String Key="SD_SelectPrompt" Value="從清單中選取一個 Drawable 以檢視和編輯其屬性" />
+  <String Key="SD_ReservedTitle" Value="保留位 Drawable" />
+  <String Key="SD_ReservedDesc" Value="這是一個保留佔位的 Drawable，無法編輯。" />
+  <String Key="SD_ReplaceReserved" Value="取代保留位 DRAWABLE" />
+  <String Key="SD_OptionsDisabled" Value="選項已停用" />
+  <String Key="SD_Warning" Value="警告" />
+  <String Key="SD_MismatchWarning" Value="選取的 Drawable 不完全相同。要編輯 Drawable 選項，請選取相同的項目，或點擊下方按鈕強制覆蓋。" />
+  <String Key="SD_OverrideEnabled" Value="覆蓋已啟用" />
+  <String Key="SD_OverrideDisabledDesc" Value="不同類型的 Drawable 無法啟用覆蓋。請只選取同一種類型的 Drawable" />
+  <String Key="SD_DrawableOptions" Value="Drawable 選項" />
+  <String Key="SD_PreviewOptions" Value="預覽選項" />
+  <String Key="SD_Organization" Value="整理" />
+  <String Key="SD_Audio" Value="音效" />
+  <String Key="SD_RenderFlag" Value="渲染旗標" />
+  <String Key="SD_HasSkin" Value="有皮膚" />
+  <String Key="SD_Flags" Value="旗標" />
+  <String Key="SD_HidesHair" Value="隱藏頭髮" />
+  <String Key="SD_EnableHairScale" Value="啟用頭髮縮放" />
+  <String Key="SD_HairScale" Value="頭髮縮放" />
+  <String Key="SD_EnableHighHeels" Value="啟用高跟鞋" />
+  <String Key="SD_HighHeelsAmount" Value="高跟鞋高度" />
+  <String Key="SD_RunPreviewToEnable" Value="執行 3D 預覽後才能啟用這些選項" />
+  <String Key="SD_KeepPreview" Value="保留預覽" />
+  <String Key="SD_Group" Value="分組" />
+  <String Key="SD_MultipleGroups" Value="（多個分組）" />
+  <String Key="SD_Tags" Value="標籤" />
+  <String Key="SD_DisplayName" Value="顯示名稱" />
+  <String Key="SD_DrawableType" Value="Drawable 類型" />
+  <String Key="SD_Sex" Value="性別" />
+  <String Key="SD_FirstPersonFile" Value="第一人稱檔案" />
+  <String Key="SD_ClothPhysicsFile" Value="布料物理檔案 (.yld)" />
+  <String Key="SD_Textures" Value="貼圖" />
+  <String Key="SD_Embedded" Value="內嵌" />
+  <String Key="SD_TipTexWarning" Value="至少有一張貼圖存在警告" />
+  <String Key="SD_TipEmbeddedWarning" Value="至少有一張內嵌貼圖存在警告" />
+  <String Key="SD_TipOptimized" Value="此貼圖將在建置資源時被最佳化" />
+  <String Key="SD_TipNotFound" Value="找不到貼圖。該 .ytd 很可能是空的" />
+  <String Key="SD_AddTextures" Value="新增貼圖" />
+  <String Key="SD_DeleteSelected" Value="刪除選取項目" />
+  <String Key="SD_Menu_Remove" Value="移除" />
+  <String Key="Menu_Replace" Value="取代" />
+  <String Key="Menu_OpenFileLocation" Value="開啟檔案位置" />
+  <String Key="SD_Menu_ExportYTD" Value="匯出為 YTD" />
+  <String Key="SD_Menu_TexDDS" Value="匯出貼圖為 DDS" />
+  <String Key="SD_Menu_TexPNG" Value="匯出貼圖為 PNG" />
+  <String Key="SD_TipReplacement" Value="這是一張取代用的貼圖" />
+  <String Key="SD_Menu_Rename" Value="重新命名" />
+  <String Key="SD_Menu_ExportDDS" Value="匯出為 DDS" />
+  <String Key="SD_Menu_ExportPNG" Value="匯出為 PNG" />
+  <String Key="SD_ForceOverride" Value="強制覆蓋" />
+  <String Key="SD_OverrideOff" Value="覆蓋已停用" />
+  <String Key="SD_OptimizeTexture" Value="最佳化貼圖" />
+  <String Key="SD_UndoOptimize" Value="復原最佳化" />
+  <String Key="SD_NotAvailable" Value="無" />
+  <String Key="SD_SelectedCount" Value="已選取 {0} 個 Drawable" />
+  <String Key="SD_ExportError" Value="匯出錯誤" />
+  <String Key="SD_ExportErrorBody" Value="匯出時發生錯誤：{0}" />
+  <String Key="Preview_GTAIssue" Value="3D 預覽無法使用（GTA5 安裝問題 - 請查看日誌）" />
+  <String Key="Preview_GPUIssue" Value="3D 預覽無法使用（GPU/顯示卡錯誤 - 請查看日誌）" />
+  <String Key="DI_NoDuplicates" Value="未發現重複項" />
+  <String Key="PSD_Open" Value="開啟" />
+  <String Key="PSD_FoundDrawablesIn" Value="在 {1} 個 .meta 檔案中找到 {0} 個 Drawable" />
+  <String Key="PSD_FoundDrawables" Value="找到 {0} 個 Drawable" />
+
+  <!-- ===== DrawableList / misc controls ===== -->
+  <String Key="DL_ShowInDupInspector" Value="在重複檢查器中顯示" />
+  <String Key="DL_IgnoreWarnings" Value="忽略警告" />
+  <String Key="DL_Delete" Value="刪除" />
+  <String Key="DL_DuplicateToOpposite" Value="複製到另一個性別" />
+  <String Key="DL_MoveToAnotherAddon" Value="移動到其他 Addon" />
+  <String Key="DL_Move" Value="移動" />
+  <String Key="DL_ExportYDD" Value="匯出為 YDD" />
+  <String Key="DL_ExportYDDTex" Value="匯出為含貼圖的 YDD" />
+  <String Key="DL_ExportTexDDS" Value="僅匯出貼圖為 DDS" />
+  <String Key="DL_ExportTexPNG" Value="僅匯出貼圖為 PNG" />
+  <String Key="DL_Reserved" Value="保留位" />
+  <String Key="DL_New" Value="新" />
+  <String Key="DL_Selected" Value="已選取" />
+  <String Key="Btn_Add" Value="新增" />
+  <String Key="Tip_ClearGroup" Value="清除分組" />
+  <String Key="Preview_Unavailable" Value="3D 預覽無法使用 - 請在設定中設定有效的 GTA5 路徑" />
+  <String Key="Preview_DisabledErrors" Value="因發生錯誤，3D 預覽已停用（請查看日誌）" />
+
+  <!-- ===== DuplicateBatchDialog ===== -->
+  <String Key="Dup_Title" Value="偵測到重複的 Drawable" />
+  <String Key="Dup_Desc" Value="以下 Drawable 似乎與現有項目重複。請選擇要新增的項目：" />
+  <String Key="Dup_CancelAll" Value="全部取消" />
+
+  <!-- ===== ProjectSetupDialog ===== -->
+  <String Key="PSD_Title" Value="專案設定" />
+  <String Key="PSD_ProjectName" Value="專案名稱" />
+  <String Key="PSD_ProjectType" Value="專案類型" />
+  <String Key="PSD_SelfContained" Value="獨立模式" />
+  <String Key="PSD_SelfContainedDesc" Value="檔案會被複製到專案資料夾中，專案可以輕鬆移動或分享。" />
+  <String Key="PSD_External" Value="外部參考" />
+  <String Key="PSD_ExternalDesc" Value="檔案保留在原始位置。佔用磁碟空間較少，但不便於搬移。" />
+  <String Key="PSD_ExternalWarning" Value="移動或刪除原始檔案會導致專案損壞。" />
+  <String Key="PSD_CreateNewTitle" Value="建立新專案" />
+  <String Key="PSD_OpenAddonTitle" Value="開啟現有 Addon" />
+  <String Key="PSD_ExistsInline" Value="已存在名為「{0}」的專案。繼續將覆蓋它。" />
+  <String Key="PSD_ExistsTitle" Value="專案已存在" />
+  <String Key="PSD_ExistsOverwrite" Value="已存在名為「{0}」的專案。&#x0a;&#x0a;要覆蓋它嗎？此操作無法復原。" />
+
+  <!-- ===== BuildWindow ===== -->
+  <String Key="Build_Title" Value="grzyClothTool - 建置資源" />
+  <String Key="Build_SelectType" Value="選擇資源類型" />
+  <String Key="Build_Singleplayer" Value="單機模式" />
+  <String Key="Build_ProjectName" Value="專案名稱" />
+  <String Key="Build_OutputFolder" Value="輸出資料夾" />
+  <String Key="Build_SeparateAddons" Value="將各個 Addon 建置為獨立資源" />
+  <String Key="Build_Button" Value="建置資源" />
+  <String Key="Build_PathError" Value="無法判定建置路徑。請檢查你的專案設定。" />
+  <String Key="Build_NoDrawables" Value="找不到 Drawable。請先新增 Drawable 才能建置資源。" />
+  <String Key="Build_FillFields" Value="請填寫所有欄位，並確定已載入專案。" />
+  <String Key="Build_Done" Value="建置完成，耗時：{0}" />
+  <String Key="Build_DoneTitle" Value="建置完成" />
+  <String Key="Build_Failed" Value="建置失敗：&#x0a;&#x0a;{0}" />
+  <String Key="Build_NameEmpty" Value="專案名稱不能為空" />
+  <String Key="Build_NameMinLen" Value="專案名稱長度至少為 3 個字元" />
+  <String Key="Build_NameMaxLen" Value="專案名稱長度不能超過 50 個字元" />
+  <String Key="Build_NameChars" Value="專案名稱只能包含小寫字母、數字與底線" />
+
+  <!-- ===== OptimizeWindow ===== -->
+  <String Key="Opt_Title" Value="最佳化貼圖" />
+  <String Key="Opt_CurrentTexture" Value="目前貼圖" />
+  <String Key="Opt_OutputTexture" Value="輸出貼圖" />
+  <String Key="Opt_Name" Value="名稱：" />
+  <String Key="Opt_Compression" Value="壓縮格式：" />
+  <String Key="Opt_Width" Value="寬度：" />
+  <String Key="Opt_Height" Value="高度：" />
+  <String Key="Opt_Mipmaps" Value="Mipmap 數量：" />
+  <String Key="Opt_DownscaleSize" Value="縮小貼圖尺寸" />
+  <String Key="Opt_SelectSize" Value="選擇貼圖尺寸" />
+  <String Key="Opt_ChangeCompression" Value="變更貼圖壓縮格式" />
+  <String Key="Opt_SelectCompression" Value="選擇壓縮格式" />
+  <String Key="Opt_QualityNote" Value="在這裡縮小貼圖尺寸會降低畫質。若要保留貼圖品質，建議使用 3D 軟體與貼圖烘焙來完成。" />
+  <String Key="Btn_Optimize" Value="最佳化" />
+  <String Key="Opt_NoOptions" Value="未選擇任何最佳化選項" />
+
+  <!-- ===== DrawableImportResolveWindow ===== -->
+  <String Key="DIR_Title" Value="處理 Drawable 匯入" />
+  <String Key="DIR_ShowResolved" Value="顯示已處理項目" />
+  <String Key="DIR_Gender" Value="性別" />
+  <String Key="DIR_ApplyGender" Value="套用性別" />
+  <String Key="DIR_AssetType" Value="資源類型" />
+  <String Key="DIR_DrawableType" Value="Drawable 類型" />
+  <String Key="DIR_ApplyProperties" Value="套用屬性" />
+
+  <!-- ===== DuplicateInspectorWindow ===== -->
+  <String Key="DI_Title" Value="重複檢查器" />
+  <String Key="DI_FoundGroups" Value="發現 {0} 組重複項" />
+  <String Key="DI_DeleteAllExceptFirst" Value="刪除全部（保留第一個）" />
+  <String Key="DI_DeleteAllDuplicates" Value="刪除全部重複項" />
+  <String Key="DI_ConfirmDelete" Value="確定要刪除「{0}」嗎？" />
+  <String Key="DI_ConfirmBulk" Value="此操作將刪除該分組中的 {0} 個重複項目，僅保留第一個。&#x0a;&#x0a;確定嗎？" />
+  <String Key="DI_ConfirmDeleteAll" Value="此操作將刪除 {1} 個分組共 {0} 個重複項目，每個分組保留第一項。&#x0a;&#x0a;確定嗎？" />
+  <String Key="DI_AllResolved" Value="所有重複項已處理完畢！" />
+  <String Key="DI_DeletedResolved" Value="已刪除 {0} 個重複項目！&#x0a;&#x0a;所有重複項已處理完畢！" />
+  <String Key="DI_DeletedOneResolved" Value="已刪除 1 個重複項目！&#x0a;&#x0a;所有重複項已處理完畢！" />
+  <String Key="DI_Deleted" Value="已刪除 {0} 個重複項目！" />
+  <String Key="DI_DeletedOne" Value="已刪除 1 個重複項目！" />
+
+  <!-- ===== FirstRunSetupWindow ===== -->
+  <String Key="FR_Title" Value="歡迎使用 grzyClothTool - 首次執行設定" />
+  <String Key="FR_Welcome" Value="歡迎使用 grzyClothTool！" />
+  <String Key="FR_FirstTimeSetup" Value="首次執行設定" />
+  <String Key="FR_SelectMainFolder" Value="選擇主專案資料夾" />
+  <String Key="FR_MainFolderDesc" Value="選擇一個主資料夾，所有獨立模式專案都將存放在這裡。" />
+  <String Key="FR_Example" Value="範例：" />
+  <String Key="FR_SelectFolderFirst" Value="請先選擇主資料夾再繼續。" />
+  <String Key="FR_NoRootDrive" Value="不能使用根目錄（如 C:\）作為主資料夾。請選擇或建立一個子資料夾。" />
+  <String Key="FR_AccessDenied" Value="存取被拒。請選擇一個你有寫入權限的資料夾。" />
+  <String Key="FR_QuitConfirm" Value="必須選擇主資料夾才能繼續使用本程式。&#x0a;&#x0a;這將關閉程式，確定嗎？" />
+
+  <!-- ===== Log / Accounts / Splash ===== -->
+  <String Key="Log_Title" Value="日誌" />
+  <String Key="Log_Timestamp" Value="時間" />
+  <String Key="Log_Message" Value="訊息" />
+  <String Key="Acc_PatreonInfo" Value="Patreon 資訊" />
+  <String Key="Acc_Login" Value="登入" />
+  <String Key="Acc_Logout" Value="登出" />
+  <String Key="Acc_LoginFailed" Value="登入失敗" />
+  <String Key="Splash_Loading" Value="載入中..." />
+
+  <!-- ===== Popups (SaveHelper / FileHelper / Home / MainWindow / ProjectWindow / AddonManager / SelectedDrawable / DrawableList) ===== -->
+  <String Key="Save_UnsavedConfirm" Value="你有未儲存的變更。確定要繼續此操作嗎？" />
+  <String Key="Save_BrokenFile" Value="此存檔檔案無法載入，可能已損壞。&#x0a;&#x0a;存檔檔案：&#x0a;{0}&#x0a;&#x0a;錯誤：&#x0a;{1}&#x0a;&#x0a;找到 {2} 個備份存檔，最新備份建立於 {3}。&#x0a;&#x0a;要改為載入最新的可用備份嗎？" />
+  <String Key="Save_BackupLoaded" Value="已載入備份存檔：&#x0a;{0}" />
+  <String Key="File_OpenLocError" Value="開啟檔案位置時發生錯誤：{0}" />
+  <String Key="Home_ConfigureFolder" Value="請先在設定中設定主專案資料夾。" />
+  <String Key="Home_FolderMissing" Value="主專案資料夾不存在：{0}&#x0a;&#x0a;請在設定中更新。" />
+  <String Key="Home_InvalidName" Value="專案名稱包含無效字元，請換一個名稱。" />
+  <String Key="Home_SaveGone" Value="此存檔檔案已不存在。" />
+  <String Key="MW_SelectMeta" Value="選擇 .meta 檔案" />
+  <String Key="MW_SelectMetaAdd" Value="選擇要新增的 .meta 檔案" />
+  <String Key="MW_ImportTitle" Value="匯入專案" />
+  <String Key="MW_ExportTitle" Value="匯出專案" />
+  <String Key="MW_NoMeta" Value="未選取有效的 .meta 檔案。" />
+  <String Key="MW_NoYdd" Value="找不到所選 .meta 檔案對應的 Drawable 檔案（.ydd）。&#x0a;&#x0a;請確認 .ydd 檔案與 .meta 檔案位於同一目錄或其子目錄中。" />
+  <String Key="PW_NoSelection" Value="未選取任何 Drawable" />
+  <String Key="PW_DeleteOne" Value="確定要刪除這個 Drawable 嗎？（{0}）" />
+  <String Key="PW_DeleteMany" Value="確定要刪除這 {0} 個選取的 Drawable 嗎？" />
+  <String Key="PW_DeleteNumbersNote" Value="&#x0a;此操作會改變其後所有 Drawable 的編號！&#x0a;&#x0a;要改為取代成保留位嗎？" />
+  <String Key="PW_NoProject" Value="目前未載入任何專案。請先建立或開啟一個專案。" />
+  <String Key="PW_DropError" Value="處理拖入檔案時發生錯誤：&#x0a;&#x0a;{0}" />
+  <String Key="AM_DuplicatePopup" Value="偵測到重複的 Drawable！&#x0a;&#x0a;你要新增的 Drawable 似乎與以下項目完全相同：&#x0a;{0}&#x0a;&#x0a;新的 Drawable 仍會被新增，但會標記為重複項。&#x0a;&#x0a;要繼續嗎？" />
+  <String Key="AM_NoYddMeta" Value="所選 .meta 檔案找不到對應的 .ydd 檔案（{0}）" />
+  <String Key="AM_NoYmtMeta" Value="所選 .meta 檔案找不到對應的 .ymt 檔案（{0}）" />
+  <String Key="AddonTab_Name" Value="Addon {0}" />
+  <String Key="SD_MaxTextures" Value="每個 Drawable 最多只能有 {0} 張貼圖！" />
+  <String Key="SD_LimitReached" Value="已達到 {0} 張貼圖的上限。最後新增的貼圖：{1}。" />
+  <String Key="SD_MixedState" Value="部分貼圖已最佳化而其他尚未最佳化。請選取狀態相同的貼圖。" />
+  <String Key="SD_DropTexError" Value="處理拖入的貼圖檔案時發生錯誤：&#x0a;&#x0a;{0}" />
+  <String Key="SD_SizeMismatch" Value="貼圖 {0} 的尺寸與其他貼圖不一致！" />
+  <String Key="SD_ReplaceFailed" Value="取代貼圖失敗：{0}" />
+  <String Key="SD_ReplaceEmbeddedFailed" Value="取代內嵌貼圖失敗：{0}" />
+  <String Key="SD_NothingToExport" Value="此內嵌貼圖缺失，沒有可匯出的圖像資料。" />
+  <String Key="SD_RenameTitle" Value="重新命名內嵌貼圖" />
+  <String Key="SD_EnterName" Value="輸入新名稱：" />
+  <String Key="DL_AddonFull" Value="所選 Addon 的剩餘空間不足以容納選取的 Drawable。" />
+  <String Key="DL_IgnoreConfirm" Value="忽略警告只會隱藏此 Drawable 的警告標記，資源本身可能仍需修復；若停用此選項，警告會重新顯示。&#x0a;&#x0a;要忽略此 Drawable 的警告嗎？" />
+  <String Key="DL_DupFailed" Value="複製 Drawable 失敗：{0}" />
+  <String Key="DL_ReplaceFailed" Value="取代 Drawable 失敗：{0}" />
+  <!-- 3D preview (CodeWalker CustomPedsForm) -->
+  <String Key="Pv_Initialising" Value="初始化中" />
+  <String Key="Pv_Scanning" Value="掃描中..." />
+  <String Key="Pv_Geometries" Value="{0} 個幾何體" />
+  <String Key="Pv_Status" Value="已繪製: {0} 幾何體, 已載入: {1} Drawable, {2} 貼圖, 顯示卡記憶體: {3}, FPS: {4}" />
+  <String Key="Pv_LoadingTimecycles" Value="正在載入時間週期..." />
+  <String Key="Pv_TimecycleFailed" Value="警告：時間週期載入失敗" />
+  <String Key="Pv_LoadingMaterials" Value="正在載入材質..." />
+  <String Key="Pv_MaterialsFailed" Value="警告：材質載入失敗" />
+  <String Key="Pv_LoadingWeather" Value="正在載入天氣..." />
+  <String Key="Pv_WeatherFailed" Value="警告：天氣載入失敗" />
+  <String Key="Pv_LoadingClouds" Value="正在載入雲層..." />
+  <String Key="Pv_CloudsWarning" Value="警告：雲層載入失敗" />
+  <String Key="Pv_GtaFilesCorrupted" Value="錯誤：找不到 GTA V 檔案或檔案已損毀，3D 預覽無法使用。" />
+  <String Key="Pv_KeysNotFound" Value="找不到金鑰！這不應該發生。" />
+  <String Key="Pv_ShaderError" Value="載入著色器時發生錯誤！" />
+  <String Key="Pv_Error" Value="錯誤" />
+  <String Key="Pv_TabPed" Value="人物" />
+  <String Key="Pv_TabModels" Value="模型" />
+  <String Key="Pv_TabTextures" Value="貼圖" />
+  <String Key="Pv_TabOptions" Value="選項" />
+  <String Key="Pv_TabCamera" Value="相機" />
+  <String Key="Pv_Ped" Value="人物:" />
+  <String Key="Pv_Custom" Value="自訂:" />
+  <String Key="Pv_PolygonCount" Value="多邊形數量: " />
+  <String Key="Pv_VertexCount" Value="頂點數量:" />
+  <String Key="Pv_SelectedDrawable" Value="選取的 Drawable:" />
+  <String Key="Pv_Animation" Value="動畫:" />
+  <String Key="Pv_Clip" Value="剪輯:" />
+  <String Key="Pv_ClipDict" Value="剪輯字典:" />
+  <String Key="Pv_PlaybackSpeed" Value="播放速度:" />
+  <String Key="Pv_EnableAnimation" Value="啟用動畫" />
+  <String Key="Pv_EnableRootMotion" Value="啟用根運動" />
+  <String Key="Pv_LiveTexturePreview" Value="即時貼圖預覽" />
+  <String Key="Pv_Diffuse" Value="漫反射" />
+  <String Key="Pv_Normal" Value="法線" />
+  <String Key="Pv_Specular" Value="高光" />
+  <String Key="Pv_Enable" Value="啟用" />
+  <String Key="Pv_Disable" Value="停用" />
+  <String Key="Pv_OnlySelectedDrawable" Value="僅選取的 Drawable" />
+  <String Key="Pv_AutoRotatePed" Value="自動旋轉人物" />
+  <String Key="Pv_EnableFloor" Value="啟用地面" />
+  <String Key="Pv_Wireframe" Value="線框" />
+  <String Key="Pv_ShowSkeletons" Value="顯示骨架" />
+  <String Key="Pv_Shadows" Value="陰影" />
+  <String Key="Pv_HdrRendering" Value="HDR 渲染" />
+  <String Key="Pv_StatusBar" Value="狀態列" />
+  <String Key="Pv_ErrorConsole" Value="錯誤主控台" />
+  <String Key="Pv_TexSampler" Value="貼圖取樣器:" />
+  <String Key="Pv_RenderMode" Value="渲染模式:" />
+  <String Key="Pv_TexCoords" Value="貼圖座標:" />
+  <String Key="Pv_TimeOfDay" Value="時間:" />
+  <String Key="Pv_ControlLightDirection" Value="控制光照方向" />
+  <String Key="Pv_SaveAsDefault" Value="儲存為預設" />
+  <String Key="Pv_ResetCamera" Value="重設相機" />
+  <String Key="Pv_AddPreset" Value="新增預設" />
+  <String Key="Pv_Position" Value="位置:" />
+  <String Key="Pv_Rotation" Value="旋轉:" />
+  <String Key="Pv_Distance" Value="距離:" />
+  <String Key="Pv_EmptyModelHint" Value="（{0} 為空模型）" />
+  <String Key="Pv_SelectedNode" Value="已選取 ({0})" />
+  <String Key="Pv_SavedNode" Value="已儲存 ({0})" />
+  <String Key="Pv_LodHigh" Value="高細節" />
+  <String Key="Pv_LodMed" Value="中細節" />
+  <String Key="Pv_LodLow" Value="低細節" />
+  <String Key="Pv_LodVLow" Value="極低細節" />
+  <String Key="Pv_NoFolderSpecified" Value="未指定資料夾" />
+  <String Key="Pv_FolderDoesNotExist" Value="資料夾 &quot;{0}&quot; 不存在" />
+  <String Key="Pv_ExeNotFound" Value="資料夾 &quot;{0}&quot; 中找不到 GTA5.exe" />
+  <String Key="Pv_AnimAlreadyLoaded" Value="動畫已載入: {0}" />
+  <String Key="Pv_AnimLoaded" Value="已載入自訂動畫: {0}（{1} 個剪輯）" />
+  <String Key="Pv_InvalidAnimFile" Value="無效的動畫檔案: {0}" />
+  <String Key="Pv_FileLoadError" Value="載入檔案 {0} 時發生錯誤：&#x0a;{1}" />
+</Language>
