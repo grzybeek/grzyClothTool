@@ -1,0 +1,469 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Language Name="한국어" Culture="ko-KR">
+  <!-- Navigation / common -->
+  <String Key="Back" Value="뒤로" />
+  <String Key="Settings" Value="설정" />
+
+  <!-- Settings page: polygon limits -->
+  <String Key="Settings_PolygonLimit" Value="드로어블 폴리곤 수 제한" />
+  <String Key="Settings_PolygonLimit_Hint" Value="드로어블 폴리곤 수 제한을 설정합니다. 이 수를 초과하면 경고가 표시됩니다" />
+  <String Key="Settings_LodHigh" Value="높은 LOD" />
+  <String Key="Settings_LodMedium" Value="중간 LOD" />
+  <String Key="Settings_LodLow" Value="낮은 LOD" />
+
+  <!-- Settings page: texture resolution limits -->
+  <String Key="Settings_TextureLimits" Value="텍스처 해상도 제한" />
+  <String Key="Settings_TextureLimits_Hint" Value="텍스처 유형별 최대 해상도를 설정합니다. 너비 또는 높이가 제한을 초과하면 경고가 표시됩니다" />
+  <String Key="Settings_TextureDiffuse" Value="디퓨즈" />
+  <String Key="Settings_TextureNormal" Value="노멀" />
+  <String Key="Settings_TextureSpecular" Value="스페큘러" />
+
+  <!-- Settings page: drawable list grouping -->
+  <String Key="Settings_Grouping" Value="드로어블 목록 그룹화" />
+  <String Key="Settings_Grouping_Hint" Value="드로어블 목록에 표시되는 섹션 제목을 제어합니다." />
+  <String Key="Settings_Grouping_None" Value="없음 - 섹션 없이 하나의 평면 목록" />
+  <String Key="Settings_Grouping_ByType" Value="유형별 - 의상 또는 소품(Prop) 유형별 섹션" />
+  <String Key="Settings_Grouping_ByGroup" Value="그룹별 - 사용자 지정 그룹별 섹션" />
+  <String Key="Settings_Grouping_Both" Value="둘 다 - 사용자 지정 그룹이 먼저, 그 안에 유형" />
+
+  <!-- Settings page: drawables per addon -->
+  <String Key="Settings_PerAddon" Value="애드온당 드로어블 수" />
+  <String Key="Settings_PerAddon_Hint" Value="새 애드온이 생성되기 전까지 하나의 애드온에 유지되는 유형별 최대 드로어블 수입니다. 이 값을 변경하면 기존 애드온이 재구성됩니다." />
+  <String Key="Settings_PerAddon_MaxNumber" Value="애드온당 최대 드로어블 수 (0-255)" />
+
+  <!-- Settings page: general -->
+  <String Key="Settings_General" Value="일반 설정" />
+  <String Key="Settings_MainProjectsFolder" Value="메인 프로젝트 폴더" />
+  <String Key="Settings_MainProjectsFolder_Desc" Value="모든 의상 프로젝트가 저장되는 메인 폴더" />
+  <String Key="Settings_MainProjectsFolder_Title" Value="메인 프로젝트 폴더 선택" />
+  <String Key="Settings_GTAVPath" Value="현재 GTAV 경로" />
+  <String Key="Settings_GTAVPath_Desc" Value="3D 미리보기를 사용하려면 GTAV 경로가 필요합니다" />
+  <String Key="Settings_GTAVPath_Title" Value="GTA V 경로 선택" />
+  <String Key="Settings_DisplayDrawablePath" Value="드로어블 경로 표시" />
+  <String Key="Settings_DisplayDrawablePath_Desc" Value="사용하면 선택한 드로어블에 사용된 경로가 표시됩니다" />
+  <String Key="Settings_AutoDeleteFiles" Value="드로어블 파일 자동 삭제" />
+  <String Key="Settings_AutoDeleteFiles_Desc" Value="사용하면 애드온에서 드로어블을 삭제할 때 관련 파일이 시스템에서 자동으로 제거됩니다" />
+  <String Key="Settings_AutoDeleteFiles_Warning" Value="경고: 이 기능은 PC의 파일을 수정하고 삭제합니다. 삭제된 파일은 복구할 수 없습니다.&#x0a;&#x0a;사용하시겠습니까?" />
+  <String Key="Settings_MarkNewDrawables" Value="새 드로어블 표시" />
+  <String Key="Settings_MarkNewDrawables_Desc" Value="사용하면 새 드로어블에 노란색 점이 표시됩니다" />
+
+  <!-- Settings page: language -->
+  <String Key="Settings_Language" Value="언어" />
+  <String Key="Settings_Language_Desc" Value="인터페이스 언어를 선택합니다. 언어는 Languages 폴더에서 불러옵니다 - 새 XML 파일을 넣으면 언어를 추가할 수 있습니다." />
+
+  <!-- ===== MainWindow ===== -->
+  <String Key="Menu_Project" Value="프로젝트(_P)" />
+  <String Key="Menu_BackToHome" Value="홈 화면으로(_B)" />
+  <String Key="Menu_Save" Value="저장(_S)" />
+  <String Key="Menu_OpenAddon" Value="애드온 열기(_O)" />
+  <String Key="Menu_OpenAddonTip" Value="애드온 파일을 엽니다(현재 프로젝트를 대체함)" />
+  <String Key="Menu_AddAddon" Value="애드온 추가(_A)" />
+  <String Key="Menu_AddAddonTip" Value="애드온 파일을 현재 프로젝트에 추가합니다" />
+  <String Key="Menu_ImportProject" Value="프로젝트 가져오기(_I)" />
+  <String Key="Menu_ExportProject" Value="프로젝트 내보내기(_E)" />
+  <String Key="Menu_Settings" Value="설정(_S)" />
+  <String Key="Menu_View" Value="보기(_V)" />
+  <String Key="Menu_Logs" Value="로그(_L)" />
+  <String Key="Menu_DuplicateInspector" Value="중복 검사기(_D)" />
+  <String Key="Link_Discord" Value="Discord" />
+  <String Key="Link_SourceCode" Value="소스 코드" />
+  <String Key="Link_Support" Value="후원하기!" />
+  <String Key="Dock_3DPreview" Value="3D 미리보기" />
+
+  <!-- ===== Common buttons / titles ===== -->
+  <String Key="Btn_Close" Value="닫기" />
+  <String Key="Btn_Cancel" Value="취소" />
+  <String Key="Btn_Open" Value="열기" />
+  <String Key="Btn_Refresh" Value="새로 고침" />
+  <String Key="Btn_SelectAll" Value="모두 선택" />
+  <String Key="Btn_SelectNone" Value="선택 해제" />
+  <String Key="Btn_Confirm" Value="확인" />
+  <String Key="Btn_Create" Value="만들기" />
+  <String Key="Btn_Continue" Value="계속" />
+  <String Key="Btn_Preview" Value="미리보기" />
+  <String Key="Btn_Browse" Value="찾아보기..." />
+  <String Key="Title_Error" Value="오류" />
+  <String Key="Title_Info" Value="정보" />
+  <String Key="Title_Warning" Value="경고" />
+  <String Key="Title_Success" Value="성공" />
+  <String Key="Title_ConfirmDelete" Value="삭제 확인" />
+  <String Key="Title_ConfirmBulkDelete" Value="일괄 삭제 확인" />
+  <String Key="Title_ConfirmDeleteAll" Value="모든 중복 삭제 확인" />
+  <String Key="Title_SetupRequired" Value="설치 설정 필요" />
+  <String Key="Title_ConfigRequired" Value="구성 필요" />
+  <String Key="Title_FolderNotFound" Value="폴더를 찾을 수 없음" />
+  <String Key="Title_InvalidName" Value="잘못된 이름" />
+  <String Key="Title_OpenSave" Value="저장 파일 열기" />
+  <String Key="Title_SaveNotFound" Value="파일을 찾을 수 없음" />
+  <String Key="Title_NoDrawables" Value="드로어블을 찾을 수 없음" />
+  <String Key="Title_DeleteDrawable" Value="드로어블 삭제" />
+  <String Key="Title_NoProject" Value="프로젝트 없음" />
+  <String Key="Title_FilesNotAccessible" Value="파일에 접근할 수 없음" />
+  <String Key="Title_DragDropError" Value="드래그 앤 드롭 오류" />
+  <String Key="Title_DuplicateDetected" Value="중복 드로어블 감지됨" />
+  <String Key="Title_AddonFull" Value="애드온이 가득 참" />
+  <String Key="Title_BrokenSave" Value="손상된 저장 파일" />
+  <String Key="Title_BackupLoaded" Value="백업 불러옴" />
+  <String Key="Title_UnsavedChanges" Value="저장되지 않은 변경 사항" />
+  <String Key="Title_NothingToExport" Value="내보낼 항목 없음" />
+
+  <!-- ===== CustomMessageBox buttons ===== -->
+  <String Key="MsgBox_OK" Value="확인" />
+  <String Key="MsgBox_Cancel" Value="취소" />
+  <String Key="MsgBox_Yes" Value="예" />
+  <String Key="MsgBox_No" Value="아니요" />
+  <String Key="MsgBox_OpenFolder" Value="폴더 열기" />
+  <String Key="MsgBox_Delete" Value="삭제" />
+  <String Key="MsgBox_Replace" Value="바꾸기" />
+  <String Key="MsgBox_Male" Value="남성" />
+  <String Key="MsgBox_Female" Value="여성" />
+
+  <!-- ===== Home ===== -->
+  <String Key="Home_StartJourney" Value="제작 여정 시작하기" />
+  <String Key="Home_CreateNewProject" Value="새 프로젝트 만들기" />
+  <String Key="Home_ImportProject" Value="프로젝트 가져오기" />
+  <String Key="Home_OpenAddon" Value="애드온 열기" />
+  <String Key="Home_OpenSave" Value="저장 파일 열기" />
+  <String Key="Home_RecentlyOpened" Value="최근 열어본 항목" />
+  <String Key="Home_SelfContained" Value="자체 포함" />
+  <String Key="Home_External" Value="외부 참조" />
+  <String Key="Home_AddonsSuffix" Value="개 애드온" />
+  <String Key="Home_DrawablesSuffix" Value="개 드로어블" />
+  <String Key="Home_LastModified" Value="마지막 수정: " />
+  <String Key="Home_NoRecentProjects" Value="최근 프로젝트 없음" />
+  <String Key="Home_ExploreTools" Value="내 다른 도구 살펴보기" />
+  <String Key="Home_ClickToLearnMore" Value="클릭하여 자세히 알아보기" />
+  <String Key="Home_DidYouKnow" Value="알고 계셨나요?" />
+  <String Key="Home_LatestChanges" Value="최근 변경 사항" />
+  <String Key="Home_VersionPrefix" Value="버전: " />
+  <String Key="Home_ViewChangelog" Value="GitHub에서 전체 변경 내역 보기" />
+  <String Key="Home_Supporters" Value="후원자" />
+  <String Key="Home_ToolOptimizeDesc" Value="YDD 모델을 최적화하여 시각적 품질을 유지하면서 폴리곤과 버텍스 수를 줄입니다." />
+  <String Key="Home_ToolTattooDesc" Value="미리보기와 함께 타투를 만들고 편집하며, FiveM용 애드온 리소스를 빠르게 생성합니다." />
+  <String Key="Home_FetchPatreonsFailed" Value="Patreon 후원자 정보를 가져오지 못했습니다" />
+  <String Key="Home_FetchVersionFailed" Value="버전 정보를 가져올 수 없습니다" />
+  <String Key="Home_ChangelogFailed" Value="변경 내역 하이라이트를 불러오지 못했습니다" />
+
+  <!-- ===== Did you know ===== -->
+  <String Key="DYK_1" Value="기존 애드온을 열면 하이힐이나 모자 같은 모든 속성이 함께 불러와집니다." />
+  <String Key="DYK_2" Value="작업이 끝나지 않은 프로젝트를 내보내 두었다가, 나중에 가져와서 이어서 작업할 수 있습니다." />
+  <String Key="DYK_3" Value="설정에는 다크 테마를 켜는 스위치가 있습니다." />
+  <String Key="DYK_4" Value="3D 미리보기에는 '라이브 텍스처' 기능이 있습니다. 변경 후에도 텍스처가 모델에 실시간으로 어떻게 보이는지 확인할 수 있습니다." />
+  <String Key="DYK_5" Value="SHIFT + DEL 키를 누르면 팝업 없이 선택한 드로어블을 즉시 삭제할 수 있습니다." />
+  <String Key="DYK_6" Value="CTRL + DEL 키를 누르면 선택한 드로어블을 예비 드로어블로 즉시 바꿀 수 있습니다." />
+  <String Key="DYK_7" Value="드로어블을 예비로 확보해 두고, 나중에 실제 모델로 바꿀 수 있습니다." />
+  <String Key="DYK_8" Value="Patreon으로 매달 후원해 주시면 도구 개발이 더 빨라집니다!" />
+  <String Key="DYK_9" Value="경고 아이콘에 마우스를 올리면 드로어블이나 텍스처에 무엇이 문제인지 볼 수 있습니다." />
+
+  <!-- ===== ProjectWindow ===== -->
+  <String Key="PW_Drawables" Value="드로어블" />
+  <String Key="PW_Search" Value="검색..." />
+  <String Key="PW_AddDrawables" Value="드로어블 추가" />
+  <String Key="PW_SelectFolderAuto" Value="폴더 선택 (자동)" />
+  <String Key="PW_SelectFilesFemale" Value="여성용으로 파일 선택" />
+  <String Key="PW_SelectFolderFemale" Value="여성용으로 폴더 선택" />
+  <String Key="PW_SelectFilesMale" Value="남성용으로 파일 선택" />
+  <String Key="PW_SelectFolderMale" Value="남성용으로 폴더 선택" />
+  <String Key="PW_DeleteTip" Value="선택한 드로어블 삭제" />
+  <String Key="PW_3DPreview" Value="3D 미리보기" />
+  <String Key="PW_Build" Value="빌드" />
+
+  <!-- ===== SelectedDrawable ===== -->
+  <String Key="SD_NoDrawableSelected" Value="선택된 드로어블 없음" />
+  <String Key="SD_SelectPrompt" Value="목록에서 드로어블을 선택하면 속성을 보고 편집할 수 있습니다" />
+  <String Key="SD_ReservedTitle" Value="예비 드로어블" />
+  <String Key="SD_ReservedDesc" Value="예비 슬롯 드로어블이므로 편집할 수 없습니다." />
+  <String Key="SD_ReplaceReserved" Value="예비 드로어블 바꾸기" />
+  <String Key="SD_OptionsDisabled" Value="옵션 비활성화됨" />
+  <String Key="SD_Warning" Value="경고" />
+  <String Key="SD_MismatchWarning" Value="선택한 드로어블이 완전히 동일하지 않습니다. 드로어블 옵션을 편집하려면 동일한 것을 선택하거나 아래 버튼을 눌러 강제로 덮어쓰세요." />
+  <String Key="SD_OverrideEnabled" Value="덮어쓰기 활성화됨" />
+  <String Key="SD_OverrideDisabledDesc" Value="유형이 다른 드로어블에는 덮어쓰기를 사용할 수 없습니다. 한 가지 유형의 드로어블만 선택하세요" />
+  <String Key="SD_DrawableOptions" Value="드로어블 옵션" />
+  <String Key="SD_PreviewOptions" Value="미리보기 옵션" />
+  <String Key="SD_Organization" Value="정리" />
+  <String Key="SD_Audio" Value="오디오" />
+  <String Key="SD_RenderFlag" Value="RenderFlag" />
+  <String Key="SD_HasSkin" Value="스킨 있음" />
+  <String Key="SD_Flags" Value="플래그" />
+  <String Key="SD_HidesHair" Value="머리카락 숨김" />
+  <String Key="SD_EnableHairScale" Value="머리카락 스케일 사용" />
+  <String Key="SD_HairScale" Value="머리카락 스케일" />
+  <String Key="SD_EnableHighHeels" Value="하이힐 사용" />
+  <String Key="SD_HighHeelsAmount" Value="하이힐 높이" />
+  <String Key="SD_RunPreviewToEnable" Value="옵션을 사용하려면 3D 미리보기를 실행하세요" />
+  <String Key="SD_KeepPreview" Value="미리보기 유지" />
+  <String Key="SD_Group" Value="그룹" />
+  <String Key="SD_MultipleGroups" Value="(여러 그룹)" />
+  <String Key="SD_Tags" Value="태그" />
+  <String Key="SD_DisplayName" Value="표시 이름" />
+  <String Key="SD_DrawableType" Value="드로어블 유형" />
+  <String Key="SD_Sex" Value="성별" />
+  <String Key="SD_FirstPersonFile" Value="1인칭 파일" />
+  <String Key="SD_ClothPhysicsFile" Value="천 시뮬레이션 파일 (.yld)" />
+  <String Key="SD_Textures" Value="텍스처" />
+  <String Key="SD_Embedded" Value="임베디드" />
+  <String Key="SD_TipTexWarning" Value="하나 이상의 텍스처에 경고가 있습니다" />
+  <String Key="SD_TipEmbeddedWarning" Value="하나 이상의 임베디드 텍스처에 경고가 있습니다" />
+  <String Key="SD_TipOptimized" Value="이 텍스처는 리소스 빌드 시 최적화됩니다" />
+  <String Key="SD_TipNotFound" Value="텍스처를 찾을 수 없습니다. 이 .ytd는 비어 있을 가능성이 높습니다" />
+  <String Key="SD_AddTextures" Value="텍스처 추가" />
+  <String Key="SD_DeleteSelected" Value="선택 항목 삭제" />
+  <String Key="SD_Menu_Remove" Value="제거" />
+  <String Key="Menu_Replace" Value="바꾸기" />
+  <String Key="Menu_OpenFileLocation" Value="파일 위치 열기" />
+  <String Key="SD_Menu_ExportYTD" Value="YTD로 내보내기" />
+  <String Key="SD_Menu_TexDDS" Value="텍스처를 DDS로 내보내기" />
+  <String Key="SD_Menu_TexPNG" Value="텍스처를 PNG로 내보내기" />
+  <String Key="SD_TipReplacement" Value="대체용 텍스처입니다" />
+  <String Key="SD_Menu_Rename" Value="이름 바꾸기" />
+  <String Key="SD_Menu_ExportDDS" Value="DDS로 내보내기" />
+  <String Key="SD_Menu_ExportPNG" Value="PNG로 내보내기" />
+  <String Key="SD_ForceOverride" Value="강제 덮어쓰기" />
+  <String Key="SD_OverrideOff" Value="덮어쓰기 비활성화됨" />
+  <String Key="SD_OptimizeTexture" Value="텍스처 최적화" />
+  <String Key="SD_UndoOptimize" Value="최적화 되돌리기" />
+  <String Key="SD_NotAvailable" Value="없음" />
+  <String Key="SD_SelectedCount" Value="{0}개 드로어블 선택됨" />
+  <String Key="SD_ExportError" Value="내보내기 오류" />
+  <String Key="SD_ExportErrorBody" Value="내보내는 중 오류가 발생했습니다: {0}" />
+  <String Key="Preview_GTAIssue" Value="3D 미리보기를 사용할 수 없음 (GTA V 설치 문제 - 로그 참조)" />
+  <String Key="Preview_GPUIssue" Value="3D 미리보기를 사용할 수 없음 (GPU/그래픽 오류 - 로그 참조)" />
+  <String Key="DI_NoDuplicates" Value="중복 항목이 없습니다" />
+  <String Key="PSD_Open" Value="열기" />
+  <String Key="PSD_FoundDrawablesIn" Value="{1}개의 .meta 파일에서 {0}개의 드로어블을 찾았습니다" />
+  <String Key="PSD_FoundDrawables" Value="{0}개의 드로어블을 찾았습니다" />
+
+  <!-- ===== DrawableList / misc controls ===== -->
+  <String Key="DL_ShowInDupInspector" Value="중복 검사기에서 보기" />
+  <String Key="DL_IgnoreWarnings" Value="경고 무시" />
+  <String Key="DL_Delete" Value="삭제" />
+  <String Key="DL_DuplicateToOpposite" Value="반대 성별로 복제" />
+  <String Key="DL_MoveToAnotherAddon" Value="다른 애드온으로 이동" />
+  <String Key="DL_Move" Value="이동" />
+  <String Key="DL_ExportYDD" Value="YDD로 내보내기" />
+  <String Key="DL_ExportYDDTex" Value="텍스처를 포함해 YDD로 내보내기" />
+  <String Key="DL_ExportTexDDS" Value="텍스처만 DDS로 내보내기" />
+  <String Key="DL_ExportTexPNG" Value="텍스처만 PNG로 내보내기" />
+  <String Key="DL_Reserved" Value="예비" />
+  <String Key="DL_New" Value="새 항목" />
+  <String Key="DL_Selected" Value="선택됨" />
+  <String Key="Btn_Add" Value="추가" />
+  <String Key="Tip_ClearGroup" Value="그룹 해제" />
+  <String Key="Preview_Unavailable" Value="3D 미리보기를 사용할 수 없음 - 설정에서 올바른 GTA V 경로를 지정하세요" />
+  <String Key="Preview_DisabledErrors" Value="오류로 인해 3D 미리보기가 비활성화되었습니다 (로그 참조)" />
+
+  <!-- ===== DuplicateBatchDialog ===== -->
+  <String Key="Dup_Title" Value="중복 드로어블 감지됨" />
+  <String Key="Dup_Desc" Value="다음 드로어블은 기존 항목과 중복되는 것으로 보입니다. 추가할 항목을 선택하세요:" />
+  <String Key="Dup_CancelAll" Value="모두 취소" />
+
+  <!-- ===== ProjectSetupDialog ===== -->
+  <String Key="PSD_Title" Value="프로젝트 설정" />
+  <String Key="PSD_ProjectName" Value="프로젝트 이름" />
+  <String Key="PSD_ProjectType" Value="프로젝트 유형" />
+  <String Key="PSD_SelfContained" Value="자체 포함" />
+  <String Key="PSD_SelfContainedDesc" Value="파일이 프로젝트 폴더로 복사됩니다. 프로젝트를 쉽게 옮기거나 공유할 수 있습니다." />
+  <String Key="PSD_External" Value="외부 참조" />
+  <String Key="PSD_ExternalDesc" Value="파일이 원래 위치에 그대로 유지됩니다. 디스크 공간은 적게 사용하지만 이식성이 없습니다." />
+  <String Key="PSD_ExternalWarning" Value="원본 파일을 이동하거나 삭제하면 프로젝트가 손상됩니다." />
+  <String Key="PSD_CreateNewTitle" Value="새 프로젝트 만들기" />
+  <String Key="PSD_OpenAddonTitle" Value="기존 애드온 열기" />
+  <String Key="PSD_ExistsInline" Value="&quot;{0}&quot; 이름의 프로젝트가 이미 있습니다. 계속하면 덮어쓰게 됩니다." />
+  <String Key="PSD_ExistsTitle" Value="프로젝트가 이미 있음" />
+  <String Key="PSD_ExistsOverwrite" Value="&quot;{0}&quot; 이름의 프로젝트가 이미 있습니다.&#x0a;&#x0a;덮어쓰시겠습니까? 이 작업은 되돌릴 수 없습니다." />
+
+  <!-- ===== BuildWindow ===== -->
+  <String Key="Build_Title" Value="grzyClothTool - 리소스 빌드" />
+  <String Key="Build_SelectType" Value="리소스 유형 선택" />
+  <String Key="Build_Singleplayer" Value="싱글플레이어" />
+  <String Key="Build_ProjectName" Value="프로젝트 이름" />
+  <String Key="Build_OutputFolder" Value="출력 폴더" />
+  <String Key="Build_SeparateAddons" Value="애드온을 별도의 리소스로 빌드" />
+  <String Key="Build_Button" Value="리소스 빌드" />
+  <String Key="Build_PathError" Value="빌드 경로를 확인할 수 없습니다. 프로젝트 설정을 확인하세요." />
+  <String Key="Build_NoDrawables" Value="드로어블이 없습니다. 리소스를 빌드하려면 드로어블을 추가하세요." />
+  <String Key="Build_FillFields" Value="모든 항목을 입력하세요. 프로젝트가 불러와져 있는지 확인하세요." />
+  <String Key="Build_Done" Value="빌드 완료, 소요 시간: {0}" />
+  <String Key="Build_DoneTitle" Value="빌드 완료" />
+  <String Key="Build_Failed" Value="빌드 실패:&#x0a;&#x0a;{0}" />
+  <String Key="Build_NameEmpty" Value="프로젝트 이름은 비워둘 수 없습니다" />
+  <String Key="Build_NameMinLen" Value="프로젝트 이름은 3자 이상이어야 합니다" />
+  <String Key="Build_NameMaxLen" Value="프로젝트 이름은 50자를 넘을 수 없습니다" />
+  <String Key="Build_NameChars" Value="프로젝트 이름에는 소문자, 숫자, 밑줄만 사용할 수 있습니다" />
+
+  <!-- ===== OptimizeWindow ===== -->
+  <String Key="Opt_Title" Value="텍스처 최적화" />
+  <String Key="Opt_CurrentTexture" Value="현재 텍스처" />
+  <String Key="Opt_OutputTexture" Value="출력 텍스처" />
+  <String Key="Opt_Name" Value="이름: " />
+  <String Key="Opt_Compression" Value="압축: " />
+  <String Key="Opt_Width" Value="너비: " />
+  <String Key="Opt_Height" Value="높이: " />
+  <String Key="Opt_Mipmaps" Value="밉맵 수: " />
+  <String Key="Opt_DownscaleSize" Value="텍스처 크기 축소" />
+  <String Key="Opt_SelectSize" Value="텍스처 크기 선택" />
+  <String Key="Opt_ChangeCompression" Value="텍스처 압축 변경" />
+  <String Key="Opt_SelectCompression" Value="압축 방식 선택" />
+  <String Key="Opt_QualityNote" Value="여기서 텍스처 크기를 변경하면 품질이 떨어집니다. 텍스처 품질을 유지하려면 3D 프로그램과 텍스처 베이킹으로 처리해야 합니다." />
+  <String Key="Btn_Optimize" Value="최적화" />
+  <String Key="Opt_NoOptions" Value="선택된 최적화 옵션이 없습니다" />
+
+  <!-- ===== DrawableImportResolveWindow ===== -->
+  <String Key="DIR_Title" Value="드로어블 가져오기 해결" />
+  <String Key="DIR_ShowResolved" Value="해결된 항목 표시" />
+  <String Key="DIR_Gender" Value="성별" />
+  <String Key="DIR_ApplyGender" Value="성별 적용" />
+  <String Key="DIR_AssetType" Value="에셋 유형" />
+  <String Key="DIR_DrawableType" Value="드로어블 유형" />
+  <String Key="DIR_ApplyProperties" Value="속성 적용" />
+
+  <!-- ===== DuplicateInspectorWindow ===== -->
+  <String Key="DI_Title" Value="중복 검사기" />
+  <String Key="DI_FoundGroups" Value="{0}개의 중복 그룹을 찾았습니다" />
+  <String Key="DI_DeleteAllExceptFirst" Value="첫 항목 제외하고 모두 삭제" />
+  <String Key="DI_DeleteAllDuplicates" Value="모든 중복 삭제" />
+  <String Key="DI_ConfirmDelete" Value="'{0}'을(를) 정말 삭제하시겠습니까?" />
+  <String Key="DI_ConfirmBulk" Value="이 그룹의 중복 항목 {0}개를 삭제하고 첫 항목만 남깁니다.&#x0a;&#x0a;계속하시겠습니까?" />
+  <String Key="DI_ConfirmDeleteAll" Value="{1}개의 중복 그룹에 걸쳐 중복 항목 {0}개를 삭제하고 각 그룹의 첫 항목만 남깁니다.&#x0a;&#x0a;계속하시겠습니까?" />
+  <String Key="DI_AllResolved" Value="모든 중복이 해결되었습니다!" />
+  <String Key="DI_DeletedResolved" Value="중복 항목 {0}개를 삭제했습니다!&#x0a;&#x0a;모든 중복이 해결되었습니다!" />
+  <String Key="DI_DeletedOneResolved" Value="중복 항목 1개를 삭제했습니다!&#x0a;&#x0a;모든 중복이 해결되었습니다!" />
+  <String Key="DI_Deleted" Value="중복 항목 {0}개를 삭제했습니다!" />
+  <String Key="DI_DeletedOne" Value="중복 항목 1개를 삭제했습니다!" />
+
+  <!-- ===== FirstRunSetupWindow ===== -->
+  <String Key="FR_Title" Value="grzyClothTool에 오신 것을 환영합니다 - 초기 설정" />
+  <String Key="FR_Welcome" Value="grzyClothTool에 오신 것을 환영합니다!" />
+  <String Key="FR_FirstTimeSetup" Value="초기 설정" />
+  <String Key="FR_SelectMainFolder" Value="메인 프로젝트 폴더 선택" />
+  <String Key="FR_MainFolderDesc" Value="모든 자체 포함 프로젝트가 저장될 메인 폴더를 선택하세요." />
+  <String Key="FR_Example" Value="예: " />
+  <String Key="FR_SelectFolderFirst" Value="계속하기 전에 메인 폴더를 선택하세요." />
+  <String Key="FR_NoRootDrive" Value="루트 드라이브(예: C:\)는 메인 폴더로 사용할 수 없습니다. 하위 폴더를 선택하거나 만드세요." />
+  <String Key="FR_AccessDenied" Value="접근이 거부되었습니다. 쓰기 권한이 있는 폴더를 선택하세요." />
+  <String Key="FR_QuitConfirm" Value="앱을 계속 사용하려면 메인 폴더를 선택해야 합니다.&#x0a;&#x0a;앱이 종료됩니다. 계속하시겠습니까?" />
+
+  <!-- ===== Log / Accounts / Splash ===== -->
+  <String Key="Log_Title" Value="로그" />
+  <String Key="Log_Timestamp" Value="시간" />
+  <String Key="Log_Message" Value="메시지" />
+  <String Key="Acc_PatreonInfo" Value="Patreon 정보" />
+  <String Key="Acc_Login" Value="로그인" />
+  <String Key="Acc_Logout" Value="로그아웃" />
+  <String Key="Acc_LoginFailed" Value="로그인하지 못했습니다" />
+  <String Key="Splash_Loading" Value="불러오는 중..." />
+
+  <!-- ===== Popups (SaveHelper / FileHelper / Home / MainWindow / ProjectWindow / AddonManager / SelectedDrawable / DrawableList) ===== -->
+  <String Key="Save_UnsavedConfirm" Value="저장되지 않은 변경 사항이 있습니다. 이 작업을 계속하시겠습니까?" />
+  <String Key="Save_BrokenFile" Value="이 저장 파일은 불러올 수 없으며 손상된 것으로 보입니다.&#x0a;&#x0a;저장 파일:&#x0a;{0}&#x0a;&#x0a;오류:&#x0a;{1}&#x0a;&#x0a;백업 저장 파일 {2}개를 찾았습니다. 가장 최근 백업은 {3}에 만들어졌습니다.&#x0a;&#x0a;대신 가장 최근의 정상 백업을 불러오시겠습니까?" />
+  <String Key="Save_BackupLoaded" Value="백업 저장 파일을 불러왔습니다:&#x0a;{0}" />
+  <String Key="File_OpenLocError" Value="파일 위치를 여는 중 오류가 발생했습니다: {0}" />
+  <String Key="Home_ConfigureFolder" Value="먼저 설정에서 메인 프로젝트 폴더를 구성하세요." />
+  <String Key="Home_FolderMissing" Value="메인 프로젝트 폴더가 존재하지 않습니다: {0}&#x0a;&#x0a;설정에서 업데이트하세요." />
+  <String Key="Home_InvalidName" Value="프로젝트 이름에 잘못된 문자가 있습니다. 다른 이름을 선택하세요." />
+  <String Key="Home_SaveGone" Value="이 저장 파일은 더 이상 존재하지 않습니다." />
+  <String Key="MW_SelectMeta" Value=".meta 파일 선택" />
+  <String Key="MW_SelectMetaAdd" Value="추가할 .meta 파일 선택" />
+  <String Key="MW_ImportTitle" Value="프로젝트 가져오기" />
+  <String Key="MW_ExportTitle" Value="프로젝트 내보내기" />
+  <String Key="MW_NoMeta" Value="유효한 .meta 파일이 선택되지 않았습니다." />
+  <String Key="MW_NoYdd" Value="선택한 .meta 파일에 대한 드로어블 파일(.ydd)을 찾지 못했습니다.&#x0a;&#x0a;.ydd 파일이 .meta 파일과 같은 디렉터리 또는 그 하위 디렉터리에 있는지 확인하세요." />
+  <String Key="PW_NoSelection" Value="선택된 드로어블이 없습니다" />
+  <String Key="PW_DeleteOne" Value="이 드로어블을 삭제하시겠습니까? ({0})" />
+  <String Key="PW_DeleteMany" Value="선택한 드로어블 {0}개를 삭제하시겠습니까?" />
+  <String Key="PW_DeleteNumbersNote" Value="&#x0a;이 드로어블 이후의 모든 번호가 변경됩니다!&#x0a;&#x0a;대신 예비 슬롯으로 바꾸시겠습니까?" />
+  <String Key="PW_NoProject" Value="현재 불러온 프로젝트가 없습니다. 먼저 프로젝트를 만들거나 여세요." />
+  <String Key="PW_DropError" Value="끌어다 놓은 파일을 처리하는 중 오류가 발생했습니다:&#x0a;&#x0a;{0}" />
+  <String Key="AM_DuplicatePopup" Value="중복 드로어블이 감지되었습니다!&#x0a;&#x0a;추가하려는 드로어블은 다음 항목과 동일한 것으로 보입니다:&#x0a;{0}&#x0a;&#x0a;이 새 드로어블은 추가되지만 중복으로 표시됩니다.&#x0a;&#x0a;계속하시겠습니까?" />
+  <String Key="AM_NoYddMeta" Value="선택한 .meta 파일에 대한 .ydd 파일을 찾을 수 없습니다 ({0})" />
+  <String Key="AM_NoYmtMeta" Value="선택한 .meta 파일에 대한 .ymt 파일을 찾을 수 없습니다 ({0})" />
+  <String Key="AddonTab_Name" Value="애드온 {0}" />
+  <String Key="SD_MaxTextures" Value="드로어블당 텍스처는 {0}개를 넘을 수 없습니다!" />
+  <String Key="SD_LimitReached" Value="{0}개 텍스처 제한에 도달했습니다. 마지막으로 추가된 텍스처: {1}." />
+  <String Key="SD_MixedState" Value="일부 텍스처는 이미 최적화되어 있고 다른 텍스처는 그렇지 않습니다. 상태가 같은 텍스처를 선택하세요." />
+  <String Key="SD_DropTexError" Value="끌어다 놓은 텍스처 파일을 처리하는 중 오류가 발생했습니다:&#x0a;&#x0a;{0}" />
+  <String Key="SD_SizeMismatch" Value="{0} 텍스처의 크기가 다른 텍스처와 다릅니다!" />
+  <String Key="SD_ReplaceFailed" Value="텍스처를 바꾸지 못했습니다: {0}" />
+  <String Key="SD_ReplaceEmbeddedFailed" Value="임베디드 텍스처를 바꾸지 못했습니다: {0}" />
+  <String Key="SD_NothingToExport" Value="이 임베디드 텍스처는 누락되어 있어 내보낼 이미지 데이터가 없습니다." />
+  <String Key="SD_RenameTitle" Value="임베디드 텍스처 이름 바꾸기" />
+  <String Key="SD_EnterName" Value="새 이름 입력:" />
+  <String Key="DL_AddonFull" Value="선택한 애드온에는 선택한 드로어블들을 담을 수 없습니다." />
+  <String Key="DL_IgnoreConfirm" Value="경고를 무시해도 이 드로어블의 경고 표시가 숨겨질 뿐입니다. 에셋 자체는 여전히 수정이 필요할 수 있으며, 이 옵션을 끄면 경고가 다시 표시됩니다.&#x0a;&#x0a;이 드로어블의 경고를 무시하시겠습니까?" />
+  <String Key="DL_DupFailed" Value="드로어블을 복제하지 못했습니다: {0}" />
+  <String Key="DL_ReplaceFailed" Value="드로어블을 바꾸지 못했습니다: {0}" />
+  <!-- 3D preview (CodeWalker CustomPedsForm) -->
+  <String Key="Pv_Initialising" Value="초기화 중" />
+  <String Key="Pv_Scanning" Value="스캔 중..." />
+  <String Key="Pv_Geometries" Value="지오메트리 {0}개" />
+  <String Key="Pv_Status" Value="그려짐: 지오메트리 {0}, 불러옴: 드로어블 {1}, 텍스처 {2}, Vram: {3}, FPS: {4}" />
+  <String Key="Pv_LoadingTimecycles" Value="타임사이클 불러오는 중..." />
+  <String Key="Pv_TimecycleFailed" Value="경고: 타임사이클 불러오기 실패" />
+  <String Key="Pv_LoadingMaterials" Value="머티리얼 불러오는 중..." />
+  <String Key="Pv_MaterialsFailed" Value="경고: 머티리얼 불러오기 실패" />
+  <String Key="Pv_LoadingWeather" Value="날씨 불러오는 중..." />
+  <String Key="Pv_WeatherFailed" Value="경고: 날씨 불러오기 실패" />
+  <String Key="Pv_LoadingClouds" Value="구름 불러오는 중..." />
+  <String Key="Pv_CloudsWarning" Value="경고: 구름 불러오기 실패" />
+  <String Key="Pv_GtaFilesCorrupted" Value="오류: GTA V 파일을 찾을 수 없거나 손상되었습니다. 3D 미리보기를 사용할 수 없습니다." />
+  <String Key="Pv_KeysNotFound" Value="키를 찾을 수 없습니다! 있을 수 없는 상황입니다." />
+  <String Key="Pv_ShaderError" Value="셰이더 불러오기 오류!" />
+  <String Key="Pv_Error" Value="오류" />
+  <String Key="Pv_TabPed" Value="페드" />
+  <String Key="Pv_TabModels" Value="모델" />
+  <String Key="Pv_TabTextures" Value="텍스처" />
+  <String Key="Pv_TabOptions" Value="옵션" />
+  <String Key="Pv_TabCamera" Value="카메라" />
+  <String Key="Pv_Ped" Value="페드:" />
+  <String Key="Pv_Custom" Value="사용자 지정:" />
+  <String Key="Pv_PolygonCount" Value="폴리곤 수: " />
+  <String Key="Pv_VertexCount" Value="버텍스 수:" />
+  <String Key="Pv_SelectedDrawable" Value="선택한 드로어블:" />
+  <String Key="Pv_Animation" Value="애니메이션:" />
+  <String Key="Pv_Clip" Value="클립:" />
+  <String Key="Pv_ClipDict" Value="클립 사전:" />
+  <String Key="Pv_PlaybackSpeed" Value="재생 속도:" />
+  <String Key="Pv_EnableAnimation" Value="애니메이션 사용" />
+  <String Key="Pv_EnableRootMotion" Value="루트 모션 사용" />
+  <String Key="Pv_LiveTexturePreview" Value="라이브 텍스처 미리보기" />
+  <String Key="Pv_Diffuse" Value="디퓨즈" />
+  <String Key="Pv_Normal" Value="노멀" />
+  <String Key="Pv_Specular" Value="스페큘러" />
+  <String Key="Pv_Enable" Value="사용" />
+  <String Key="Pv_Disable" Value="사용 안 함" />
+  <String Key="Pv_OnlySelectedDrawable" Value="선택한 드로어블만" />
+  <String Key="Pv_AutoRotatePed" Value="페드 자동 회전" />
+  <String Key="Pv_EnableFloor" Value="바닥 표시" />
+  <String Key="Pv_Wireframe" Value="와이어프레임" />
+  <String Key="Pv_ShowSkeletons" Value="스켈레톤 표시" />
+  <String Key="Pv_Shadows" Value="그림자" />
+  <String Key="Pv_HdrRendering" Value="HDR 렌더링" />
+  <String Key="Pv_StatusBar" Value="상태 표시줄" />
+  <String Key="Pv_ErrorConsole" Value="오류 콘솔" />
+  <String Key="Pv_TexSampler" Value="텍스처 샘플러:" />
+  <String Key="Pv_RenderMode" Value="렌더 모드:" />
+  <String Key="Pv_TexCoords" Value="텍스처 좌표:" />
+  <String Key="Pv_TimeOfDay" Value="시간대:" />
+  <String Key="Pv_ControlLightDirection" Value="빛 방향 조절" />
+  <String Key="Pv_SaveAsDefault" Value="기본값으로 저장" />
+  <String Key="Pv_ResetCamera" Value="카메라 초기화" />
+  <String Key="Pv_AddPreset" Value="프리셋 추가" />
+  <String Key="Pv_Position" Value="위치:" />
+  <String Key="Pv_Rotation" Value="회전:" />
+  <String Key="Pv_Distance" Value="거리:" />
+  <String Key="Pv_EmptyModelHint" Value="(빈 모델은 {0})" />
+  <String Key="Pv_SelectedNode" Value="선택됨 ({0})" />
+  <String Key="Pv_SavedNode" Value="저장됨 ({0})" />
+  <String Key="Pv_LodHigh" Value="높은 디테일" />
+  <String Key="Pv_LodMed" Value="중간 디테일" />
+  <String Key="Pv_LodLow" Value="낮은 디테일" />
+  <String Key="Pv_LodVLow" Value="매우 낮은 디테일" />
+  <String Key="Pv_NoFolderSpecified" Value="지정된 폴더 없음" />
+  <String Key="Pv_FolderDoesNotExist" Value="&quot;{0}&quot; 폴더가 존재하지 않습니다" />
+  <String Key="Pv_ExeNotFound" Value="&quot;{0}&quot; 폴더에서 GTA5.exe를 찾을 수 없습니다" />
+  <String Key="Pv_AnimAlreadyLoaded" Value="애니메이션이 이미 불러와져 있습니다: {0}" />
+  <String Key="Pv_AnimLoaded" Value="사용자 지정 애니메이션을 불러왔습니다: {0}  (클립 {1}개)" />
+  <String Key="Pv_InvalidAnimFile" Value="잘못된 애니메이션 파일: {0}" />
+  <String Key="Pv_FileLoadError" Value="{0} 파일 불러오기 오류:&#x0a;{1}" />
+</Language>

@@ -1,0 +1,469 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Language Name="Türkçe" Culture="tr-TR">
+  <!-- Navigation / common -->
+  <String Key="Back" Value="Geri" />
+  <String Key="Settings" Value="Ayarlar" />
+
+  <!-- Settings page: polygon limits -->
+  <String Key="Settings_PolygonLimit" Value="Drawable çokgen sınırı" />
+  <String Key="Settings_PolygonLimit_Hint" Value="Drawable çokgen sayısı sınırını ayarlar; bu sayı aşılırsa uyarı gösterilir" />
+  <String Key="Settings_LodHigh" Value="Yüksek LOD" />
+  <String Key="Settings_LodMedium" Value="Orta LOD" />
+  <String Key="Settings_LodLow" Value="Düşük LOD" />
+
+  <!-- Settings page: texture resolution limits -->
+  <String Key="Settings_TextureLimits" Value="Doku çözünürlük sınırları" />
+  <String Key="Settings_TextureLimits_Hint" Value="Her doku türü için en yüksek çözünürlüğü ayarlar. Genişlik veya yükseklik sınırı aşarsa bir uyarı gösterilir" />
+  <String Key="Settings_TextureDiffuse" Value="Diffuse" />
+  <String Key="Settings_TextureNormal" Value="Normal" />
+  <String Key="Settings_TextureSpecular" Value="Specular" />
+
+  <!-- Settings page: drawable list grouping -->
+  <String Key="Settings_Grouping" Value="Drawable listesi gruplandırma" />
+  <String Key="Settings_Grouping_Hint" Value="Drawable listesinde gösterilen bölüm başlıklarını denetler." />
+  <String Key="Settings_Grouping_None" Value="Yok - bölüm olmayan tek bir düz liste" />
+  <String Key="Settings_Grouping_ByType" Value="Türe göre - kıyafet veya prop türüne göre bölümler" />
+  <String Key="Settings_Grouping_ByGroup" Value="Gruba göre - özel gruplarınıza göre bölümler" />
+  <String Key="Settings_Grouping_Both" Value="Her ikisi - önce özel gruplar, içinde türler" />
+
+  <!-- Settings page: drawables per addon -->
+  <String Key="Settings_PerAddon" Value="Addon başına drawable" />
+  <String Key="Settings_PerAddon_Hint" Value="Yeni bir addon oluşturulmadan önce tek bir addon'da tutulan her türden en fazla drawable sayısı. Bunu değiştirmek mevcut addon'ları yeniden düzenler." />
+  <String Key="Settings_PerAddon_MaxNumber" Value="Addon başına en fazla drawable sayısı (0-255)" />
+
+  <!-- Settings page: general -->
+  <String Key="Settings_General" Value="Genel ayarlar" />
+  <String Key="Settings_MainProjectsFolder" Value="Ana Projeler Klasörü" />
+  <String Key="Settings_MainProjectsFolder_Desc" Value="Tüm kıyafet projelerinin saklandığı ana klasör" />
+  <String Key="Settings_MainProjectsFolder_Title" Value="Ana Projeler Klasörünüzü seçin" />
+  <String Key="Settings_GTAVPath" Value="Mevcut GTAV Yolu" />
+  <String Key="Settings_GTAVPath_Desc" Value="3D önizlemenin çalışması için GTAV yolu gereklidir" />
+  <String Key="Settings_GTAVPath_Title" Value="GTA V yolunuzu seçin" />
+  <String Key="Settings_DisplayDrawablePath" Value="Drawable yolunu göster" />
+  <String Key="Settings_DisplayDrawablePath_Desc" Value="Etkinleştirilirse seçili drawable için kullanılan yol gösterilir" />
+  <String Key="Settings_AutoDeleteFiles" Value="Drawable dosyalarını otomatik sil" />
+  <String Key="Settings_AutoDeleteFiles_Desc" Value="Etkinleştirilirse, addon'dan bir drawable sildiğinizde ilişkili dosyalar sisteminizden otomatik olarak kaldırılır" />
+  <String Key="Settings_AutoDeleteFiles_Warning" Value="UYARI: Bu işlev bilgisayarınızdaki dosyaları değiştirecek ve kaldıracaktır. Kaldırılan dosyalar geri alınamaz.&#x0a;&#x0a;Etkinleştirmek istediğinizden emin misiniz?" />
+  <String Key="Settings_MarkNewDrawables" Value="Yeni drawable'ları işaretle" />
+  <String Key="Settings_MarkNewDrawables_Desc" Value="Etkinleştirilirse yeni drawable'lar sarı bir nokta ile işaretlenir" />
+
+  <!-- Settings page: language -->
+  <String Key="Settings_Language" Value="Dil" />
+  <String Key="Settings_Language_Desc" Value="Arayüz dilini seçin. Diller Languages klasöründen yüklenir - yeni bir XML dosyası ekleyerek dil ekleyebilirsiniz." />
+
+  <!-- ===== MainWindow ===== -->
+  <String Key="Menu_Project" Value="_Proje" />
+  <String Key="Menu_BackToHome" Value="_Ana ekrana dön" />
+  <String Key="Menu_Save" Value="_Kaydet" />
+  <String Key="Menu_OpenAddon" Value="_Addon Aç" />
+  <String Key="Menu_OpenAddonTip" Value="Addon dosyalarını açar (mevcut projenin yerini alır)" />
+  <String Key="Menu_AddAddon" Value="_Addon Ekle" />
+  <String Key="Menu_AddAddonTip" Value="Addon dosyalarını mevcut projeye ekler" />
+  <String Key="Menu_ImportProject" Value="_Proje İçe Aktar" />
+  <String Key="Menu_ExportProject" Value="_Proje Dışa Aktar" />
+  <String Key="Menu_Settings" Value="_Ayarlar" />
+  <String Key="Menu_View" Value="_Görünüm" />
+  <String Key="Menu_Logs" Value="_Günlükler" />
+  <String Key="Menu_DuplicateInspector" Value="_Kopya İnceleyici" />
+  <String Key="Link_Discord" Value="Discord" />
+  <String Key="Link_SourceCode" Value="Kaynak kodu" />
+  <String Key="Link_Support" Value="Bana destek ol!" />
+  <String Key="Dock_3DPreview" Value="3D Önizleme" />
+
+  <!-- ===== Common buttons / titles ===== -->
+  <String Key="Btn_Close" Value="Kapat" />
+  <String Key="Btn_Cancel" Value="İptal" />
+  <String Key="Btn_Open" Value="Aç" />
+  <String Key="Btn_Refresh" Value="Yenile" />
+  <String Key="Btn_SelectAll" Value="Tümünü Seç" />
+  <String Key="Btn_SelectNone" Value="Seçimi Kaldır" />
+  <String Key="Btn_Confirm" Value="Onayla" />
+  <String Key="Btn_Create" Value="Oluştur" />
+  <String Key="Btn_Continue" Value="Devam" />
+  <String Key="Btn_Preview" Value="Önizleme" />
+  <String Key="Btn_Browse" Value="Gözat..." />
+  <String Key="Title_Error" Value="Hata" />
+  <String Key="Title_Info" Value="Bilgi" />
+  <String Key="Title_Warning" Value="Uyarı" />
+  <String Key="Title_Success" Value="Başarılı" />
+  <String Key="Title_ConfirmDelete" Value="Silmeyi Onayla" />
+  <String Key="Title_ConfirmBulkDelete" Value="Toplu Silmeyi Onayla" />
+  <String Key="Title_ConfirmDeleteAll" Value="Tüm Kopyaları Silmeyi Onayla" />
+  <String Key="Title_SetupRequired" Value="Kurulum Gerekiyor" />
+  <String Key="Title_ConfigRequired" Value="Yapılandırma Gerekiyor" />
+  <String Key="Title_FolderNotFound" Value="Klasör Bulunamadı" />
+  <String Key="Title_InvalidName" Value="Geçersiz Ad" />
+  <String Key="Title_OpenSave" Value="Kayıt Dosyasını Aç" />
+  <String Key="Title_SaveNotFound" Value="Dosya Bulunamadı" />
+  <String Key="Title_NoDrawables" Value="Drawable Bulunamadı" />
+  <String Key="Title_DeleteDrawable" Value="Drawable sil" />
+  <String Key="Title_NoProject" Value="Proje Yok" />
+  <String Key="Title_FilesNotAccessible" Value="Dosyalara Erişilemiyor" />
+  <String Key="Title_DragDropError" Value="Sürükle Bırak Hatası" />
+  <String Key="Title_DuplicateDetected" Value="Kopya Drawable Algılandı" />
+  <String Key="Title_AddonFull" Value="Addon dolu" />
+  <String Key="Title_BrokenSave" Value="Bozuk Kayıt Dosyası" />
+  <String Key="Title_BackupLoaded" Value="Yedek Yüklendi" />
+  <String Key="Title_UnsavedChanges" Value="Kaydedilmemiş değişiklikler" />
+  <String Key="Title_NothingToExport" Value="Dışa aktarılacak bir şey yok" />
+
+  <!-- ===== CustomMessageBox buttons ===== -->
+  <String Key="MsgBox_OK" Value="Tamam" />
+  <String Key="MsgBox_Cancel" Value="İptal" />
+  <String Key="MsgBox_Yes" Value="Evet" />
+  <String Key="MsgBox_No" Value="Hayır" />
+  <String Key="MsgBox_OpenFolder" Value="Klasörü Aç" />
+  <String Key="MsgBox_Delete" Value="Sil" />
+  <String Key="MsgBox_Replace" Value="Değiştir" />
+  <String Key="MsgBox_Male" Value="Erkek" />
+  <String Key="MsgBox_Female" Value="Kadın" />
+
+  <!-- ===== Home ===== -->
+  <String Key="Home_StartJourney" Value="Yolculuğuna başla" />
+  <String Key="Home_CreateNewProject" Value="Yeni proje oluştur" />
+  <String Key="Home_ImportProject" Value="Proje içe aktar" />
+  <String Key="Home_OpenAddon" Value="Addon aç" />
+  <String Key="Home_OpenSave" Value="Kayıt aç" />
+  <String Key="Home_RecentlyOpened" Value="Son açılanlar" />
+  <String Key="Home_SelfContained" Value="BAĞIMSIZ" />
+  <String Key="Home_External" Value="HARİCİ" />
+  <String Key="Home_AddonsSuffix" Value=" addon" />
+  <String Key="Home_DrawablesSuffix" Value=" drawable" />
+  <String Key="Home_LastModified" Value="Son değiştirme: " />
+  <String Key="Home_NoRecentProjects" Value="Son proje yok" />
+  <String Key="Home_ExploreTools" Value="Diğer araçlarımı keşfet" />
+  <String Key="Home_ClickToLearnMore" Value="Daha fazla bilgi için tıkla" />
+  <String Key="Home_DidYouKnow" Value="Biliyor muydunuz?" />
+  <String Key="Home_LatestChanges" Value="Son değişiklikler" />
+  <String Key="Home_VersionPrefix" Value="Sürüm: " />
+  <String Key="Home_ViewChangelog" Value="GitHub'da tam değişiklik günlüğünü görüntüle" />
+  <String Key="Home_Supporters" Value="Destekçiler" />
+  <String Key="Home_ToolOptimizeDesc" Value="YDD modellerini optimize eder, görsel kaliteyi korurken çokgen ve köşe sayısını azaltır." />
+  <String Key="Home_ToolTattooDesc" Value="Önizleme ile dövme oluşturur ve düzenler; FiveM için hızlı addon kaynağı üretir." />
+  <String Key="Home_FetchPatreonsFailed" Value="Patreon destekçileri alınamadı" />
+  <String Key="Home_FetchVersionFailed" Value="Sürüm bilgisi alınamadı" />
+  <String Key="Home_ChangelogFailed" Value="Değişiklik günlüğü öne çıkanları yüklenemedi" />
+
+  <!-- ===== Did you know ===== -->
+  <String Key="DYK_1" Value="Mevcut herhangi bir addon'u açabilirsiniz; topuklar veya şapkalar gibi tüm özellikler yüklenir." />
+  <String Key="DYK_2" Value="Bitmemiş bir projeyi dışa aktarabilir, daha sonra içe aktararak üzerinde çalışmaya devam edebilirsiniz." />
+  <String Key="DYK_3" Value="Ayarlarca koyu temayı etkinleştirmek için bir anahtar vardır." />
+  <String Key="DYK_4" Value="3D önizlemede 'canlı doku' özelliği var mı? Değişikliklerden sonra bile dokunuzun model üzerinde nasıl göründüğünü gerçek zamanlı gösterir." />
+  <String Key="DYK_5" Value="Seçili drawable'ı açılır pencere olmadan anında silmek için SHIFT + DEL tuşlarına basabilirsiniz." />
+  <String Key="DYK_6" Value="Seçili drawable'ı anında yedek drawable ile değiştirmek için CTRL + DEL tuşlarına basabilirsiniz." />
+  <String Key="DYK_7" Value="Drawable'larınızı yedekleyebilir, daha sonra gerçek modelle değiştirebilirsiniz." />
+  <String Key="DYK_8" Value="Aylık Patreon ile bana destek olmak aracın gelişimini hızlandırır!" />
+  <String Key="DYK_9" Value="Drawable'ınızda veya dokunuzda neyin yanlış olduğunu görmek için uyarı simgesinin üzerine gelebilirsiniz." />
+
+  <!-- ===== ProjectWindow ===== -->
+  <String Key="PW_Drawables" Value="Drawable'lar" />
+  <String Key="PW_Search" Value="Ara..." />
+  <String Key="PW_AddDrawables" Value="DRAWABLE EKLE" />
+  <String Key="PW_SelectFolderAuto" Value="Klasör Seç (otomatik)" />
+  <String Key="PW_SelectFilesFemale" Value="Dosyaları Kadın olarak seç" />
+  <String Key="PW_SelectFolderFemale" Value="Klasörü Kadın olarak seç" />
+  <String Key="PW_SelectFilesMale" Value="Dosyaları Erkek olarak seç" />
+  <String Key="PW_SelectFolderMale" Value="Klasörü Erkek olarak seç" />
+  <String Key="PW_DeleteTip" Value="Seçili drawable'ı sil" />
+  <String Key="PW_3DPreview" Value="3D ÖNİZLEME" />
+  <String Key="PW_Build" Value="DERLE" />
+
+  <!-- ===== SelectedDrawable ===== -->
+  <String Key="SD_NoDrawableSelected" Value="Drawable seçilmedi" />
+  <String Key="SD_SelectPrompt" Value="Özelliklerini görüntülemek ve düzenlemek için listeden bir drawable seçin" />
+  <String Key="SD_ReservedTitle" Value="Yedek Drawable" />
+  <String Key="SD_ReservedDesc" Value="Bu bir yedek drawable yuvasıdır ve düzenlenemez." />
+  <String Key="SD_ReplaceReserved" Value="YEDEK DRAWABLE'I DEĞİŞTİR" />
+  <String Key="SD_OptionsDisabled" Value="Seçenekler Devre Dışı" />
+  <String Key="SD_Warning" Value="UYARI" />
+  <String Key="SD_MismatchWarning" Value="Seçili drawable'lar tam olarak aynı değil. Drawable seçeneklerini düzenlemek için aynı olanları seçin veya zorla geçersiz kılmak için aşağıdaki düğmeye tıklayın." />
+  <String Key="SD_OverrideEnabled" Value="GEÇERSİZ KILMA ETKİN" />
+  <String Key="SD_OverrideDisabledDesc" Value="Farklı türdeki drawable'lar için geçersiz kılma etkinleştirilemez. Yalnızca tek bir drawable türü seçin" />
+  <String Key="SD_DrawableOptions" Value="Drawable Seçenekleri" />
+  <String Key="SD_PreviewOptions" Value="Önizleme Seçenekleri" />
+  <String Key="SD_Organization" Value="Düzen" />
+  <String Key="SD_Audio" Value="Ses" />
+  <String Key="SD_RenderFlag" Value="RenderFlag" />
+  <String Key="SD_HasSkin" Value="Skin Var" />
+  <String Key="SD_Flags" Value="Bayraklar" />
+  <String Key="SD_HidesHair" Value="Saçı Gizler" />
+  <String Key="SD_EnableHairScale" Value="Saç ölçeğini etkinleştir" />
+  <String Key="SD_HairScale" Value="Saç ölçeği" />
+  <String Key="SD_EnableHighHeels" Value="Yüksek topuğu etkinleştir" />
+  <String Key="SD_HighHeelsAmount" Value="Yüksek topuk miktarı" />
+  <String Key="SD_RunPreviewToEnable" Value="Seçenekleri etkinleştirmek için 3D Önizleme'yi çalıştırın" />
+  <String Key="SD_KeepPreview" Value="Önizlemeyi koru" />
+  <String Key="SD_Group" Value="Grup" />
+  <String Key="SD_MultipleGroups" Value="(Birden fazla grup)" />
+  <String Key="SD_Tags" Value="Etiketler" />
+  <String Key="SD_DisplayName" Value="Görünen Ad" />
+  <String Key="SD_DrawableType" Value="Drawable Türü" />
+  <String Key="SD_Sex" Value="Cinsiyet" />
+  <String Key="SD_FirstPersonFile" Value="Birinci şahıs dosyası" />
+  <String Key="SD_ClothPhysicsFile" Value="Kumaş fiziği dosyası (.yld)" />
+  <String Key="SD_Textures" Value="Dokular" />
+  <String Key="SD_Embedded" Value="Gömülü" />
+  <String Key="SD_TipTexWarning" Value="En az bir dokuda uyarı var" />
+  <String Key="SD_TipEmbeddedWarning" Value="En az bir gömülü dokuda uyarı var" />
+  <String Key="SD_TipOptimized" Value="Bu doku kaynak derlemesinde optimize edilecek" />
+  <String Key="SD_TipNotFound" Value="Doku bulunamadı. Bu .ytd büyük olasılıkla boş" />
+  <String Key="SD_AddTextures" Value="DOKU EKLE" />
+  <String Key="SD_DeleteSelected" Value="Seçilenleri Sil" />
+  <String Key="SD_Menu_Remove" Value="Kaldır" />
+  <String Key="Menu_Replace" Value="Değiştir" />
+  <String Key="Menu_OpenFileLocation" Value="Dosya konumunu aç" />
+  <String Key="SD_Menu_ExportYTD" Value="YTD olarak dışa aktar" />
+  <String Key="SD_Menu_TexDDS" Value="Dokuyu DDS olarak dışa aktar" />
+  <String Key="SD_Menu_TexPNG" Value="Dokuyu PNG olarak dışa aktar" />
+  <String Key="SD_TipReplacement" Value="Bu bir yedekleme dokusudur" />
+  <String Key="SD_Menu_Rename" Value="Yeniden adlandır" />
+  <String Key="SD_Menu_ExportDDS" Value="DDS olarak dışa aktar" />
+  <String Key="SD_Menu_ExportPNG" Value="PNG olarak dışa aktar" />
+  <String Key="SD_ForceOverride" Value="Zorla Geçersiz Kıl" />
+  <String Key="SD_OverrideOff" Value="Geçersiz Kılma Devre Dışı" />
+  <String Key="SD_OptimizeTexture" Value="Dokuyu optimize et" />
+  <String Key="SD_UndoOptimize" Value="Optimize etmeyi geri al" />
+  <String Key="SD_NotAvailable" Value="Yok" />
+  <String Key="SD_SelectedCount" Value="{0} drawable seçildi" />
+  <String Key="SD_ExportError" Value="Dışa aktarma hatası" />
+  <String Key="SD_ExportErrorBody" Value="Dışa aktarma sırasında bir hata oluştu: {0}" />
+  <String Key="Preview_GTAIssue" Value="3D Önizleme kullanılamıyor (GTA V kurulum sorunu - günlüğe bakın)" />
+  <String Key="Preview_GPUIssue" Value="3D Önizleme kullanılamıyor (GPU/ekran kartı hatası - günlüğe bakın)" />
+  <String Key="DI_NoDuplicates" Value="Kopya bulunamadı" />
+  <String Key="PSD_Open" Value="Aç" />
+  <String Key="PSD_FoundDrawablesIn" Value="{1} .meta dosyasında {0} drawable bulundu" />
+  <String Key="PSD_FoundDrawables" Value="{0} drawable bulundu" />
+
+  <!-- ===== DrawableList / misc controls ===== -->
+  <String Key="DL_ShowInDupInspector" Value="Kopya İnceleyici'de göster" />
+  <String Key="DL_IgnoreWarnings" Value="Uyarıları yoksay" />
+  <String Key="DL_Delete" Value="Sil" />
+  <String Key="DL_DuplicateToOpposite" Value="Karşı cinsiyete kopyala" />
+  <String Key="DL_MoveToAnotherAddon" Value="Başka bir addon'a taşı" />
+  <String Key="DL_Move" Value="Taşı" />
+  <String Key="DL_ExportYDD" Value="YDD olarak dışa aktar" />
+  <String Key="DL_ExportYDDTex" Value="Dokularla birlikte YDD olarak dışa aktar" />
+  <String Key="DL_ExportTexDDS" Value="Yalnızca dokuları DDS olarak dışa aktar" />
+  <String Key="DL_ExportTexPNG" Value="Yalnızca dokuları PNG olarak dışa aktar" />
+  <String Key="DL_Reserved" Value="Yedek" />
+  <String Key="DL_New" Value="Yeni" />
+  <String Key="DL_Selected" Value="Seçili" />
+  <String Key="Btn_Add" Value="Ekle" />
+  <String Key="Tip_ClearGroup" Value="Grubu Temizle" />
+  <String Key="Preview_Unavailable" Value="3D Önizleme kullanılamıyor - Ayarlar'da geçerli bir GTA V yolu belirleyin" />
+  <String Key="Preview_DisabledErrors" Value="Hatalar nedeniyle 3D Önizleme devre dışı (günlüğe bakın)" />
+
+  <!-- ===== DuplicateBatchDialog ===== -->
+  <String Key="Dup_Title" Value="Kopya Drawable'lar Algılandı" />
+  <String Key="Dup_Desc" Value="Aşağıdaki drawable'lar mevcut öğelerin kopyası gibi görünüyor. Eklemek istediklerinizi seçin:" />
+  <String Key="Dup_CancelAll" Value="Tümünü İptal Et" />
+
+  <!-- ===== ProjectSetupDialog ===== -->
+  <String Key="PSD_Title" Value="Proje Kurulumu" />
+  <String Key="PSD_ProjectName" Value="Proje Adı" />
+  <String Key="PSD_ProjectType" Value="Proje Türü" />
+  <String Key="PSD_SelfContained" Value="Bağımsız" />
+  <String Key="PSD_SelfContainedDesc" Value="Dosyalar proje klasörüne kopyalanır. Proje kolayca taşınabilir veya paylaşılabilir." />
+  <String Key="PSD_External" Value="Harici" />
+  <String Key="PSD_ExternalDesc" Value="Dosyalar özgün konumlarında kalır. Daha az disk alanı kullanır ama taşınabilir değildir." />
+  <String Key="PSD_ExternalWarning" Value="Özgün dosyaları taşımak veya silmek projeyi bozar." />
+  <String Key="PSD_CreateNewTitle" Value="Yeni Proje Oluştur" />
+  <String Key="PSD_OpenAddonTitle" Value="Mevcut Addon'u Aç" />
+  <String Key="PSD_ExistsInline" Value="&quot;{0}&quot; adında bir proje zaten var. Devam edilirse üzerine yazılacak." />
+  <String Key="PSD_ExistsTitle" Value="Proje Zaten Var" />
+  <String Key="PSD_ExistsOverwrite" Value="&quot;{0}&quot; adında bir proje zaten var.&#x0a;&#x0a;Üzerine yazmak istiyor musunuz? Bu işlem geri alınamaz." />
+
+  <!-- ===== BuildWindow ===== -->
+  <String Key="Build_Title" Value="grzyClothTool - Kaynak derle" />
+  <String Key="Build_SelectType" Value="Kaynak türünü seçin" />
+  <String Key="Build_Singleplayer" Value="Tek Oyunculu" />
+  <String Key="Build_ProjectName" Value="Proje adı" />
+  <String Key="Build_OutputFolder" Value="Çıktı klasörü" />
+  <String Key="Build_SeparateAddons" Value="Addon'ları ayrı kaynaklar olarak derle" />
+  <String Key="Build_Button" Value="Kaynağı derle" />
+  <String Key="Build_PathError" Value="Derleme yolu belirlenemedi. Lütfen proje ayarlarınızı kontrol edin." />
+  <String Key="Build_NoDrawables" Value="Drawable bulunamadı. Kaynak derleyebilmek için drawable ekleyin." />
+  <String Key="Build_FillFields" Value="Lütfen tüm alanları doldurun. Bir projenin yüklü olduğundan emin olun." />
+  <String Key="Build_Done" Value="Derleme tamamlandı, geçen süre: {0}" />
+  <String Key="Build_DoneTitle" Value="Derleme tamamlandı" />
+  <String Key="Build_Failed" Value="Derleme başarısız oldu:&#x0a;&#x0a;{0}" />
+  <String Key="Build_NameEmpty" Value="Proje adı boş olamaz" />
+  <String Key="Build_NameMinLen" Value="Proje adı en az 3 karakter uzunluğunda olmalıdır" />
+  <String Key="Build_NameMaxLen" Value="Proje adı 50 karakterden uzun olamaz" />
+  <String Key="Build_NameChars" Value="Proje adı yalnızca küçük harfler, sayılar ve alt çizgiler içerebilir" />
+
+  <!-- ===== OptimizeWindow ===== -->
+  <String Key="Opt_Title" Value="Dokuları optimize et" />
+  <String Key="Opt_CurrentTexture" Value="Mevcut doku" />
+  <String Key="Opt_OutputTexture" Value="Çıktı dokusu" />
+  <String Key="Opt_Name" Value="Ad: " />
+  <String Key="Opt_Compression" Value="Sıkıştırma: " />
+  <String Key="Opt_Width" Value="Genişlik: " />
+  <String Key="Opt_Height" Value="Yükseklik: " />
+  <String Key="Opt_Mipmaps" Value="Mipmap sayısı: " />
+  <String Key="Opt_DownscaleSize" Value="Doku boyutunu küçült" />
+  <String Key="Opt_SelectSize" Value="Doku boyutunu seçin" />
+  <String Key="Opt_ChangeCompression" Value="Doku sıkıştırmasını değiştir" />
+  <String Key="Opt_SelectCompression" Value="Sıkıştırmayı seçin" />
+  <String Key="Opt_QualityNote" Value="Burada doku boyutunu değiştirmek kaliteyi düşürür. Doku kalitesini korumak için bu işlem 3B yazılımlarla ve doku pişirme (bake) ile yapılmalıdır." />
+  <String Key="Btn_Optimize" Value="Optimize Et" />
+  <String Key="Opt_NoOptions" Value="Hiçbir optimizasyon seçeneği seçilmedi" />
+
+  <!-- ===== DrawableImportResolveWindow ===== -->
+  <String Key="DIR_Title" Value="Drawable içe aktarmayı çöz" />
+  <String Key="DIR_ShowResolved" Value="Çözülenleri göster" />
+  <String Key="DIR_Gender" Value="Cinsiyet" />
+  <String Key="DIR_ApplyGender" Value="Cinsiyeti uygula" />
+  <String Key="DIR_AssetType" Value="Varlık türü" />
+  <String Key="DIR_DrawableType" Value="Drawable türü" />
+  <String Key="DIR_ApplyProperties" Value="Özellikleri uygula" />
+
+  <!-- ===== DuplicateInspectorWindow ===== -->
+  <String Key="DI_Title" Value="Kopya İnceleyici" />
+  <String Key="DI_FoundGroups" Value="{0} kopya grubu bulundu" />
+  <String Key="DI_DeleteAllExceptFirst" Value="İlk Hariç Tümünü Sil" />
+  <String Key="DI_DeleteAllDuplicates" Value="Tüm Kopyaları Sil" />
+  <String Key="DI_ConfirmDelete" Value="'{0}' öğesini silmek istediğinizden emin misiniz?" />
+  <String Key="DI_ConfirmBulk" Value="Bu işlem bu gruptaki {0} kopya öğeyi silecek ve yalnızca ilkini bırakacaktır.&#x0a;&#x0a;Emin misiniz?" />
+  <String Key="DI_ConfirmDeleteAll" Value="Bu işlem {1} kopya grubundaki {0} kopya öğeyi silecek ve her gruptaki ilk öğeyi bırakacaktır.&#x0a;&#x0a;Emin misiniz?" />
+  <String Key="DI_AllResolved" Value="Tüm kopyalar çözüldü!" />
+  <String Key="DI_DeletedResolved" Value="{0} kopya öğe silindi!&#x0a;&#x0a;Tüm kopyalar çözüldü!" />
+  <String Key="DI_DeletedOneResolved" Value="1 kopya öğe silindi!&#x0a;&#x0a;Tüm kopyalar çözüldü!" />
+  <String Key="DI_Deleted" Value="{0} kopya öğe silindi!" />
+  <String Key="DI_DeletedOne" Value="1 kopya öğe silindi!" />
+
+  <!-- ===== FirstRunSetupWindow ===== -->
+  <String Key="FR_Title" Value="grzyClothTool'a Hoş Geldiniz - İlk Kurulum" />
+  <String Key="FR_Welcome" Value="grzyClothTool'a hoş geldiniz!" />
+  <String Key="FR_FirstTimeSetup" Value="İlk Kurulum" />
+  <String Key="FR_SelectMainFolder" Value="Ana Projeler Klasörünü Seç" />
+  <String Key="FR_MainFolderDesc" Value="TÜM bağımsız projelerin saklanacağı bir ANA klasör seçin." />
+  <String Key="FR_Example" Value="Örnek: " />
+  <String Key="FR_SelectFolderFirst" Value="Devam etmeden önce lütfen bir ana klasör seçin." />
+  <String Key="FR_NoRootDrive" Value="Ana klasör olarak bir kök sürücü (ör. C:\) kullanamazsınız. Lütfen bir alt klasör seçin veya oluşturun." />
+  <String Key="FR_AccessDenied" Value="Erişim engellendi. Lütfen yazma izniniz olan bir klasör seçin." />
+  <String Key="FR_QuitConfirm" Value="Uygulamayı kullanmaya devam etmek için bir ana klasör seçmelisiniz.&#x0a;&#x0a;Bu işlem uygulamayı kapatacak. Emin misiniz?" />
+
+  <!-- ===== Log / Accounts / Splash ===== -->
+  <String Key="Log_Title" Value="Günlükler" />
+  <String Key="Log_Timestamp" Value="Zaman damgası" />
+  <String Key="Log_Message" Value="İleti" />
+  <String Key="Acc_PatreonInfo" Value="Patreon bilgileri" />
+  <String Key="Acc_Login" Value="GİRİŞ YAP" />
+  <String Key="Acc_Logout" Value="ÇIKIŞ YAP" />
+  <String Key="Acc_LoginFailed" Value="Giriş yapılamadı" />
+  <String Key="Splash_Loading" Value="Yükleniyor..." />
+
+  <!-- ===== Popups (SaveHelper / FileHelper / Home / MainWindow / ProjectWindow / AddonManager / SelectedDrawable / DrawableList) ===== -->
+  <String Key="Save_UnsavedConfirm" Value="Kaydedilmemiş değişiklikleriniz var. Bu işlemle devam etmek istiyor musunuz?" />
+  <String Key="Save_BrokenFile" Value="Bu kayıt dosyası yüklenemedi ve büyük olasılıkla bozuk.&#x0a;&#x0a;Kayıt dosyası:&#x0a;{0}&#x0a;&#x0a;Hata:&#x0a;{1}&#x0a;&#x0a;{2} yedek kayıt bulundu. En yeni yedek {3} tarihinde oluşturuldu.&#x0a;&#x0a;Bunun yerine en yeni çalışan yedeği yüklemek ister misiniz?" />
+  <String Key="Save_BackupLoaded" Value="Yedek kayıt yüklendi:&#x0a;{0}" />
+  <String Key="File_OpenLocError" Value="Dosya konumu açılmaya çalışılırken bir hata oluştu: {0}" />
+  <String Key="Home_ConfigureFolder" Value="Lütfen önce ayarlar'dan ana projeler klasörünü yapılandırın." />
+  <String Key="Home_FolderMissing" Value="Ana projeler klasörü mevcut değil: {0}&#x0a;&#x0a;Lütfen ayarlar'dan güncelleyin." />
+  <String Key="Home_InvalidName" Value="Proje adı geçersiz karakterler içeriyor. Lütfen farklı bir ad seçin." />
+  <String Key="Home_SaveGone" Value="Bu kayıt dosyası artık mevcut değil." />
+  <String Key="MW_SelectMeta" Value=".meta dosya(ların)ı seçin" />
+  <String Key="MW_SelectMetaAdd" Value="Eklenecek .meta dosya(ların)ı seçin" />
+  <String Key="MW_ImportTitle" Value="Proje içe aktar" />
+  <String Key="MW_ExportTitle" Value="Proje dışa aktar" />
+  <String Key="MW_NoMeta" Value="Geçerli bir .meta dosyası seçilmedi." />
+  <String Key="MW_NoYdd" Value="Seçilen .meta dosya(ların) için drawable dosyası (.ydd) bulunamadı.&#x0a;&#x0a;Lütfen .ydd dosyalarının .meta dosyasıyla aynı dizinde veya alt dizinlerde olduğundan emin olun." />
+  <String Key="PW_NoSelection" Value="Drawable seçilmedi" />
+  <String Key="PW_DeleteOne" Value="Bu drawable'ı silmek istediğinizden emin misiniz? ({0})" />
+  <String Key="PW_DeleteMany" Value="Seçili bu {0} drawable'ı silmek istediğinizden emin misiniz?" />
+  <String Key="PW_DeleteNumbersNote" Value="&#x0a;Bu işlem bu drawable'dan sonraki HER ŞEYİN NUMARALARINI DEĞİŞTİRECEK!&#x0a;&#x0a;Bunun yerine yedek yuva ile değiştirmek ister misiniz?" />
+  <String Key="PW_NoProject" Value="Şu anda yüklü bir proje yok. Lütfen önce bir proje oluşturun veya açın." />
+  <String Key="PW_DropError" Value="Bırakılan dosyalar işlenirken bir hata oluştu:&#x0a;&#x0a;{0}" />
+  <String Key="AM_DuplicatePopup" Value="Bir kopya drawable algılandı!&#x0a;&#x0a;Eklemeye çalıştığınız drawable şu öğeyle aynı görünüyor:&#x0a;{0}&#x0a;&#x0a;Bu yeni drawable eklenecek ancak kopya olarak işaretlenecek.&#x0a;&#x0a;Devam etmek istiyor musunuz?" />
+  <String Key="AM_NoYddMeta" Value="Seçilen .meta dosyası için .ydd dosyası bulunamadı ({0})" />
+  <String Key="AM_NoYmtMeta" Value="Seçilen .meta dosyası için .ymt dosyası bulunamadı ({0})" />
+  <String Key="AddonTab_Name" Value="Addon {0}" />
+  <String Key="SD_MaxTextures" Value="Drawable başına en fazla {0} doku olabilir!" />
+  <String Key="SD_LimitReached" Value="{0} doku sınırına ulaşıldı. Son eklenen doku: {1}." />
+  <String Key="SD_MixedState" Value="Bazı dokular halihazırda optimize edilmişken diğerleri edilmemiş. Lütfen aynı durumdaki dokuları seçin." />
+  <String Key="SD_DropTexError" Value="Bırakılan doku dosyaları işlenirken bir hata oluştu:&#x0a;&#x0a;{0}" />
+  <String Key="SD_SizeMismatch" Value="{0} dokusunun boyutu diğerleriyle aynı değil!" />
+  <String Key="SD_ReplaceFailed" Value="Doku değiştirilemedi: {0}" />
+  <String Key="SD_ReplaceEmbeddedFailed" Value="Gömülü doku değiştirilemedi: {0}" />
+  <String Key="SD_NothingToExport" Value="Bu gömülü doku eksik, bu yüzden dışa aktarılacak görsel veri yok." />
+  <String Key="SD_RenameTitle" Value="Gömülü Dokuyu Yeniden Adlandır" />
+  <String Key="SD_EnterName" Value="Yeni adı girin:" />
+  <String Key="DL_AddonFull" Value="Seçilen addon seçili drawable'ları barındıramaz." />
+  <String Key="DL_IgnoreConfirm" Value="Uyarıları yoksaymak yalnızca bu drawable için uyarı göstergelerini gizler. Varlık yine de düzeltme gerektirebilir ve bu seçeneği devre dışı bırakırsanız uyarılar yeniden görünür.&#x0a;&#x0a;Bu drawable için uyarıları yoksaymak istiyor musunuz?" />
+  <String Key="DL_DupFailed" Value="Drawable kopyalanamadı: {0}" />
+  <String Key="DL_ReplaceFailed" Value="Drawable değiştirilemedi: {0}" />
+  <!-- 3D preview (CodeWalker CustomPedsForm) -->
+  <String Key="Pv_Initialising" Value="Başlatılıyor" />
+  <String Key="Pv_Scanning" Value="Taranıyor..." />
+  <String Key="Pv_Geometries" Value="{0} geometri" />
+  <String Key="Pv_Status" Value="Çizilen: {0} geom, Yüklü: {1} dr, {2} tx, Vram: {3}, Fps: {4}" />
+  <String Key="Pv_LoadingTimecycles" Value="Timecycle'lar yükleniyor..." />
+  <String Key="Pv_TimecycleFailed" Value="Uyarı: Timecycle yükleme başarısız" />
+  <String Key="Pv_LoadingMaterials" Value="Malzemeler yükleniyor..." />
+  <String Key="Pv_MaterialsFailed" Value="Uyarı: Malzeme yükleme başarısız" />
+  <String Key="Pv_LoadingWeather" Value="Hava durumu yükleniyor..." />
+  <String Key="Pv_WeatherFailed" Value="Uyarı: Hava durumu yükleme başarısız" />
+  <String Key="Pv_LoadingClouds" Value="Bulutlar yükleniyor..." />
+  <String Key="Pv_CloudsWarning" Value="Uyarı: Bulut yükleme başarısız" />
+  <String Key="Pv_GtaFilesCorrupted" Value="Hata: GTA V dosyaları bulunamadı veya bozuk. 3D Önizleme kullanılamıyor." />
+  <String Key="Pv_KeysNotFound" Value="Anahtarlar bulunamadı! Bu olmamalıydı." />
+  <String Key="Pv_ShaderError" Value="Shader'lar yüklenirken hata!" />
+  <String Key="Pv_Error" Value="Hata" />
+  <String Key="Pv_TabPed" Value="Ped" />
+  <String Key="Pv_TabModels" Value="Modeller" />
+  <String Key="Pv_TabTextures" Value="Dokular" />
+  <String Key="Pv_TabOptions" Value="Seçenekler" />
+  <String Key="Pv_TabCamera" Value="Kamera" />
+  <String Key="Pv_Ped" Value="Ped:" />
+  <String Key="Pv_Custom" Value="Özel:" />
+  <String Key="Pv_PolygonCount" Value="Çokgen sayısı: " />
+  <String Key="Pv_VertexCount" Value="Köşe sayısı:" />
+  <String Key="Pv_SelectedDrawable" Value="Seçili drawable:" />
+  <String Key="Pv_Animation" Value="Animasyon:" />
+  <String Key="Pv_Clip" Value="Klip:" />
+  <String Key="Pv_ClipDict" Value="Klip Sözlüğü:" />
+  <String Key="Pv_PlaybackSpeed" Value="Oynatma hızı:" />
+  <String Key="Pv_EnableAnimation" Value="Animasyonu etkinleştir" />
+  <String Key="Pv_EnableRootMotion" Value="Kök hareketi etkinleştir" />
+  <String Key="Pv_LiveTexturePreview" Value="Canlı doku önizleme" />
+  <String Key="Pv_Diffuse" Value="Diffuse" />
+  <String Key="Pv_Normal" Value="Normal" />
+  <String Key="Pv_Specular" Value="Specular" />
+  <String Key="Pv_Enable" Value="Etkinleştir" />
+  <String Key="Pv_Disable" Value="Devre Dışı Bırak" />
+  <String Key="Pv_OnlySelectedDrawable" Value="Yalnızca Seçili Drawable" />
+  <String Key="Pv_AutoRotatePed" Value="Ped'i otomatik döndür" />
+  <String Key="Pv_EnableFloor" Value="Zemini etkinleştir" />
+  <String Key="Pv_Wireframe" Value="Tel kafes" />
+  <String Key="Pv_ShowSkeletons" Value="İskeletleri Göster" />
+  <String Key="Pv_Shadows" Value="Gölgeler" />
+  <String Key="Pv_HdrRendering" Value="HDR işleme" />
+  <String Key="Pv_StatusBar" Value="Durum çubuğu" />
+  <String Key="Pv_ErrorConsole" Value="Hata konsolu" />
+  <String Key="Pv_TexSampler" Value="Doku örnekleyici:" />
+  <String Key="Pv_RenderMode" Value="İşleme modu:" />
+  <String Key="Pv_TexCoords" Value="Doku koordinatları:" />
+  <String Key="Pv_TimeOfDay" Value="Günün saati:" />
+  <String Key="Pv_ControlLightDirection" Value="Işık yönünü denetle" />
+  <String Key="Pv_SaveAsDefault" Value="Varsayılan olarak kaydet" />
+  <String Key="Pv_ResetCamera" Value="Kamerayı Sıfırla" />
+  <String Key="Pv_AddPreset" Value="Ön ayar ekle" />
+  <String Key="Pv_Position" Value="Konum:" />
+  <String Key="Pv_Rotation" Value="Döndürme:" />
+  <String Key="Pv_Distance" Value="Mesafe:" />
+  <String Key="Pv_EmptyModelHint" Value="(boş model için {0})" />
+  <String Key="Pv_SelectedNode" Value="Seçili ({0})" />
+  <String Key="Pv_SavedNode" Value="Kayıtlı ({0})" />
+  <String Key="Pv_LodHigh" Value="Yüksek Ayrıntı" />
+  <String Key="Pv_LodMed" Value="Orta Ayrıntı" />
+  <String Key="Pv_LodLow" Value="Düşük Ayrıntı" />
+  <String Key="Pv_LodVLow" Value="Çok Düşük Ayrıntı" />
+  <String Key="Pv_NoFolderSpecified" Value="Klasör belirtilmedi" />
+  <String Key="Pv_FolderDoesNotExist" Value="&quot;{0}&quot; klasörü mevcut değil" />
+  <String Key="Pv_ExeNotFound" Value="&quot;{0}&quot; klasöründe GTA5.exe bulunamadı" />
+  <String Key="Pv_AnimAlreadyLoaded" Value="Animasyon zaten yüklü: {0}" />
+  <String Key="Pv_AnimLoaded" Value="Özel animasyon yüklendi: {0}  ({1} klip)" />
+  <String Key="Pv_InvalidAnimFile" Value="Geçersiz animasyon dosyası: {0}" />
+  <String Key="Pv_FileLoadError" Value="{0} dosyası yüklenirken hata:&#x0a;{1}" />
+</Language>
