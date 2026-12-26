@@ -434,7 +434,7 @@
   <String Key="Pv_Disable" Value="Devre Dışı Bırak" />
   <String Key="Pv_OnlySelectedDrawable" Value="Yalnızca Seçili Drawable" />
   <String Key="Pv_AutoRotatePed" Value="Ped'i otomatik döndür" />
-  <String Key="Pv_EnableFloor" Value="Zemini etkinleştir" />
+  <String Key="Pv_EnableFloor" Value="Zemini göster" />
   <String Key="Pv_Wireframe" Value="Tel kafes" />
   <String Key="Pv_ShowSkeletons" Value="İskeletleri Göster" />
   <String Key="Pv_Shadows" Value="Gölgeler" />

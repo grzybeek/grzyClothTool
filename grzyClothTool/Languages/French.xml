@@ -452,7 +452,7 @@
   <String Key="Pv_Position" Value="Position :" />
   <String Key="Pv_Rotation" Value="Rotation :" />
   <String Key="Pv_Distance" Value="Distance :" />
-  <String Key="Pv_EmptyModelHint" Value="({0} pour un modèle vide)" />
+  <String Key="Pv_EmptyModelHint" Value="({0} pour modèle vide)" />
   <String Key="Pv_SelectedNode" Value="Sélectionné ({0})" />
   <String Key="Pv_SavedNode" Value="Enregistré ({0})" />
   <String Key="Pv_LodHigh" Value="Détails élevés" />

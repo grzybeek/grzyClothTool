@@ -434,7 +434,7 @@
   <String Key="Pv_Disable" Value="Disabilita" />
   <String Key="Pv_OnlySelectedDrawable" Value="Solo drawable selezionato" />
   <String Key="Pv_AutoRotatePed" Value="Rotazione automatica del Ped" />
-  <String Key="Pv_EnableFloor" Value="Abilita pavimento" />
+  <String Key="Pv_EnableFloor" Value="Pavimento" />
   <String Key="Pv_Wireframe" Value="Wireframe" />
   <String Key="Pv_ShowSkeletons" Value="Mostra scheletri" />
   <String Key="Pv_Shadows" Value="Ombre" />

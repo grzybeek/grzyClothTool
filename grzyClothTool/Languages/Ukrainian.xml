@@ -434,7 +434,7 @@
   <String Key="Pv_Disable" Value="Вимкнути" />
   <String Key="Pv_OnlySelectedDrawable" Value="Тільки вибраний drawable" />
   <String Key="Pv_AutoRotatePed" Value="Автоматичне обертання Ped" />
-  <String Key="Pv_EnableFloor" Value="Увімкнути підлогу" />
+  <String Key="Pv_EnableFloor" Value="Підлога" />
   <String Key="Pv_Wireframe" Value="Каркас" />
   <String Key="Pv_ShowSkeletons" Value="Показувати скелети" />
   <String Key="Pv_Shadows" Value="Тіні" />
@@ -452,7 +452,7 @@
   <String Key="Pv_Position" Value="Позиція:" />
   <String Key="Pv_Rotation" Value="Обертання:" />
   <String Key="Pv_Distance" Value="Відстань:" />
-  <String Key="Pv_EmptyModelHint" Value="({0} для порожньої моделі)" />
+  <String Key="Pv_EmptyModelHint" Value="({0} порожня модель)" />
   <String Key="Pv_SelectedNode" Value="Вибрано ({0})" />
   <String Key="Pv_SavedNode" Value="Збережено ({0})" />
   <String Key="Pv_LodHigh" Value="Висока деталізація" />

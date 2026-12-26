@@ -434,7 +434,7 @@
   <String Key="Pv_Disable" Value="Deaktivieren" />
   <String Key="Pv_OnlySelectedDrawable" Value="Nur ausgewähltes Drawable" />
   <String Key="Pv_AutoRotatePed" Value="Ped automatisch drehen" />
-  <String Key="Pv_EnableFloor" Value="Boden aktivieren" />
+  <String Key="Pv_EnableFloor" Value="Boden zeigen" />
   <String Key="Pv_Wireframe" Value="Drahtgitter" />
   <String Key="Pv_ShowSkeletons" Value="Skelette anzeigen" />
   <String Key="Pv_Shadows" Value="Schatten" />

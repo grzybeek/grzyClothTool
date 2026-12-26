@@ -256,6 +256,149 @@ namespace CodeWalker
             btn_restartCamera.Text = PvLang.T("Pv_ResetCamera");
 
             StatsLabel.Text = PvLang.T("Pv_Geometries", "0");
+
+            ApplyLayout();
+        }
+
+        // The designer uses fixed pixel positions tuned for the English labels. Translated
+        // labels can be much wider and would cover the control to their right, so the
+        // controls are repositioned from the measured (AutoSize) label widths.
+        private readonly Dictionary<Control, int[]> _origBounds = new Dictionary<Control, int[]>();
+
+        private int[] GetOrigBounds(Control c)
+        {
+            int[] b;
+            if (!_origBounds.TryGetValue(c, out b))
+            {
+                b = new[] { c.Left, c.Top, c.Width, c.Height };
+                _origBounds[c] = b;
+            }
+            return b;
+        }
+
+        private void ApplyLayout()
+        {
+            // Ped tab
+            AlignAfterLabel(label3, PedNameComboBox);
+            AlignAfterLabel(label21, ClipDictComboBox);
+            AlignAfterLabel(label22, ClipComboBox);
+            AlignAfterLabel(label13, CustomAnimComboBox, 5, 70, button1.Left - 4);
+            MoveAfterLabel(label2, PlaybackSpeedLabel);
+            MoveAfterLabel(label9, VertexCountText);
+            MoveAfterLabel(label12, PolygonCountText);
+            LayoutAnimationCheckBoxes();
+
+            // Options tab
+            AlignAfterLabel(label10, RenderModeComboBox);
+            AlignAfterLabel(label11, TextureSamplerComboBox);
+            AlignAfterLabel(label14, TextureCoordsComboBox);
+            MoveAfterLabel(label19, TimeOfDayLabel);
+            LayoutFloorCheckBox();
+            LayoutStatusBarRow();
+            FitButtonWidth(Save_defaultComp);
+
+            // Camera tab
+            AlignAfterLabel(label100, CameraPositionTextBox);
+            AlignAfterLabel(label101, CameraRotationTextBox);
+            AlignAfterLabel(label102, CameraDistanceTextBox);
+            FitButtonWidth(btn_addCameraPreset);
+            FitButtonWidth(btn_restartCamera);
+            CameraSavePresetTextBox.Left = btn_addCameraPreset.Right + 6;
+            CameraSavePresetTextBox.Width = Math.Max(40, ToolsCameraTabPage.ClientSize.Width - 4 - CameraSavePresetTextBox.Left);
+
+            // Textures tab
+            FitButtonWidth(liveTxtButton);
+        }
+
+        // Places a control right after its AutoSize label; keeps the original designer
+        // position when the label is short enough, and shrinks the control to fit the page.
+        private void AlignAfterLabel(Label label, Control ctrl, int gap = 5, int minWidth = 70, int limit = -1)
+        {
+            var orig = GetOrigBounds(ctrl);
+            int maxRight = limit > 0 ? limit : ctrl.Parent.ClientSize.Width - 4;
+            int left = Math.Max(orig[0], label.Right + gap);
+            if (left + minWidth > maxRight)
+            {
+                left = Math.Max(orig[0], maxRight - minWidth);
+            }
+            int width = Math.Min(Math.Max(orig[2], minWidth), Math.Max(minWidth, maxRight - left));
+            ctrl.Left = left;
+            ctrl.Width = width;
+        }
+
+        private void MoveAfterLabel(Label label, Control ctrl, int gap = 5)
+        {
+            var orig = GetOrigBounds(ctrl);
+            ctrl.Left = Math.Max(orig[0], label.Right + gap);
+        }
+
+        private void FitButtonWidth(Button btn)
+        {
+            var orig = GetOrigBounds(btn);
+            int maxRight = btn.Parent.ClientSize.Width - 4;
+            int textWidth = TextRenderer.MeasureText(btn.Text, btn.Font).Width + 14;
+            int width = Math.Max(orig[2], textWidth);
+            width = Math.Min(width, Math.Max(orig[2], maxRight - btn.Left));
+            btn.Width = width;
+        }
+
+        // "Enable animation" and "Enable root motion" share one row; wrap the second
+        // checkbox onto a new line and push the block below down when they no longer fit.
+        private void LayoutAnimationCheckBoxes()
+        {
+            var origAnim = GetOrigBounds(EnableAnimationCheckBox);
+            var origRoot = GetOrigBounds(EnableRootMotionCheckBox);
+            int pageRight = ToolsPedTabPage.ClientSize.Width - 4;
+            int rootLeft = EnableAnimationCheckBox.Right + 10;
+            bool wrap = rootLeft + EnableRootMotionCheckBox.Width > pageRight;
+
+            if (wrap)
+            {
+                EnableRootMotionCheckBox.Left = origAnim[0];
+                EnableRootMotionCheckBox.Top = origAnim[1] + 20;
+            }
+            else
+            {
+                EnableRootMotionCheckBox.Left = Math.Max(origRoot[0], rootLeft);
+                EnableRootMotionCheckBox.Top = origRoot[1];
+            }
+
+            int shift = wrap ? 20 : 0;
+            Control[] block =
+            {
+                label21, ClipDictComboBox, label22, ClipComboBox, label13,
+                CustomAnimComboBox, button1, label2, PlaybackSpeedLabel, PlaybackSpeedTrackBar
+            };
+            foreach (var c in block)
+            {
+                c.Top = GetOrigBounds(c)[1] + shift;
+            }
+        }
+
+        // "Enable floor" sits to the right of the HDR checkbox; move it further right
+        // (or right-align it) so a longer translated HDR label does not cover it.
+        private void LayoutFloorCheckBox()
+        {
+            var orig = GetOrigBounds(floorCheckbox);
+            int pageRight = ToolsOptionsTabPage.ClientSize.Width - 4;
+            int left = Math.Max(orig[0], HDRRenderingCheckBox.Right + 8);
+            if (left + floorCheckbox.Width > pageRight)
+            {
+                left = Math.Max(orig[0], pageRight - floorCheckbox.Width);
+            }
+            floorCheckbox.Left = left;
+        }
+
+        // Bottom row: status bar checkbox and error console checkbox. Keep the error
+        // console inside the page and clear of the status bar label; move it left
+        // instead of clipping when its translated text is wider than the original.
+        private void LayoutStatusBarRow()
+        {
+            var orig = GetOrigBounds(ErrorConsoleCheckBox);
+            int pageRight = ToolsOptionsTabPage.ClientSize.Width - 4;
+            int left = Math.Min(orig[0], pageRight - ErrorConsoleCheckBox.Width);
+            left = Math.Max(left, StatusBarCheckBox.Right + 8);
+            ErrorConsoleCheckBox.Left = Math.Max(4, left);
         }
 
         private static string SelectedNodeName(string drawableName) => PvLang.T("Pv_SelectedNode", drawableName);

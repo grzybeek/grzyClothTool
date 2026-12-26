@@ -432,7 +432,7 @@
   <String Key="Pv_Disable" Value="Uitschakelen" />
   <String Key="Pv_OnlySelectedDrawable" Value="Alleen geselecteerde drawable" />
   <String Key="Pv_AutoRotatePed" Value="Ped automatisch draaien" />
-  <String Key="Pv_EnableFloor" Value="Vloer inschakelen" />
+  <String Key="Pv_EnableFloor" Value="Toon vloer" />
   <String Key="Pv_Wireframe" Value="Draadframe" />
   <String Key="Pv_ShowSkeletons" Value="Skeletten tonen" />
   <String Key="Pv_Shadows" Value="Schaduwen" />
